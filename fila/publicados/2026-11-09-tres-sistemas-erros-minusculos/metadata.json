@@ -1,0 +1,44 @@
+{
+  "carousel_id": "reel-tres-sistemas-erros-minusculos",
+  "tipo": "reel",
+  "cliente": "aidealab",
+  "data_criacao": "2026-11-09",
+  "status": "rascunho",
+  "postado": true,
+  "postado_em": "2026-12-06 13:19:11",
+  "post_id": "18199036915396524",
+  "ordem_fila": 7,
+  "tema": "Três sistemas gigantes, três erros minúsculos",
+  "pilar": "educacional",
+  "personagem": "",
+  "formato": "1080x1920",
+  "duracao_s": 72.7,
+  "video": "reel.mp4",
+  "capa": "capa.jpg",
+  "legenda": "Três sistemas gigantes. Três erros minúsculos.\n\nA NASA perdeu uma sonda de US$ 125 milhões por causa de uma unidade de medida. O Ariane 5 se autodestruiu em menos de um minuto. E uma corretora perdeu mais de US$ 460 milhões em 45 minutos, depois de 97 e-mails automáticos que ninguém leu.\n\nNa sua empresa, quem avisa antes do erro custar caro?\n\nComente SISTEMA para receber o material gratuito em PDF por DM.\n\n#sistemas #tecnologia #pequenosnegocios #gestaoempresarial #aidealab\n",
+  "hashtags": [
+    "#sistemas",
+    "#tecnologia",
+    "#pequenosnegocios",
+    "#gestaoempresarial",
+    "#aidealab"
+  ],
+  "fontes": [
+    "https://en.wikipedia.org/wiki/Mars_Climate_Orbiter",
+    "https://en.wikipedia.org/wiki/Ariane_flight_V88",
+    "https://www.sec.gov/litigation/admin/2013/34-70694.pdf"
+  ],
+  "fonte_tendencia": null,
+  "dm": {
+    "palavra": "SISTEMA",
+    "titulo": "Três sistemas gigantes, três erros minúsculos",
+    "catalogo": {
+      "provedor": "supabase/ig_dm_catalog",
+      "perfil": "otalogia",
+      "palavra": "SISTEMA",
+      "categoria": "AUTOMACAO"
+    },
+    "material_pdf": "AIDEALAB_DM_SISTEMA_GUIA_PREMIUM.pdf",
+    "entrega": "apenas_se_seguidor_confirmado_pela_meta"
+  }
+}
