@@ -1,0 +1,40 @@
+{
+  "carousel_id": "reel-lead-que-esfria",
+  "tipo": "reel",
+  "cliente": "aidealab",
+  "data_criacao": "2026-11-09",
+  "status": "rascunho",
+  "postado": true,
+  "postado_em": "2026-12-07 11:48:54",
+  "post_id": "17987510816905880",
+  "ordem_fila": 8,
+  "tema": "O cliente que pergunta o preço e some",
+  "pilar": "oferta",
+  "personagem": "",
+  "formato": "1080x1920",
+  "duracao_s": 46.3,
+  "video": "reel.mp4",
+  "capa": "capa.jpg",
+  "legenda": "Ele perguntou o preço na sexta à noite. Você respondeu no sábado. Ele nunca mais apareceu.\n\nQuem pergunta preço quase sempre pergunta em mais de um lugar ao mesmo tempo, e fecha com quem responde primeiro e lembra de voltar a falar. A IA cuida da parte que ninguém tem tempo de lembrar.\n\nComente RETOMA para receber o material gratuito em PDF por DM.\n\n#inteligenciaartificial #atendimento #pequenosnegocios #iaparanegocios #aidealab\n",
+  "hashtags": [
+    "#inteligenciaartificial",
+    "#atendimento",
+    "#pequenosnegocios",
+    "#iaparanegocios",
+    "#aidealab"
+  ],
+  "fontes": [],
+  "fonte_tendencia": null,
+  "dm": {
+    "palavra": "RETOMA",
+    "titulo": "O cliente que pergunta o preço e some",
+    "catalogo": {
+      "provedor": "supabase/ig_dm_catalog",
+      "perfil": "otalogia",
+      "palavra": "RETOMA",
+      "categoria": "ATENDIMENTO"
+    },
+    "material_pdf": "AIDEALAB_Playbook_Atendimento_v1.pdf",
+    "entrega": "apenas_se_seguidor_confirmado_pela_meta"
+  }
+}
