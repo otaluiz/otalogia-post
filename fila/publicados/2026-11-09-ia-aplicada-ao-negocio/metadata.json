@@ -1,0 +1,40 @@
+{
+  "carousel_id": "reel-ia-aplicada-ao-negocio",
+  "tipo": "reel",
+  "cliente": "aidealab",
+  "data_criacao": "2026-11-09",
+  "status": "rascunho",
+  "postado": true,
+  "postado_em": "2026-12-10 11:48:54",
+  "post_id": "18407142811203193",
+  "ordem_fila": 12,
+  "tema": "IA aplicada ao que o seu negócio já sabe",
+  "pilar": "oferta",
+  "personagem": "",
+  "formato": "1080x1920",
+  "duracao_s": 49.2,
+  "video": "reel.mp4",
+  "capa": "capa.jpg",
+  "legenda": "Seu negócio gera dados. E depois?\n\nInformação demais, direção de menos. A IA organiza o que o seu negócio já sabe, deixa as rotinas no automático e transforma dados em decisão, com as pessoas nos momentos que importam.\n\nComente APLICADA para receber o material gratuito em PDF por DM.\n\n#inteligenciaartificial #pequenosnegocios #automacao #iaparanegocios #aidealab\n",
+  "hashtags": [
+    "#inteligenciaartificial",
+    "#pequenosnegocios",
+    "#automacao",
+    "#iaparanegocios",
+    "#aidealab"
+  ],
+  "fontes": [],
+  "fonte_tendencia": null,
+  "dm": {
+    "palavra": "APLICADA",
+    "titulo": "IA aplicada ao que o seu negócio já sabe",
+    "catalogo": {
+      "provedor": "supabase/ig_dm_catalog",
+      "perfil": "otalogia",
+      "palavra": "APLICADA",
+      "categoria": "AUTOMACAO"
+    },
+    "material_pdf": "AIDEALAB_DM_APLICADA_GUIA_PREMIUM.pdf",
+    "entrega": "apenas_se_seguidor_confirmado_pela_meta"
+  }
+}
