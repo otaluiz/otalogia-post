@@ -1,0 +1,40 @@
+{
+  "carousel_id": "reel-a-disputa-pela-atencao",
+  "tipo": "reel",
+  "cliente": "aidealab",
+  "data_criacao": "2026-11-09",
+  "status": "rascunho",
+  "postado": true,
+  "postado_em": "2026-12-11 11:49:03",
+  "post_id": "18118859975465324",
+  "ordem_fila": 13,
+  "tema": "A maior disputa do mercado é pela atenção",
+  "pilar": "oferta",
+  "personagem": "",
+  "formato": "1080x1920",
+  "duracao_s": 81.0,
+  "video": "reel.mp4",
+  "capa": "capa.jpg",
+  "legenda": "A maior disputa do mercado não acontece pelo preço. Acontece pela atenção.\n\nSua marca tem poucos segundos para ser percebida. A aidealab cria estratégia, conteúdo, motion design, tráfego pago, sites e automação com IA para ela ser vista, entendida e lembrada.\n\nComente ATENCAO para receber o material gratuito em PDF por DM.\n\n#marketingdigital #branding #pequenosnegocios #iaparanegocios #aidealab\n",
+  "hashtags": [
+    "#marketingdigital",
+    "#branding",
+    "#pequenosnegocios",
+    "#iaparanegocios",
+    "#aidealab"
+  ],
+  "fontes": [],
+  "fonte_tendencia": null,
+  "dm": {
+    "palavra": "ATENCAO",
+    "titulo": "A maior disputa do mercado é pela atenção",
+    "catalogo": {
+      "provedor": "supabase/ig_dm_catalog",
+      "perfil": "otalogia",
+      "palavra": "ATENCAO",
+      "categoria": "CONTEUDO"
+    },
+    "material_pdf": "AIDEALAB_DM_ATENCAO_GUIA_PREMIUM.pdf",
+    "entrega": "apenas_se_seguidor_confirmado_pela_meta"
+  }
+}
