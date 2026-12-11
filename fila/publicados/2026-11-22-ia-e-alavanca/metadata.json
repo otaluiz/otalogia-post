@@ -1,0 +1,28 @@
+{
+  "id": "otalogia-reel-ia-e-alavanca",
+  "carousel_id": "reel-ia-e-alavanca",
+  "cliente": "otalogia",
+  "handle": "@otalogia",
+  "tipo": "reel",
+  "tema": "IA é alavanca",
+  "data_criacao": "2026-11-22",
+  "status": "aprovado",
+  "postado": true,
+  "postado_em": "2026-12-11 20:47:16",
+  "post_id": "18102487028217807",
+  "ordem_fila": null,
+  "formato": "1080x1920",
+  "duracao_s": 53.22,
+  "video": "reel.mp4",
+  "capa": "capa.jpg",
+  "legenda": "A IA vira alavanca quando você sabe onde apoiar. Eu começaria por aquela tarefa que volta toda semana e sempre toma mais tempo do que deveria.\n\nQual é a sua?",
+  "hashtags": [
+    "#inteligenciaartificial",
+    "#automacao",
+    "#otalogia"
+  ],
+  "fonte_tendencia": null,
+  "origem": "aidealab - IA é alavanca.mp4",
+  "agendado_para": null,
+  "fuso": "America/Cuiaba"
+}
