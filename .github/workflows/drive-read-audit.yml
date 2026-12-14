@@ -18,4 +18,4 @@ jobs:
           GDRIVE_CLIENT_SECRET: ${{ secrets.GDRIVE_CLIENT_SECRET || secrets.GOOGLE_DRIVE_CLIENT_SECRET }}
           GDRIVE_REFRESH_TOKEN: ${{ secrets.GDRIVE_REFRESH_TOKEN || secrets.GOOGLE_DRIVE_REFRESH_TOKEN }}
           GDRIVE_FOLDER_ID_OTALOGIA: ${{ secrets.GDRIVE_FOLDER_ID_OTALOGIA || '13GZEPJrWJaf9rWB4RFQXf5Hh0wRp27D6' }}
-        run: python3 publicador/audit_drive.py
+        run: python3 publicador/reconcile_drive.py
