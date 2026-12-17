@@ -1,0 +1,85 @@
+{
+  "carousel_id": "2026-12-ia-le-o-pdf",
+  "cliente": "otalogia",
+  "data_criacao": "2026-12-17",
+  "status": "rascunho",
+  "postado": false,
+  "postado_em": null,
+  "post_id": null,
+  "ordem_fila": 0,
+  "serie": "IA NO SISTEMA",
+  "tema": "A IA LÊ O PDF. VOCÊ PARA DE digitar.",
+  "familia_cor": "ink-laranja",
+  "template": "T1-T2-T3-T2-T2c-T3-T3-T4",
+  "formato": "1080x1440",
+  "slides": [
+    {
+      "ordem": 1,
+      "arquivo": "slide-01.png",
+      "papel": "hook",
+      "texto": "A IA LÊ O PDF. VOCÊ PARA DE digitar."
+    },
+    {
+      "ordem": 2,
+      "arquivo": "slide-02.png",
+      "papel": "tensao",
+      "texto": "NOTA, PEDIDO, BOLETO, CONTRATO tudo redigitado."
+    },
+    {
+      "ordem": 3,
+      "arquivo": "slide-03.png",
+      "papel": "desenvolvimento",
+      "texto": "O QUE ELA CONSEGUE LER Nota fiscal em PDF Pedido que chega por e-mail Foto de comprovante Contrato com datas e valores"
+    },
+    {
+      "ordem": 4,
+      "arquivo": "slide-04.png",
+      "papel": "desenvolvimento",
+      "texto": "E DEVOLVE EM COLUNAS direto na planilha."
+    },
+    {
+      "ordem": 5,
+      "arquivo": "slide-05.png",
+      "papel": "desenvolvimento",
+      "texto": "O SEGREDO NÃO É A IA é o modelo da planilha."
+    },
+    {
+      "ordem": 6,
+      "arquivo": "slide-06.png",
+      "papel": "desenvolvimento",
+      "texto": "COMO COMEÇAR Escolha um tipo de documento só Defina as colunas que você quer Teste com documentos antigos Confira tudo antes de confiar"
+    },
+    {
+      "ordem": 7,
+      "arquivo": "slide-07.png",
+      "papel": "desenvolvimento",
+      "texto": "IA BOA É A QUE VOCÊ confere."
+    },
+    {
+      "ordem": 8,
+      "arquivo": "slide-08.png",
+      "papel": "cta",
+      "texto": "QUER VER ISSO NO SEU documento? Comenta PDF que eu te mostro no direct"
+    }
+  ],
+  "legenda": "Nota fiscal, pedido, boleto, contrato. Se alguém da sua empresa passa o dia copiando isso pra uma planilha, dá pra mudar.\n\nA IA consegue ler o PDF, o e-mail ou a foto do comprovante e devolver os dados em colunas, direto na planilha. O segredo não está na IA, está no modelo da planilha: quais colunas você quer e em que formato.\n\nComeça por um tipo de documento só, testa com documentos antigos e confere tudo antes de confiar. IA boa é a que você confere.\n\nComenta PDF que eu te mostro como fica no seu documento.\n\n#otalogia #inteligenciaartificial #automacao #planilhas #sistemas",
+  "hashtags": [
+    "#otalogia",
+    "#inteligenciaartificial",
+    "#automacao",
+    "#planilhas",
+    "#sistemas"
+  ],
+  "handle": "@otalogia",
+  "material_pdf": {
+    "arquivo": "guia.pdf",
+    "titulo": "IA que lê PDF: como montar a planilha certa",
+    "categoria": "AUTOMACAO",
+    "marca": "otalogia",
+    "template": "aidealab-azul-laranja-v1",
+    "paginas": 8,
+    "fonte_sha256": "093842c50d128baa61304b5b8f7ae314776aa52fbcaf798be007e4f32eb63fbf",
+    "status": "rascunho",
+    "revisao_visual": "pendente"
+  }
+}

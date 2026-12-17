@@ -1,0 +1,92 @@
+{
+ "marca": "otalogia",
+ "titulo": "Meu fluxo de corte com IA",
+ "subtitulo": "Do vídeo longo aos Reels: o que a ferramenta faz e o que continua sendo seu.",
+ "categoria": "CONTEUDO",
+ "fontes": [
+  {
+   "titulo": "Adobe Premiere Pro: edição baseada em texto",
+   "url": "https://helpx.adobe.com/premiere-pro/using/text-based-editing.html"
+  },
+  {
+   "titulo": "Descript",
+   "url": "https://www.descript.com"
+  },
+  {
+   "titulo": "CapCut",
+   "url": "https://www.capcut.com"
+  },
+  {
+   "titulo": "Opus Clip",
+   "url": "https://www.opus.pro"
+  }
+ ],
+ "paginas": [
+  {
+   "titulo": "Antes de gravar",
+   "texto": "Corte bom começa na gravação. Fale em blocos que façam sentido sozinhos.",
+   "itens": [
+    "Uma ideia por trecho",
+    "Comece cada bloco com a conclusão",
+    "Deixe um segundo de silêncio entre blocos"
+   ]
+  },
+  {
+   "titulo": "O que a IA faz",
+   "texto": "Suba o vídeo inteiro e deixe a ferramenta fazer o trabalho braçal.",
+   "itens": [
+    "Transcrever a fala",
+    "Sugerir os trechos mais fortes",
+    "Reenquadrar no vertical",
+    "Gerar a legenda"
+   ]
+  },
+  {
+   "titulo": "O que é seu",
+   "texto": "A IA não sabe o que funciona com o seu público. Essas decisões continuam suas.",
+   "itens": [
+    "Escolher o gancho dos primeiros segundos",
+    "Tirar o que não faz sentido fora do contexto",
+    "Revisar a legenda palavra por palavra",
+    "Decidir o que não vai pro ar"
+   ],
+   "dica": "Nome próprio e termo técnico são onde a legenda mais erra."
+  },
+  {
+   "titulo": "Ferramentas pra testar",
+   "recursos": [
+    {
+     "nome": "Descript",
+     "url": "https://www.descript.com",
+     "descricao": "Edita o vídeo editando o texto da transcrição."
+    },
+    {
+     "nome": "CapCut",
+     "url": "https://www.capcut.com",
+     "descricao": "Legenda automática e formato vertical."
+    },
+    {
+     "nome": "Opus Clip",
+     "url": "https://www.opus.pro",
+     "descricao": "Sugere cortes a partir do vídeo longo."
+    },
+    {
+     "nome": "Premiere Pro",
+     "url": "https://helpx.adobe.com/premiere-pro/using/text-based-editing.html",
+     "descricao": "Corte pela transcrição dentro do editor."
+    }
+   ]
+  },
+  {
+   "titulo": "A semana toda",
+   "texto": "Uma gravação de 40 minutos costuma render vários cortes. Distribua ao longo da semana em vez de postar tudo de uma vez.",
+   "itens": [
+    "Separe os cortes por assunto",
+    "Agende um por dia",
+    "Anote quais prenderam mais"
+   ]
+  }
+ ],
+ "como_usar": "Leia uma página por vez e aplique no seu negócio antes de passar pra próxima.",
+ "nota_fontes": "Material editorial otalogia, dezembro de 2026. Confira as condições atuais de cada ferramenta antes de aplicar."
+}

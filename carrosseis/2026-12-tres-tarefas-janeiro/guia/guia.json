@@ -1,0 +1,69 @@
+{
+ "marca": "otalogia",
+ "titulo": "As 3 tarefas pra tirar da mão em janeiro",
+ "subtitulo": "Um roteiro de uma tarde pra achar o que se repete e decidir por onde começar.",
+ "categoria": "AUTOMACAO",
+ "fontes": [
+  {
+   "titulo": "WhatsApp Business: recursos do app (respostas rápidas, mensagens automáticas)",
+   "url": "https://business.whatsapp.com/products/business-app-features"
+  },
+  {
+   "titulo": "Ajuda do Google Agenda",
+   "url": "https://support.google.com/calendar"
+  }
+ ],
+ "paginas": [
+  {
+   "titulo": "O levantamento",
+   "texto": "Separe uma tarde. Abra o WhatsApp, o e-mail e a agenda de dezembro e anote tudo o que você fez mais de uma vez por semana.",
+   "itens": [
+    "Uma linha por tarefa, com quanto tempo leva",
+    "Marque quantas vezes apareceu no mês",
+    "Não julgue ainda: só anote"
+   ],
+   "dica": "Se esqueceu algo, a conversa do WhatsApp lembra."
+  },
+  {
+   "titulo": "O filtro",
+   "texto": "Pra cada tarefa, uma pergunta: ela pede uma decisão sua ou só repete uma informação?",
+   "itens": [
+    "Repete informação: candidata",
+    "Pede decisão: fica com você por enquanto",
+    "Depende de cada cliente: fica com você"
+   ],
+   "dica": "Preço, horário e endereço quase sempre são repetição."
+  },
+  {
+   "titulo": "As clássicas",
+   "texto": "Em negócio pequeno, estas aparecem em quase toda lista.",
+   "itens": [
+    "Responder preço e horário: resposta rápida pronta",
+    "Confirmar agendamento: mensagem modelo na véspera",
+    "Mandar o mesmo orçamento: modelo com campos pra trocar",
+    "Lembrar quem não pagou: lembrete com data fixa"
+   ]
+  },
+  {
+   "titulo": "Escolha uma só",
+   "texto": "Das candidatas, escolha a que mais cansa, não a mais fácil. É ela que devolve tempo de verdade.\n\nTeste por duas semanas antes de passar pra próxima.",
+   "itens": [
+    "Escreva a resposta modelo",
+    "Use as ferramentas que você já tem antes de comprar outra",
+    "Anote quanto tempo sobrou"
+   ],
+   "dica": "Uma tarefa bem resolvida vale mais que três pela metade."
+  },
+  {
+   "titulo": "Revisão de janeiro",
+   "texto": "No fim do mês, olhe a lista de novo.",
+   "itens": [
+    "A tarefa sumiu da sua semana?",
+    "Algum cliente reclamou da resposta?",
+    "Qual é a próxima da lista?"
+   ]
+  }
+ ],
+ "como_usar": "Leia uma página por vez e aplique no seu negócio antes de passar pra próxima.",
+ "nota_fontes": "Material editorial otalogia, dezembro de 2026. Confira as condições atuais de cada ferramenta antes de aplicar."
+}

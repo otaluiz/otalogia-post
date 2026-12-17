@@ -1,0 +1,85 @@
+{
+  "carousel_id": "2026-12-video-longo-vira-reels",
+  "cliente": "otalogia",
+  "data_criacao": "2026-12-17",
+  "status": "rascunho",
+  "postado": false,
+  "postado_em": null,
+  "post_id": null,
+  "ordem_fila": 0,
+  "serie": "IA SEM HYPE",
+  "tema": "UM VÍDEO LONGO VIRA VÁRIOS Reels.",
+  "familia_cor": "ink-laranja",
+  "template": "T1-T2-T3-T3-T2c-T3-T2-T4",
+  "formato": "1080x1440",
+  "slides": [
+    {
+      "ordem": 1,
+      "arquivo": "slide-01.png",
+      "papel": "hook",
+      "texto": "UM VÍDEO LONGO VIRA VÁRIOS Reels."
+    },
+    {
+      "ordem": 2,
+      "arquivo": "slide-02.png",
+      "papel": "tensao",
+      "texto": "A LIVE ACABOU E FICOU parada no drive."
+    },
+    {
+      "ordem": 3,
+      "arquivo": "slide-03.png",
+      "papel": "desenvolvimento",
+      "texto": "O QUE A IA FAZ SOZINHA Transcreve a fala inteira Sugere os trechos mais fortes Corta no formato vertical Coloca legenda automática"
+    },
+    {
+      "ordem": 4,
+      "arquivo": "slide-04.png",
+      "papel": "desenvolvimento",
+      "texto": "O QUE AINDA É SEU Escolher o gancho do começo Tirar o que não faz sentido sozinho Revisar a legenda palavra por palavra Decidir o que não vai pro ar"
+    },
+    {
+      "ordem": 5,
+      "arquivo": "slide-05.png",
+      "papel": "desenvolvimento",
+      "texto": "A IA CORTA. QUEM EDITA é você."
+    },
+    {
+      "ordem": 6,
+      "arquivo": "slide-06.png",
+      "papel": "desenvolvimento",
+      "texto": "PRA TESTAR Descript: edita o vídeo pelo texto CapCut: legenda automática Opus Clip: sugere cortes do vídeo longo Premiere: corte pela transcrição"
+    },
+    {
+      "ordem": 7,
+      "arquivo": "slide-07.png",
+      "papel": "desenvolvimento",
+      "texto": "GRAVA UMA VEZ. PUBLICA a semana toda."
+    },
+    {
+      "ordem": 8,
+      "arquivo": "slide-08.png",
+      "papel": "cta",
+      "texto": "QUER MEU FLUXO DE CORTE com IA? Comenta CORTE que eu te mando no direct"
+    }
+  ],
+  "legenda": "A live acabou e ficou parada no drive. Dá pra tirar vários Reels dela sem abrir a timeline do zero.\n\nA IA transcreve a fala, sugere os trechos mais fortes, corta no vertical e coloca legenda. O que continua sendo seu: escolher o gancho do começo, tirar o que não faz sentido fora do contexto, revisar a legenda e decidir o que não vai pro ar.\n\nPra testar: Descript, CapCut, Opus Clip e o próprio Premiere, que corta pela transcrição.\n\nComenta CORTE que eu te mando meu fluxo no direct.\n\n#otalogia #edicaodevideo #inteligenciaartificial #reels #criadordeconteudo",
+  "hashtags": [
+    "#otalogia",
+    "#edicaodevideo",
+    "#inteligenciaartificial",
+    "#reels",
+    "#criadordeconteudo"
+  ],
+  "handle": "@otalogia",
+  "material_pdf": {
+    "arquivo": "guia.pdf",
+    "titulo": "Meu fluxo de corte com IA",
+    "categoria": "CONTEUDO",
+    "marca": "otalogia",
+    "template": "aidealab-azul-laranja-v1",
+    "paginas": 8,
+    "fonte_sha256": "783087a8ee40a30fb0bedad95d018310814680d1e41b80de7264f2687dea0c12",
+    "status": "rascunho",
+    "revisao_visual": "pendente"
+  }
+}

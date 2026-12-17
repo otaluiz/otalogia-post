@@ -1,0 +1,178 @@
+{
+ "id": "2026-12-video-longo-vira-reels",
+ "meta": {
+  "serie": "IA SEM HYPE",
+  "data": "2026/12",
+  "personagem": "luizota",
+  "guia": {
+   "fonte": "guia/guia.json"
+  }
+ },
+ "slides": [
+  {
+   "template": "T1",
+   "display": [
+    "UM VÍDEO LONGO",
+    "VIRA VÁRIOS"
+   ],
+   "emocao": {
+    "texto": "[Reels].",
+    "posicao": "depois"
+   },
+   "imagem": "capa_orig.png",
+   "sujeito": {
+    "rostos": [
+     [
+      436,
+      655,
+      581,
+      800
+     ]
+    ],
+    "cabeca": [
+     123,
+     614,
+     807,
+     770
+    ],
+    "caixa": [
+     149,
+     620,
+     880,
+     1276
+    ]
+   },
+   "bloco": {
+    "y": 200,
+    "alinhar": "esquerda",
+    "largura": 936
+   }
+  },
+  {
+   "template": "T2",
+   "display": [
+    "A LIVE ACABOU",
+    "E FICOU"
+   ],
+   "emocao": {
+    "texto": "{parada} no drive.",
+    "posicao": "depois"
+   },
+   "imagem": "slide2_orig.png"
+  },
+  {
+   "template": "T3",
+   "display": [
+    "O QUE A IA",
+    "FAZ {SOZINHA}"
+   ],
+   "lista": [
+    "Transcreve a fala inteira",
+    "Sugere os trechos mais fortes",
+    "Corta no formato vertical",
+    "Coloca legenda automática"
+   ],
+   "textura": "grain"
+  },
+  {
+   "template": "T3",
+   "display": [
+    "O QUE AINDA",
+    "É {SEU}"
+   ],
+   "lista": [
+    "Escolher o gancho do começo",
+    "Tirar o que não faz sentido sozinho",
+    "Revisar a legenda palavra por palavra",
+    "Decidir o que não vai pro ar"
+   ],
+   "textura": "led"
+  },
+  {
+   "template": "T2c",
+   "display": [
+    "A IA CORTA.",
+    "QUEM EDITA"
+   ],
+   "emocao": {
+    "texto": "é {você}.",
+    "posicao": "depois"
+   }
+  },
+  {
+   "template": "T3",
+   "display": [
+    "PRA {TESTAR}"
+   ],
+   "lista": [
+    "Descript: edita o vídeo pelo texto",
+    "CapCut: legenda automática",
+    "Opus Clip: sugere cortes do vídeo longo",
+    "Premiere: corte pela transcrição"
+   ],
+   "textura": "led"
+  },
+  {
+   "template": "T2",
+   "display": [
+    "GRAVA UMA VEZ.",
+    "PUBLICA"
+   ],
+   "emocao": {
+    "texto": "a {semana} toda.",
+    "posicao": "depois"
+   },
+   "textura": "led"
+  },
+  {
+   "template": "T4",
+   "display": [
+    "QUER MEU",
+    "FLUXO DE CORTE"
+   ],
+   "emocao": {
+    "texto": "com [IA]?",
+    "posicao": "depois"
+   },
+   "cta": {
+    "acao": "Comenta CORTE",
+    "texto": "que eu te mando no direct"
+   },
+   "imagem": "cta_orig.png",
+   "sujeito": {
+    "rostos": [
+     [
+      580,
+      911,
+      872,
+      1203
+     ],
+     [
+      145,
+      648,
+      555,
+      1058
+     ]
+    ],
+    "cabeca": [
+     442,
+     773,
+     647,
+     930
+    ],
+    "caixa": [
+     413,
+     779,
+     686,
+     1439
+    ]
+   },
+   "bloco": {
+    "y": 190,
+    "alinhar": "direita",
+    "largura": 936
+   },
+   "recorte": "cta_recorte.png"
+  }
+ ]
+}

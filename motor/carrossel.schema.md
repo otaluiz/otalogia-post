@@ -28,6 +28,10 @@ Linha de metadados (automática): `<nome_meta do tema>` · `<SERIE>` · `<AAAA/M
 | `emocao.apos_linha` | inteiro ≥ 1 | só com `entre` | insere o bloco depois da linha N do display (1 ≤ N < nº de linhas) |
 | `corpo` | string, opcional | todos (em T1b vira o texto da pill) | até 2 linhas, Inter Tight 400 30u |
 | `lista` | até 4 strings | só T3 | numeradas `01`–`04` em mono na cor de apoio (`--apoio`) |
+| `icones` | até 4: nomes `busca estrela relogio camera mensagem mapa check loja` (contorno SVG) ou PNGs relativos ao JSON | só T3 | ícones grandes e translúcidos no fundo. PNG = recorte com fundo transparente (ex.: 3D holográfico) |
+| `colagem_estilo` | `"zine"` | só T2c | colagem estilo zine: stickers P&B em retícula (gerar com `python sticker_zine.py foto.png saida.png`) + acentos vetoriais azuis (estrelas, elipse, raio, onda, círculo) |
+| `stickers` | até 6 PNGs recortados (fundo transparente), relativos ao JSON | só T2c | adesivos estilo Y2K com borda branca, por cima da `colagem`, ou espalhados nos cantos quando não há colagem |
+| `colagem` | 2 ou 3 caminhos de foto, relativos ao JSON | só T2c | fotos em polaroide inclinadas na metade de baixo; o texto sobe para y 300 |
 | `diagrama` | `{tipo:"barra", partes:[{valor, rotulo, nota, destaque?}]}` | só T3 | barra única dividida por `valor` (%); a parte com `destaque:true` fica preenchida na cor quente (`--quente`) |
 | `cta` | `{acao, texto}` | só T4 | `acao` = texto da pill; `texto` = linha de apoio abaixo |
 | `imagem` | caminho relativo ao JSON, ou `null` | T1/T1b/T2/T4 (nunca T2c/T3) | **a chave é obrigatória no slide 1, no slide 2 e no último** (regra: todo carrossel tem imagem na capa, no slide 2 e no CTA). `null` usa placeholder SVG de crepúsculo (céu `--ink`, brilho `--quente` no horizonte, figura pequena; busto no T1b) e gera aviso |
@@ -125,3 +129,7 @@ Trama de pano (`assets/pano.png`, soft-light, opacidade `--tex-pano`) por cima d
 ## Guia PDF junto do conteúdo
 
 `meta.guia` opcional seleciona `{"fonte":"guia/guia.json"}` ou `{"reutilizar":"caminho/guia.pdf"}`. Em conteúdo novo, `metadata.py` exige fonte editorial (padrão `guia/guia.json`) ou PDF de reuso e gera `png/guia.pdf`. `metadata.material_pdf` registra arquivo, marca aidealab, template, hash da fonte e estado de revisão. Leia [PDF.md](PDF.md). O cliente/handle do post segue o tema original; gerar PDF não cria registro de DM.
+
+## Enfeites automáticos (render.py)
+
+Todo T2c (papel de caderno) sem `stickers`/`colagem` recebe 3 stickers zine de `assets/stickers/`; todo T3 sem `icones` recebe 4 ícones 3D translúcidos de `assets/icones3d/`. O sorteio usa o `id` do carrossel como semente (cada carrossel tem combinação própria) e não repete elemento entre slides do mesmo carrossel. Para ampliar a variação, adicione PNGs às pastas: stickers com `python sticker_zine.py foto.png assets/stickers/nome.png`; ícones 3D recortados (fundo transparente).

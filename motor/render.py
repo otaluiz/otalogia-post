@@ -30,6 +30,31 @@ def falhar(msg):
     sys.exit(1)
 
 
+def auto_enfeites(data):
+    """Slide de papel de caderno (T2c) sempre leva stickers zine; T3 sempre leva ícones 3D translúcidos.
+    Se o JSON não define, sorteia da biblioteca (assets/stickers, assets/icones3d) com semente = id do carrossel:
+    cada carrossel tem combinação própria e, dentro dele, nenhum elemento se repete entre slides."""
+    import random
+    rnd = random.Random(data.get("id", ""))
+    lib = {k: sorted(str(f) for f in (AQUI / "assets" / k).glob("*.png")) for k in ("stickers", "icones3d")}
+    for k in lib:
+        rnd.shuffle(lib[k])
+    usados = {"stickers": [], "icones3d": []}
+
+    def tirar(k, n):
+        livres = [f for f in lib[k] if f not in usados[k]] or lib[k]
+        esc = livres[:n]
+        usados[k] += esc
+        return esc
+
+    for s in data["slides"]:
+        if s.get("template") == "T2c" and not s.get("stickers") and not s.get("colagem"):
+            s["stickers"] = tirar("stickers", 3)
+            s.setdefault("colagem_estilo", "zine")
+        if s.get("template") == "T3" and not s.get("icones"):
+            s["icones"] = tirar("icones3d", 4)
+
+
 def main():
     args = sys.argv[1:]
     tema_dir = os.environ.get("CARROSSEL_TEMA")
@@ -51,10 +76,17 @@ def main():
     out_dir = Path(args[1]) if len(args) > 1 else json_path.parent / data["id"]
 
     # imagem relativa ao JSON -> URI absoluta file:///; null continua null
+    auto_enfeites(data)
     for s in data["slides"]:
         for k in ("imagem", "recorte"):
             if s.get(k):
                 s[k] = (json_path.parent / s[k]).resolve().as_uri()
+        # T3 ícones / T2c stickers e colagem: imagens relativas ao JSON
+        for k in ("stickers", "icones"):
+            if s.get(k):
+                s[k] = [(json_path.parent / c).resolve().as_uri() if c.lower().endswith((".png", ".webp", ".jpg", ".jpeg")) else c for c in s[k]]
+        if s.get("colagem"):
+            s["colagem"] = [(json_path.parent / c).resolve().as_uri() for c in s["colagem"]]
         # T5: print do site, também relativo ao JSON
         ref = s.get("referencia")
         if ref and ref.get("print"):

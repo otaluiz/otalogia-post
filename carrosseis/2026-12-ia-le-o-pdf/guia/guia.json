@@ -1,0 +1,67 @@
+{
+ "marca": "otalogia",
+ "titulo": "IA que lê PDF: como montar a planilha certa",
+ "subtitulo": "O modelo de colunas que faz a IA devolver nota, pedido e boleto organizados.",
+ "categoria": "AUTOMACAO",
+ "fontes": [
+  {
+   "titulo": "Microsoft AI Builder: processamento de faturas",
+   "url": "https://learn.microsoft.com/en-us/ai-builder/prebuilt-invoice-processing"
+  },
+  {
+   "titulo": "Portal da Nota Fiscal Eletrônica",
+   "url": "https://www.nfe.fazenda.gov.br/portal/principal.aspx"
+  }
+ ],
+ "paginas": [
+  {
+   "titulo": "Escolha um documento",
+   "texto": "Comece por um tipo só: nota fiscal, pedido por e-mail, comprovante ou contrato. Misturar tipos no começo confunde a IA e você.",
+   "itens": [
+    "O que chega com mais frequência?",
+    "O que alguém hoje redigita à mão?",
+    "Separe 10 exemplos antigos"
+   ]
+  },
+  {
+   "titulo": "Desenhe as colunas",
+   "texto": "O segredo é a planilha, não a IA. Antes de testar qualquer ferramenta, defina exatamente o que você quer de cada documento.",
+   "itens": [
+    "Nota: número, data, CNPJ, valor total",
+    "Pedido: cliente, item, quantidade, prazo",
+    "Contrato: partes, início, fim, valor, reajuste"
+   ],
+   "dica": "Uma coluna por informação. Nada de 'observações' genéricas."
+  },
+  {
+   "titulo": "Defina o formato",
+   "texto": "Diga à IA como escrever cada campo. É isso que evita planilha bagunçada.",
+   "itens": [
+    "Datas em DD/MM/AAAA",
+    "Valores só com número e vírgula",
+    "Campo não encontrado: escreva VAZIO"
+   ]
+  },
+  {
+   "titulo": "Teste com os antigos",
+   "texto": "Rode os 10 exemplos e compare com o que você já sabe que está certo.",
+   "itens": [
+    "Quantos vieram 100% certos?",
+    "Que campo mais erra?",
+    "Ajuste o pedido e teste de novo"
+   ],
+   "dica": "Documento escaneado torto erra mais. Foto reta ajuda."
+  },
+  {
+   "titulo": "Confira antes de confiar",
+   "texto": "Mesmo funcionando, mantenha uma conferência. Valor e data errados custam caro.",
+   "itens": [
+    "Confira tudo nas primeiras semanas",
+    "Depois, confira por amostra",
+    "Nunca pague um boleto só porque a IA leu"
+   ]
+  }
+ ],
+ "como_usar": "Leia uma página por vez e aplique no seu negócio antes de passar pra próxima.",
+ "nota_fontes": "Material editorial otalogia, dezembro de 2026. Confira as condições atuais de cada ferramenta antes de aplicar."
+}

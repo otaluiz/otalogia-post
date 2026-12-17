@@ -1,0 +1,200 @@
+{
+ "id": "2026-12-tres-tarefas-janeiro",
+ "meta": {
+  "serie": "PLANTA",
+  "data": "2026/12",
+  "personagem": "luizota",
+  "guia": {
+   "fonte": "guia/guia.json"
+  }
+ },
+ "slides": [
+  {
+   "template": "T1",
+   "display": [
+    "3 TAREFAS PRA",
+    "TIRAR DA MÃO"
+   ],
+   "emocao": {
+    "texto": "antes de [janeiro].",
+    "posicao": "depois"
+   },
+   "imagem": "capa_orig.png",
+   "sujeito": {
+    "rostos": [
+     [
+      270,
+      261,
+      716,
+      669
+     ],
+     [
+      639,
+      1124,
+      835,
+      1320
+     ]
+    ],
+    "cabeca": [
+     348,
+     169,
+     669,
+     468
+    ],
+    "caixa": [
+     101,
+     181,
+     992,
+     1439
+    ]
+   },
+   "bloco": {
+    "y": 700,
+    "alinhar": "esquerda",
+    "largura": 936
+   }
+  },
+  {
+   "template": "T2",
+   "display": [
+    "O ANO TODO",
+    "A MESMA TAREFA",
+    "{REPETIDA}"
+   ],
+   "imagem": "slide2_orig.png",
+   "recorte": "slide2_recorte.png",
+   "sujeito": {
+    "rostos": [],
+    "rostos_sujeito": [
+     [
+      311,
+      692,
+      723,
+      1032
+     ]
+    ],
+    "cabeca": [
+     406,
+     673,
+     641,
+     853
+    ],
+    "caixa": [
+     138,
+     680,
+     1009,
+     1439
+    ]
+   },
+   "bloco": {
+    "y": 190,
+    "alinhar": "esquerda",
+    "largura": 936
+   }
+  },
+  {
+   "template": "T3",
+   "display": [
+    "COMO ACHAR",
+    "AS {TRÊS}"
+   ],
+   "lista": [
+    "Abra o WhatsApp e a agenda de dezembro",
+    "Anote o que você fez toda semana",
+    "Marque o que não pede decisão sua",
+    "Essas são as candidatas"
+   ],
+   "textura": "grain"
+  },
+  {
+   "template": "T2",
+   "display": [
+    "AS QUE MAIS",
+    "APARECEM"
+   ],
+   "emocao": {
+    "texto": "são as mais {chatas}.",
+    "posicao": "depois"
+   }
+  },
+  {
+   "template": "T3",
+   "display": [
+    "AS {CLÁSSICAS}"
+   ],
+   "lista": [
+    "Responder preço e horário",
+    "Confirmar agendamento",
+    "Mandar o mesmo orçamento",
+    "Lembrar quem esqueceu de pagar"
+   ],
+   "textura": "led"
+  },
+  {
+   "template": "T2c",
+   "display": [
+    "COMEÇA POR",
+    "UMA SÓ"
+   ],
+   "emocao": {
+    "texto": "a que mais {cansa}.",
+    "posicao": "depois"
+   }
+  },
+  {
+   "template": "T3",
+   "display": [
+    "JANEIRO COMEÇA",
+    "COM MENOS"
+   ],
+   "emocao": {
+    "texto": "{repetição}.",
+    "posicao": "depois"
+   },
+   "textura": "led"
+  },
+  {
+   "template": "T4",
+   "display": [
+    "QUER O PASSO",
+    "A PASSO"
+   ],
+   "emocao": {
+    "texto": "pra achar as [suas]?",
+    "posicao": "depois"
+   },
+   "cta": {
+    "acao": "Comenta JANEIRO",
+    "texto": "que eu te mando no direct"
+   },
+   "imagem": "cta_orig.png",
+   "sujeito": {
+    "rostos": [
+     [
+      322,
+      242,
+      714,
+      598
+     ]
+    ],
+    "cabeca": [
+     401,
+     188,
+     677,
+     482
+    ],
+    "caixa": [
+     121,
+     199,
+     995,
+     1439
+    ]
+   },
+   "bloco": {
+    "y": 700,
+    "alinhar": "esquerda",
+    "largura": 936
+   }
+  }
+ ]
+}

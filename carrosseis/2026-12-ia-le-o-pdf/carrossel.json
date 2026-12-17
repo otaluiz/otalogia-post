@@ -1,0 +1,170 @@
+{
+ "id": "2026-12-ia-le-o-pdf",
+ "meta": {
+  "serie": "IA NO SISTEMA",
+  "data": "2026/12",
+  "personagem": "luizota",
+  "guia": {
+   "fonte": "guia/guia.json"
+  }
+ },
+ "slides": [
+  {
+   "template": "T1",
+   "display": [
+    "A IA LÊ O PDF.",
+    "VOCÊ PARA DE"
+   ],
+   "emocao": {
+    "texto": "[digitar].",
+    "posicao": "depois"
+   },
+   "imagem": "capa_orig.png",
+   "sujeito": {
+    "rostos": [
+     [
+      276,
+      210,
+      793,
+      684
+     ]
+    ],
+    "cabeca": [
+     386,
+     183,
+     700,
+     478
+    ],
+    "caixa": [
+     110,
+     194,
+     947,
+     1439
+    ]
+   },
+   "bloco": {
+    "y": 1000,
+    "alinhar": "direita",
+    "largura": 560
+   }
+  },
+  {
+   "template": "T2",
+   "display": [
+    "NOTA, PEDIDO,",
+    "BOLETO, CONTRATO"
+   ],
+   "emocao": {
+    "texto": "tudo {redigitado}.",
+    "posicao": "depois"
+   },
+   "imagem": "slide2_orig.png"
+  },
+  {
+   "template": "T3",
+   "display": [
+    "O QUE ELA",
+    "{CONSEGUE} LER"
+   ],
+   "lista": [
+    "Nota fiscal em PDF",
+    "Pedido que chega por e-mail",
+    "Foto de comprovante",
+    "Contrato com datas e valores"
+   ],
+   "textura": "grain"
+  },
+  {
+   "template": "T2",
+   "display": [
+    "E DEVOLVE",
+    "EM COLUNAS"
+   ],
+   "emocao": {
+    "texto": "direto na {planilha}.",
+    "posicao": "depois"
+   }
+  },
+  {
+   "template": "T2c",
+   "display": [
+    "O SEGREDO",
+    "NÃO É A IA"
+   ],
+   "emocao": {
+    "texto": "é o {modelo} da planilha.",
+    "posicao": "depois"
+   }
+  },
+  {
+   "template": "T3",
+   "display": [
+    "COMO {COMEÇAR}"
+   ],
+   "lista": [
+    "Escolha um tipo de documento só",
+    "Defina as colunas que você quer",
+    "Teste com documentos antigos",
+    "Confira tudo antes de confiar"
+   ],
+   "textura": "led"
+  },
+  {
+   "template": "T3",
+   "display": [
+    "IA BOA É A QUE",
+    "VOCÊ"
+   ],
+   "emocao": {
+    "texto": "{confere}.",
+    "posicao": "depois"
+   },
+   "textura": "led"
+  },
+  {
+   "template": "T4",
+   "display": [
+    "QUER VER ISSO",
+    "NO SEU"
+   ],
+   "emocao": {
+    "texto": "[documento]?",
+    "posicao": "depois"
+   },
+   "cta": {
+    "acao": "Comenta PDF",
+    "texto": "que eu te mostro no direct"
+   },
+   "imagem": "cta_orig.png",
+   "sujeito": {
+    "rostos": [
+     [
+      283,
+      543,
+      470,
+      730
+     ]
+    ],
+    "cabeca": [
+     390,
+     381,
+     689,
+     627
+    ],
+    "caixa": [
+     380,
+     391,
+     701,
+     1425
+    ]
+   },
+   "bloco": {
+    "y": 150,
+    "alinhar": "esquerda",
+    "largura": 936,
+    "manual": true
+   },
+   "recorte": "cta_recorte.png"
+  }
+ ]
+}

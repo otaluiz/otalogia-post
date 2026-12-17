@@ -271,3 +271,68 @@ body.single #carrossel { padding: 0; gap: 0; display: block; }
 /* textura grain (slide 3, "textura": "grain"): só o grão forte sobre o fundo liso, sem gradiente nem brilho de cor. */
 .tex-grain { display: none; }
 .slide.grain { --grao: var(--grao-grain, .32); }
+
+/* ---------- T3 icones translúcidos (fundo, atrás do texto) ---------- */
+.t3 .icones { position: absolute; inset: 0; z-index: 1; pointer-events: none; color: var(--quente); }
+.t3 .ic { position: absolute; opacity: .13; }
+.t3 .ic0 { width: calc(380 * var(--u)); right: calc(-60 * var(--u)); top: calc(150 * var(--u)); transform: rotate(-10deg); }
+.t3 .ic1 { width: calc(240 * var(--u)); right: calc(250 * var(--u)); top: calc(1080 * var(--u)); transform: rotate(8deg); opacity: .1; }
+.t3 .ic2 { width: calc(200 * var(--u)); left: calc(-40 * var(--u)); top: calc(1180 * var(--u)); transform: rotate(-6deg); opacity: .09; }
+.t3 .ic3 { width: calc(160 * var(--u)); left: calc(560 * var(--u)); top: calc(110 * var(--u)); transform: rotate(12deg); opacity: .08; }
+/* ---------- T2c colagem de fotos (polaroides inclinadas; texto sobe) ---------- */
+.t2c .colagem { position: absolute; z-index: 3; left: 0; right: 0; top: calc(760 * var(--u)); height: calc(560 * var(--u)); }
+.t2c .colagem .foto { position: absolute; width: calc(340 * var(--u)); height: calc(430 * var(--u)); background: var(--branco); padding: calc(14 * var(--u)) calc(14 * var(--u)) calc(44 * var(--u)); box-shadow: 0 calc(18 * var(--u)) calc(40 * var(--u)) rgba(0,0,0,.28); box-sizing: border-box; }
+.t2c .colagem .foto img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.t2c .colagem .f0 { left: calc(60 * var(--u)); top: calc(40 * var(--u)); transform: rotate(-7deg); }
+.t2c .colagem .f1 { left: calc(370 * var(--u)); top: 0; transform: rotate(3deg); z-index: 2; }
+.t2c .colagem .f2 { left: calc(680 * var(--u)); top: calc(60 * var(--u)); transform: rotate(9deg); }
+.t2c .colagem.n2 .f0 { left: calc(180 * var(--u)); } .t2c .colagem.n2 .f1 { left: calc(540 * var(--u)); }
+.t2c.com-colagem .content { top: calc(300 * var(--u)) !important; bottom: auto !important; transform: none !important; }
+
+/* ícone em imagem: PNG recortado (fundo transparente), translúcido */
+.t3 .ic.holo { opacity: .55; height: auto; }
+/* ---------- T2c stickers (recortes PNG com borda branca de adesivo, por cima da colagem) ---------- */
+.t2c .stickers { position: absolute; inset: 0; z-index: 6; pointer-events: none; }
+.t2c .st { position: absolute; width: calc(210 * var(--u)); filter: drop-shadow(calc(5 * var(--u)) 0 0 #fff) drop-shadow(calc(-5 * var(--u)) 0 0 #fff) drop-shadow(0 calc(5 * var(--u)) 0 #fff) drop-shadow(0 calc(-5 * var(--u)) 0 #fff) drop-shadow(0 calc(10 * var(--u)) calc(14 * var(--u)) rgba(0,0,0,.3)); }
+.t2c .s0 { left: calc(10 * var(--u)); top: calc(700 * var(--u)); transform: rotate(-14deg); }
+.t2c .s1 { right: calc(20 * var(--u)); top: calc(660 * var(--u)); transform: rotate(10deg); width: calc(190 * var(--u)); }
+.t2c .s2 { left: calc(330 * var(--u)); top: calc(1150 * var(--u)); transform: rotate(-6deg); width: calc(180 * var(--u)); }
+.t2c .s3 { right: calc(60 * var(--u)); top: calc(1170 * var(--u)); transform: rotate(16deg); width: calc(140 * var(--u)); }
+.t2c .s4 { left: calc(860 * var(--u)); top: calc(190 * var(--u)); transform: rotate(8deg); width: calc(150 * var(--u)); }
+.t2c .s5 { left: calc(60 * var(--u)); top: calc(250 * var(--u)); transform: rotate(-10deg); width: calc(130 * var(--u)); }
+.t2c .s0 { top: calc(880 * var(--u)); left: calc(0 * var(--u)); }
+.t2c .s1 { top: calc(880 * var(--u)); right: calc(0 * var(--u)); }
+/* T2c só com stickers (sem colagem): espalhados nos quatro cantos, em volta do texto */
+.t2c:not(.com-colagem) .s0 { left: calc(50 * var(--u)); top: calc(930 * var(--u)); width: calc(250 * var(--u)); transform: rotate(-12deg); right: auto; }
+.t2c:not(.com-colagem) .s1 { right: calc(60 * var(--u)); top: calc(170 * var(--u)); width: calc(250 * var(--u)); transform: rotate(10deg); left: auto; }
+.t2c:not(.com-colagem) .s2 { left: auto; right: calc(90 * var(--u)); top: calc(1000 * var(--u)); width: calc(260 * var(--u)); transform: rotate(8deg); }
+.t2c:not(.com-colagem) .s3 { right: auto; left: calc(110 * var(--u)); top: calc(260 * var(--u)); width: calc(160 * var(--u)); transform: rotate(-16deg); }
+.t2c:not(.com-colagem) .s4 { left: calc(470 * var(--u)); top: calc(1120 * var(--u)); width: calc(150 * var(--u)); }
+.t2c:not(.com-colagem) .s5 { left: calc(560 * var(--u)); top: calc(150 * var(--u)); width: calc(130 * var(--u)); }
+
+/* ---------- T2c colagem "zine": stickers P&B em retícula (borda de papel já no PNG, via sticker_zine.py) + acentos azuis ---------- */
+.t2c.zine .st { filter: none; }
+.t2c.zine .acentos { position: absolute; inset: 0; z-index: 7; pointer-events: none; color: #1d3cff; }
+.t2c.zine .acentos svg { position: absolute; }
+.t2c.zine .a0 { width: calc(150 * var(--u)); left: calc(250 * var(--u)); top: calc(960 * var(--u)); mix-blend-mode: multiply; }
+.t2c.zine .a1 { width: calc(330 * var(--u)); left: calc(640 * var(--u)); top: calc(1010 * var(--u)); }
+.t2c.zine .a2 { width: calc(70 * var(--u)); left: calc(930 * var(--u)); top: calc(420 * var(--u)); }
+.t2c.zine .a3 { width: calc(240 * var(--u)); left: calc(-40 * var(--u)); top: calc(160 * var(--u)); }
+.t2c.zine .a4 { width: calc(240 * var(--u)); left: calc(420 * var(--u)); top: calc(1300 * var(--u)); }
+.t2c.zine .a5 { width: calc(60 * var(--u)); left: calc(820 * var(--u)); top: calc(140 * var(--u)); transform: rotate(14deg); }
+.t2c.zine .a6 { width: calc(90 * var(--u)); left: calc(60 * var(--u)); top: calc(1220 * var(--u)); mix-blend-mode: multiply; opacity: .9; }
+/* zine: stickers maiores, espalhados */
+.t2c.zine .s0 { width: calc(360 * var(--u)) !important; left: calc(30 * var(--u)) !important; top: calc(1000 * var(--u)) !important; transform: rotate(-10deg) !important; }
+.t2c.zine .s1 { width: calc(290 * var(--u)) !important; right: calc(40 * var(--u)) !important; left: auto !important; top: calc(150 * var(--u)) !important; transform: rotate(9deg) !important; }
+.t2c.zine .s2 { width: calc(300 * var(--u)) !important; right: calc(60 * var(--u)) !important; left: auto !important; top: calc(960 * var(--u)) !important; transform: rotate(12deg) !important; }
+.t2c.zine .a6 { left: calc(440 * var(--u)); top: calc(190 * var(--u)); width: calc(70 * var(--u)); }
+/* zine: tamanho pela maior dimensão (sticker alto não invade o texto/rodapé) */
+.t2c.zine .st { width: auto !important; max-width: calc(330 * var(--u)); max-height: calc(300 * var(--u)); }
+/* área reservada do rodapé (handle + paginação): nenhum ícone/sticker/acento abaixo de ~1300u nem nos cantos de baixo */
+.t3 .ic2 { top: calc(960 * var(--u)); left: calc(-50 * var(--u)); }
+.t3 .ic1 { top: calc(1010 * var(--u)); }
+.t2c.zine .a4 { top: calc(1250 * var(--u)); }
+.t2c.zine .s0 { top: calc(960 * var(--u)) !important; }
+.t2c.zine .s2 { top: calc(930 * var(--u)) !important; }
+.t2c.zine .a3 { left: auto; right: calc(-40 * var(--u)); top: calc(560 * var(--u)); width: calc(180 * var(--u)); }
+.t3 .ic2 { top: calc(1130 * var(--u)); left: calc(-50 * var(--u)); width: calc(150 * var(--u)); }
