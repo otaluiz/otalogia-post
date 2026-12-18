@@ -21,10 +21,19 @@
    },
    "imagem": "capa_orig.png",
    "bloco": {
-    "y": 150,
+    "y": 140,
     "alinhar": "esquerda",
     "largura": 936,
     "manual": true
+   },
+   "sujeito": {
+    "rostos": [],
+    "cabeca": [
+     338,
+     430,
+     709,
+     633
+    ]
    }
   },
   {
@@ -38,23 +47,32 @@
     "posicao": "depois"
    },
    "imagem": "slide2_orig.png",
+   "recorte": "slide2_recorte.png",
    "sujeito": {
     "rostos": [],
+    "rostos_sujeito": [
+     [
+      341,
+      755,
+      563,
+      977
+     ]
+    ],
     "cabeca": [
-     426,
-     223,
-     687,
-     462
+     364,
+     701,
+     565,
+     835
     ],
     "caixa": [
-     263,
-     232,
-     877,
-     1240
+     244,
+     706,
+     844,
+     1274
     ]
    },
    "bloco": {
-    "y": 700,
+    "y": 190,
     "alinhar": "esquerda",
     "largura": 936
    }

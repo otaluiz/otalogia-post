@@ -20,44 +20,35 @@
     "posicao": "depois"
    },
    "imagem": "capa_orig.png",
+   "recorte": "capa_recorte.png",
    "sujeito": {
-    "rostos": [
+    "rostos": [],
+    "rostos_sujeito": [
      [
-      273,
-      676,
-      400,
-      803
-     ],
-     [
-      249,
-      826,
-      412,
-      1072
-     ],
-     [
-      535,
-      737,
-      870,
-      1072
+      364,
+      459,
+      942,
+      1037
      ]
     ],
     "cabeca": [
-     0,
-     281,
-     398,
-     554
+     470,
+     368,
+     875,
+     620
     ],
     "caixa": [
-     0,
      292,
+     378,
      1079,
      1439
     ]
    },
    "bloco": {
-    "y": 200,
-    "alinhar": "direita",
-    "largura": 560
+    "y": 90,
+    "alinhar": "esquerda",
+    "largura": 936,
+    "manual": true
    }
   },
   {
