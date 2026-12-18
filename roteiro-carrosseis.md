@@ -10,7 +10,7 @@ Atualizado em 2026-10-09.
 - Copy escrita com a skill `marketing-skills:copywriting` e revisada com `humanizer:humanizer` (slides e legenda).
 - Hook de no máximo 10 palavras. Uma ideia por slide, virada no meio, CTA de palavra-comentário.
 - Arco: capa T1b com o Luiz → slide 2 com foto do Luiz → miolo alternando papel (T2/T2c) e ink (T3) → CTA (T4 com foto escurecida 70%).
-- 3 imagens por carrossel no Higgsfield `soul_2` com o Soul "Luiz ota": capa, slide 2 e CTA, todas com o mesmo color grading (sombras ink, luz laranja), sempre sem texto. Nenhuma imagem sem o Luiz.
+- 3 imagens por carrossel no Higgsfield `soul_2` com o Soul "Luiz ota": capa, slide 2 e CTA, todas com o mesmo color grading (sombras ink, luz laranja), sempre sem texto. Nenhuma imagem sem o Luiz. Luiz sempre vestido (camiseta ou camisa): todo prompt leva `wearing a plain dark t-shirt, fully clothed`. Foto sem camisa é descartada, nunca entra no render.
 - T1b: personagem @luizota, gerado no Soul 2.0 (`soul_2` + Soul "Luiz ota"), capa e CTA com estéticas diferentes do banco `design-system/esteticas-editoriais.md`. Pose e cenário sempre diferentes do carrossel anterior: olho de peixe de cima, mão vindo pra câmera, estúdio de fundo liso colorido, objeto surreal. O texto fica atrás do recorte.
 - Todo carrossel com o Luiz (@luizota) na capa, no slide 2 e no CTA (regra de 2026-11-09: melhores resultados). Alternar T1b e Referência com capa T1b; o modelo de capa com imagem de hook sem o Luiz foi eliminado.
 - Pilares no mês: Descoberta, Autoridade, Identificação, Opinião e Conversão (Conversão no máximo 10% do feed).
