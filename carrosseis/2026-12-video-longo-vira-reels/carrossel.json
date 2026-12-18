@@ -23,29 +23,41 @@
    "sujeito": {
     "rostos": [
      [
-      436,
-      655,
-      581,
-      800
+      273,
+      676,
+      400,
+      803
+     ],
+     [
+      249,
+      826,
+      412,
+      1072
+     ],
+     [
+      535,
+      737,
+      870,
+      1072
      ]
     ],
     "cabeca": [
-     123,
-     614,
-     807,
-     770
+     0,
+     281,
+     398,
+     554
     ],
     "caixa": [
-     149,
-     620,
-     880,
-     1276
+     0,
+     292,
+     1079,
+     1439
     ]
    },
    "bloco": {
     "y": 200,
-    "alinhar": "esquerda",
-    "largura": 936
+    "alinhar": "direita",
+    "largura": 560
    }
   },
   {
@@ -58,7 +70,36 @@
     "texto": "{parada} no drive.",
     "posicao": "depois"
    },
-   "imagem": "slide2_orig.png"
+   "imagem": "slide2_orig.png",
+   "recorte": "slide2_recorte.png",
+   "sujeito": {
+    "rostos": [],
+    "rostos_sujeito": [
+     [
+      357,
+      788,
+      727,
+      1158
+     ]
+    ],
+    "cabeca": [
+     357,
+     788,
+     727,
+     1158
+    ],
+    "caixa": [
+     75,
+     390,
+     981,
+     1439
+    ]
+   },
+   "bloco": {
+    "y": 190,
+    "alinhar": "esquerda",
+    "largura": 936
+   }
   },
   {
    "template": "T3",
@@ -142,37 +183,30 @@
    "sujeito": {
     "rostos": [
      [
-      580,
-      911,
-      872,
-      1203
-     ],
-     [
-      145,
-      648,
-      555,
-      1058
+      15,
+      741,
+      479,
+      1205
      ]
     ],
     "cabeca": [
-     442,
-     773,
-     647,
-     930
+     95,
+     689,
+     404,
+     865
     ],
     "caixa": [
-     413,
-     779,
-     686,
+     0,
+     696,
+     998,
      1439
     ]
    },
    "bloco": {
-    "y": 190,
+    "y": 200,
     "alinhar": "direita",
     "largura": 936
-   },
-   "recorte": "cta_recorte.png"
+   }
   }
  ]
 }

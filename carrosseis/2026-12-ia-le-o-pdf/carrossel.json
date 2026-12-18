@@ -20,32 +20,11 @@
     "posicao": "depois"
    },
    "imagem": "capa_orig.png",
-   "sujeito": {
-    "rostos": [
-     [
-      276,
-      210,
-      793,
-      684
-     ]
-    ],
-    "cabeca": [
-     386,
-     183,
-     700,
-     478
-    ],
-    "caixa": [
-     110,
-     194,
-     947,
-     1439
-    ]
-   },
    "bloco": {
-    "y": 1000,
-    "alinhar": "direita",
-    "largura": 560
+    "y": 150,
+    "alinhar": "esquerda",
+    "largura": 936,
+    "manual": true
    }
   },
   {
@@ -58,7 +37,27 @@
     "texto": "tudo {redigitado}.",
     "posicao": "depois"
    },
-   "imagem": "slide2_orig.png"
+   "imagem": "slide2_orig.png",
+   "sujeito": {
+    "rostos": [],
+    "cabeca": [
+     426,
+     223,
+     687,
+     462
+    ],
+    "caixa": [
+     263,
+     232,
+     877,
+     1240
+    ]
+   },
+   "bloco": {
+    "y": 700,
+    "alinhar": "esquerda",
+    "largura": 936
+   }
   },
   {
    "template": "T3",
@@ -139,32 +138,30 @@
    "sujeito": {
     "rostos": [
      [
-      283,
-      543,
-      470,
-      730
+      329,
+      67,
+      717,
+      455
      ]
     ],
     "cabeca": [
-     390,
-     381,
-     689,
-     627
+     370,
+     16,
+     677,
+     335
     ],
     "caixa": [
-     380,
-     391,
-     701,
-     1425
+     10,
+     28,
+     1074,
+     1374
     ]
    },
    "bloco": {
-    "y": 150,
+    "y": 500,
     "alinhar": "esquerda",
-    "largura": 936,
-    "manual": true
-   },
-   "recorte": "cta_recorte.png"
+    "largura": 936
+   }
   }
  ]
 }

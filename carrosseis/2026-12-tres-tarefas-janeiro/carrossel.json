@@ -23,33 +23,27 @@
    "sujeito": {
     "rostos": [
      [
-      270,
-      261,
-      716,
-      669
-     ],
-     [
-      639,
-      1124,
-      835,
-      1320
+      346,
+      711,
+      695,
+      1060
      ]
     ],
     "cabeca": [
-     348,
-     169,
-     669,
-     468
+     401,
+     662,
+     646,
+     825
     ],
     "caixa": [
-     101,
-     181,
-     992,
-     1439
+     250,
+     669,
+     829,
+     1353
     ]
    },
    "bloco": {
-    "y": 700,
+    "y": 200,
     "alinhar": "esquerda",
     "largura": 936
    }
@@ -62,32 +56,36 @@
     "{REPETIDA}"
    ],
    "imagem": "slide2_orig.png",
-   "recorte": "slide2_recorte.png",
    "sujeito": {
-    "rostos": [],
-    "rostos_sujeito": [
+    "rostos": [
      [
-      311,
-      692,
-      723,
-      1032
+      330,
+      722,
+      542,
+      934
+     ],
+     [
+      192,
+      1038,
+      567,
+      1413
      ]
     ],
     "cabeca": [
-     406,
-     673,
-     641,
-     853
+     354,
+     723,
+     501,
+     802
     ],
     "caixa": [
-     138,
-     680,
-     1009,
-     1439
+     338,
+     726,
+     648,
+     1061
     ]
    },
    "bloco": {
-    "y": 190,
+    "y": 200,
     "alinhar": "esquerda",
     "largura": 936
    }
@@ -168,32 +166,35 @@
     "texto": "que eu te mando no direct"
    },
    "imagem": "cta_orig.png",
+   "recorte": "cta_recorte.png",
    "sujeito": {
-    "rostos": [
+    "rostos": [],
+    "rostos_sujeito": [
      [
-      322,
-      242,
-      714,
-      598
+      417,
+      670,
+      753,
+      972
      ]
     ],
     "cabeca": [
-     401,
-     188,
-     677,
-     482
+     478,
+     684,
+     690,
+     850
     ],
     "caixa": [
-     121,
-     199,
-     995,
-     1439
+     206,
+     691,
+     1018,
+     1387
     ]
    },
    "bloco": {
-    "y": 700,
+    "y": 150,
     "alinhar": "esquerda",
-    "largura": 936
+    "largura": 936,
+    "manual": true
    }
   }
  ]
