@@ -1,0 +1,135 @@
+{
+  "id": "2026-12-fechar-o-ano",
+  "meta": {
+    "serie": "PLANTA",
+    "data": "2026/12",
+    "personagem": "luizota",
+    "guia": {
+      "fonte": "guia/guia.json"
+    }
+  },
+  "slides": [
+    {
+      "template": "T1b",
+      "display": [
+        "FECHAR O ANO",
+        "OU DEIXAR PRESO"
+      ],
+      "emocao": {
+        "texto": "em [janeiro]?",
+        "posicao": "depois"
+      },
+      "gancho": "duas escolhas. uma semana.",
+      "imagem": "capa_orig.png",
+      "recorte": "capa_recorte.png",
+      "bloco": {
+        "y": 90,
+        "alinhar": "esquerda",
+        "largura": 936,
+        "manual": true
+      }
+    },
+    {
+      "template": "T2",
+      "display": [
+        "TODO ANO A MESMA",
+        "COISA EM JANEIRO"
+      ],
+      "emocao": {
+        "texto": "começando com {atraso}.",
+        "posicao": "depois"
+      },
+      "imagem": "slide2_orig.png",
+      "recorte": "slide2_recorte.png",
+      "bloco": {
+        "y": 190,
+        "alinhar": "esquerda",
+        "largura": 936
+      }
+    },
+    {
+      "template": "T3",
+      "display": [
+        "O QUE {TRAVAR}",
+        "O ANO QUE VEM"
+      ],
+      "lista": [
+        "Cobrança que você não mandou",
+        "Cliente sem retorno guardado",
+        "Proposta que ficou no e-mail",
+        "Tarefa que \"a gente resolve depois\""
+      ],
+      "textura": "grain"
+    },
+    {
+      "template": "T2",
+      "display": [
+        "RESOLVER AGORA",
+        "VALE DOBRADO"
+      ],
+      "emocao": {
+        "texto": "em {dezembro} ainda.",
+        "posicao": "depois"
+      }
+    },
+    {
+      "template": "T3",
+      "display": [
+        "COMO {FECHAR}"
+      ],
+      "lista": [
+        "Liste o que ficou em aberto em outubro",
+        "Escolha o que cabe em 2 horas",
+        "Mande um WhatsApp hoje mesmo",
+        "Arquive o que não resolve mais"
+      ],
+      "textura": "led"
+    },
+    {
+      "template": "T2c",
+      "display": [
+        "JANEIRO LIMPO",
+        "COMEÇA"
+      ],
+      "emocao": {
+        "texto": "em {dezembro}.",
+        "posicao": "depois"
+      },
+      "colagem_estilo": "zine"
+    },
+    {
+      "template": "T3",
+      "display": [
+        "QUEM FECHA",
+        "O ANO {CERTO}"
+      ],
+      "emocao": {
+        "texto": "abre o próximo livre.",
+        "posicao": "depois"
+      },
+      "textura": "led"
+    },
+    {
+      "template": "T4",
+      "display": [
+        "QUER A LISTA",
+        "PRA FECHAR"
+      ],
+      "emocao": {
+        "texto": "o [ano]?",
+        "posicao": "depois"
+      },
+      "cta": {
+        "acao": "Comenta FECHAR",
+        "texto": "que eu te mando no direct"
+      },
+      "imagem": "cta_orig.png",
+      "bloco": {
+        "y": 150,
+        "alinhar": "esquerda",
+        "largura": 936,
+        "manual": true
+      }
+    }
+  ]
+}

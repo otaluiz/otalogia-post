@@ -1,0 +1,134 @@
+{
+  "id": "2026-12-bio-do-instagram",
+  "meta": {
+    "serie": "DIAGNÓSTICO",
+    "data": "2026/12",
+    "personagem": "luizota",
+    "guia": {
+      "fonte": "guia/guia.json"
+    }
+  },
+  "slides": [
+    {
+      "template": "T1b",
+      "display": [
+        "SUA BIO TEM",
+        "5 SEGUNDOS"
+      ],
+      "emocao": {
+        "texto": "pra [segurar].",
+        "posicao": "depois"
+      },
+      "gancho": "o que a sua diz agora?",
+      "imagem": "capa_orig.png",
+      "recorte": "capa_recorte.png",
+      "bloco": {
+        "y": 90,
+        "alinhar": "esquerda",
+        "largura": 936,
+        "manual": true
+      }
+    },
+    {
+      "template": "T2",
+      "display": [
+        "O PERFIL ESTAVA",
+        "CHEIO DE VISITA"
+      ],
+      "emocao": {
+        "texto": "e ninguém {ficou}.",
+        "posicao": "depois"
+      },
+      "imagem": "slide2_orig.png",
+      "recorte": "slide2_recorte.png",
+      "bloco": {
+        "y": 190,
+        "alinhar": "esquerda",
+        "largura": 936
+      }
+    },
+    {
+      "template": "T3",
+      "display": [
+        "O QUE UMA BIO",
+        "{FRACA} FAZ"
+      ],
+      "lista": [
+        "Fala quem você é, não o que resolve",
+        "Usa palavras do seu segmento, não do cliente",
+        "Não tem próximo passo claro",
+        "Parece igual a 500 outros perfis"
+      ],
+      "textura": "grain"
+    },
+    {
+      "template": "T2",
+      "display": [
+        "O CLIENTE LÊ A BIO",
+        "E PERGUNTA"
+      ],
+      "emocao": {
+        "texto": "\"isso é {pra mim}?\"",
+        "posicao": "depois"
+      }
+    },
+    {
+      "template": "T3",
+      "display": [
+        "A BIO QUE {FUNCIONA}"
+      ],
+      "lista": [
+        "Diz para quem é (cliente, não você)",
+        "Fala o resultado, não o processo",
+        "Tem um CTA de um passo só",
+        "Cabe numa linha de celular"
+      ],
+      "textura": "led"
+    },
+    {
+      "template": "T2c",
+      "display": [
+        "BIO NÃO É CURRÍCULO",
+        "É UM"
+      ],
+      "emocao": {
+        "texto": "{convite}.",
+        "posicao": "depois"
+      },
+      "colagem_estilo": "zine"
+    },
+    {
+      "template": "T3",
+      "display": [
+        "TESTE {AGORA}"
+      ],
+      "emocao": {
+        "texto": "mostre pra alguém que não te conhece.",
+        "posicao": "depois"
+      },
+      "textura": "led"
+    },
+    {
+      "template": "T4",
+      "display": [
+        "QUER EU REVISAR",
+        "A SUA"
+      ],
+      "emocao": {
+        "texto": "[bio]?",
+        "posicao": "depois"
+      },
+      "cta": {
+        "acao": "Comenta BIO",
+        "texto": "que eu te dou um retorno direto"
+      },
+      "imagem": "cta_orig.png",
+      "bloco": {
+        "y": 150,
+        "alinhar": "esquerda",
+        "largura": 936,
+        "manual": true
+      }
+    }
+  ]
+}

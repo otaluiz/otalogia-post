@@ -1,0 +1,133 @@
+{
+  "id": "2026-12-preco-no-whatsapp",
+  "meta": {
+    "serie": "PERGUNTA DO DONO",
+    "data": "2026/12",
+    "personagem": "luizota",
+    "guia": {
+      "fonte": "guia/guia.json"
+    }
+  },
+  "slides": [
+    {
+      "template": "T1b",
+      "display": [
+        "O CLIENTE PERGUNTOU",
+        "O PREÇO E"
+      ],
+      "emocao": {
+        "texto": "[sumiu].",
+        "posicao": "depois"
+      },
+      "gancho": "não é o preço. é a resposta.",
+      "imagem": "capa_orig.png",
+      "recorte": "capa_recorte.png",
+      "bloco": {
+        "y": 90,
+        "alinhar": "esquerda",
+        "largura": 936,
+        "manual": true
+      }
+    },
+    {
+      "template": "T2",
+      "display": [
+        "\"QUANTO CUSTA?\"",
+        "\"DEPENDE.\""
+      ],
+      "emocao": {
+        "texto": "e o cliente {desaparece}.",
+        "posicao": "depois"
+      },
+      "imagem": "slide2_orig.png",
+      "recorte": "slide2_recorte.png",
+      "bloco": {
+        "y": 190,
+        "alinhar": "esquerda",
+        "largura": 936
+      }
+    },
+    {
+      "template": "T3",
+      "display": [
+        "POR QUE O \"DEPENDE\"\n{AFASTA}"
+      ],
+      "lista": [
+        "Parece que você não sabe cobrar",
+        "Obriga o cliente a pedir mais detalhes",
+        "Passa a bola de volta sem valor",
+        "O concorrente já mandou o número"
+      ],
+      "textura": "grain"
+    },
+    {
+      "template": "T2",
+      "display": [
+        "PREÇO NÃO É",
+        "O PROBLEMA"
+      ],
+      "emocao": {
+        "texto": "é a {forma} de falar.",
+        "posicao": "depois"
+      }
+    },
+    {
+      "template": "T3",
+      "display": [
+        "O {MODELO} QUE FUNCIONA"
+      ],
+      "lista": [
+        "Ancora: \"a partir de R$ X\"",
+        "Âncora + contexto: \"pra esse tipo de pedido\"",
+        "Próximo passo: \"te mando os detalhes?\"",
+        "Nunca: \"depende\" sozinho"
+      ],
+      "textura": "led"
+    },
+    {
+      "template": "T2c",
+      "display": [
+        "PREÇO CLARO",
+        "VENDE MAIS"
+      ],
+      "emocao": {
+        "texto": "do que {desconto}.",
+        "posicao": "depois"
+      },
+      "colagem_estilo": "zine"
+    },
+    {
+      "template": "T3",
+      "display": [
+        "CLIENTE QUE {SOME}"
+      ],
+      "emocao": {
+        "texto": "nunca estava pronto. o próximo está.",
+        "posicao": "depois"
+      },
+      "textura": "led"
+    },
+    {
+      "template": "T4",
+      "display": [
+        "QUER O SCRIPT",
+        "PARA FALAR"
+      ],
+      "emocao": {
+        "texto": "de [preço]?",
+        "posicao": "depois"
+      },
+      "cta": {
+        "acao": "Comenta PRECO",
+        "texto": "que eu te mando no direct"
+      },
+      "imagem": "cta_orig.png",
+      "bloco": {
+        "y": 150,
+        "alinhar": "esquerda",
+        "largura": 936,
+        "manual": true
+      }
+    }
+  ]
+}
