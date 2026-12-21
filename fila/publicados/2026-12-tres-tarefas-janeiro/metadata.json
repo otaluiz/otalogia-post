@@ -1,0 +1,73 @@
+{
+  "carousel_id": "2026-12-tres-tarefas-janeiro",
+  "cliente": "otalogia",
+  "data_criacao": "2026-12-17",
+  "status": "aprovado",
+  "postado": true,
+  "postado_em": "2026-12-21 15:08:36",
+  "post_id": "18124061297047041",
+  "ordem_fila": 1,
+  "serie": "PLANTA",
+  "tema": "3 TAREFAS PRA TIRAR DA MÃO antes de janeiro.",
+  "template": "T1-T2-T3-T2-T3-T2c-T3-T4",
+  "formato": "1080x1440",
+  "slides": [
+    {
+      "ordem": 1,
+      "arquivo": "slide-01.png",
+      "papel": "hook",
+      "texto": "3 TAREFAS PRA TIRAR DA MÃO antes de janeiro."
+    },
+    {
+      "ordem": 2,
+      "arquivo": "slide-02.png",
+      "papel": "tensao",
+      "texto": "O ANO TODO A MESMA TAREFA REPETIDA"
+    },
+    {
+      "ordem": 3,
+      "arquivo": "slide-03.png",
+      "papel": "desenvolvimento",
+      "texto": "COMO ACHAR AS TRÊS: Abra o WhatsApp e a agenda de dezembro; Anote o que você fez toda semana; Marque o que não pede decisão sua; Essas são as candidatas"
+    },
+    {
+      "ordem": 4,
+      "arquivo": "slide-04.png",
+      "papel": "desenvolvimento",
+      "texto": "AS QUE MAIS APARECEM são as mais chatas."
+    },
+    {
+      "ordem": 5,
+      "arquivo": "slide-05.png",
+      "papel": "desenvolvimento",
+      "texto": "AS CLÁSSICAS: Responder preço e horário; Confirmar agendamento; Mandar o mesmo orçamento; Lembrar quem esqueceu de pagar"
+    },
+    {
+      "ordem": 6,
+      "arquivo": "slide-06.png",
+      "papel": "desenvolvimento",
+      "texto": "COMEÇA POR UMA SÓ a que mais cansa."
+    },
+    {
+      "ordem": 7,
+      "arquivo": "slide-07.png",
+      "papel": "desenvolvimento",
+      "texto": "JANEIRO COMEÇA COM MENOS repetição."
+    },
+    {
+      "ordem": 8,
+      "arquivo": "slide-08.png",
+      "papel": "cta",
+      "texto": "QUER O PASSO A PASSO pra achar as suas? Comenta JANEIRO que eu te mando no direct"
+    }
+  ],
+  "legenda": "Antes de janeiro, vale olhar pra trás uma vez: o que você fez toda semana em dezembro que não precisava de você?\n\nAbra o WhatsApp e a agenda, anote o que se repetiu e marque o que não pede decisão sua. Responder preço e horário, confirmar agendamento, mandar o mesmo orçamento, lembrar quem esqueceu de pagar. Quase sempre está nessa lista.\n\nNão precisa automatizar tudo. Começa pela tarefa que mais cansa, testa por duas semanas e só depois parte pra próxima.\n\nComenta JANEIRO que eu te mando o passo a passo no direct.",
+  "hashtags": [
+    "#otalogia",
+    "#automacao",
+    "#pequenosnegocios",
+    "#produtividade",
+    "#inteligenciaartificial"
+  ],
+  "handle": "@otalogia"
+}
