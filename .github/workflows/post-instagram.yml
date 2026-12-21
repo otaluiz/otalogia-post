@@ -2,7 +2,7 @@ name: post-instagram
 
 # Publica o próximo carrossel aprovado (Drive 06-Aprovados-para-Postar) no @otalogia.
 # O agendador do GitHub atrasa e descarta execuções; por isso o cron é denso (igual ao aidealab):
-# a cada 15 min de 04:05 a 13:50 UTC. O publicador espera 06:00 Cuiabá e a trava diária
+# a cada 15 min de 04:05 a 13:50 UTC. O publicador espera 06:00 Cuiaba e a trava diária
 # (consulta à Graph API) impede post duplicado: disparos extras não fazem nada.
 on:
   schedule:
@@ -60,6 +60,7 @@ jobs:
           PASTA: ${{ github.event.inputs.carousel_folder }}
           TIPO: ${{ github.event.inputs.tipo || 'auto' }}
           FORCE: ${{ github.event.inputs.force }}
+          PERMITIR_ESTATICO: "1"
         run: |
           EXTRA=""; [ "$FORCE" = "true" ] && EXTRA="--force"
           python publicador/instagram_publisher.py --auto-next --queue-dir fila --tipo "$TIPO" ${PASTA:+--pasta "$PASTA"} $EXTRA
