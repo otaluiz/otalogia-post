@@ -6,7 +6,7 @@ name: post-instagram
 # (consulta à Graph API) impede post duplicado: disparos extras não fazem nada.
 on:
   schedule:
-    - cron: '5,20,35,50 4-13 * * *'
+    - cron: '5,20,35,50 4-13 * * 0,1,2,5'  # dom,seg,ter,sex (publisher so posta nesses dias)
   workflow_dispatch:
     inputs:
       carousel_folder:
