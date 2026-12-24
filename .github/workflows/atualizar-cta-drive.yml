@@ -7,6 +7,12 @@ on:
         description: "só listar, sem gravar"
         type: boolean
         default: false
+      pastas:
+        description: "só estas pastas, separadas por vírgula (junto com slides)"
+        default: ""
+      slides:
+        description: "números dos slides a trocar nelas, ex.: 1,8"
+        default: ""
 permissions:
   contents: read
 concurrency: drive
@@ -26,4 +32,6 @@ jobs:
           GOOGLE_DRIVE_CLIENT_ID: ${{ secrets.GOOGLE_DRIVE_CLIENT_ID }}
           GOOGLE_DRIVE_CLIENT_SECRET: ${{ secrets.GOOGLE_DRIVE_CLIENT_SECRET }}
           GOOGLE_DRIVE_REFRESH_TOKEN: ${{ secrets.GOOGLE_DRIVE_REFRESH_TOKEN }}
-        run: python automation/atualizar_cta_drive.py ${{ inputs.dry_run && '--dry-run' || '' }}
+          PASTAS: ${{ inputs.pastas }}
+          SLIDES: ${{ inputs.slides }}
+        run: python automation/atualizar_cta_drive.py ${{ inputs.dry_run && '--dry-run' || '' }} ${PASTAS:+--pastas "$PASTAS"} ${SLIDES:+--slides "$SLIDES"}

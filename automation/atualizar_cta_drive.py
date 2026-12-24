@@ -3,7 +3,7 @@ otalogia já enviados, com o render atual do repo. Procura a pasta pelo nome do 
 06-Aprovados-para-Postar (e nas subpastas dela) e sobe o PNG como nova revisão do mesmo arquivo (o histórico do
 Drive guarda a versão anterior). Roda no GitHub Actions (workflow atualizar-cta-drive.yml, secrets GOOGLE_DRIVE_*).
 
-Uso: python automation/atualizar_cta_drive.py [--dry-run]
+Uso: python automation/atualizar_cta_drive.py [--dry-run] [--pastas a,b --slides 1,8]  (com --pastas, troca só esses slides nelas)
 """
 import json
 import sys
@@ -17,6 +17,16 @@ from upload_drive import achar, filhos, servico  # noqa: E402
 DRY = "--dry-run" in sys.argv
 
 
+def opcao(nome):
+    v = sys.argv[sys.argv.index(nome) + 1] if nome in sys.argv else ""
+    return [x.strip() for x in v.split(",") if x.strip()]
+
+
+PASTAS, SLIDES = opcao("--pastas"), opcao("--slides")
+if bool(PASTAS) != bool(SLIDES):
+    sys.exit("--pastas e --slides andam juntos")
+
+
 def main():
     svc = servico()
     pastas = dict(filhos(svc, achar(svc, "Clientes/otalogia/04-Carrosseis"), True))
@@ -28,12 +38,14 @@ def main():
     feitos = 0
     for d in sorted(Path("carrosseis").iterdir()):
         cj = d / "carrossel.json"
-        if not cj.exists() or d.name not in pastas:
+        if not cj.exists() or d.name not in pastas or (PASTAS and d.name not in PASTAS):
             continue
         slides = json.loads(cj.read_text(encoding="utf-8"))["slides"]
         alvos = [f"slide-{len(slides):02d}.png"]
         if len(slides) > 3 and slides[2].get("template") == "T3" and not slides[2].get("imagem"):
             alvos.append("slide-03.png")
+        if PASTAS:
+            alvos = [f"slide-{int(n):02d}.png" for n in SLIDES]
         no_drive = filhos(svc, pastas[d.name])
         for arq in alvos:
             local, fid = d / "png" / arq, no_drive.get(arq)
