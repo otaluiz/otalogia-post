@@ -16,7 +16,7 @@
    ],
    "corpo": "4 coisas que deviam ficar fora do chat.",
    "recorte": "capa_recorte.png",
-   "recorte_largura": 540,
+   "recorte_largura": 487,
    "etiqueta": "CONFERE AÍ",
    "imagem": "capa_fundo.jpg",
    "recorte_lado": "direita"
@@ -508,7 +508,7 @@
    ],
    "corpo": "Sócio, estagiário ou aquele amigo que resolve a vida no chat.",
    "imagem": "cta_foto.jpg",
-   "foco": "50% 40%",
+   "foco": "50% 30%",
    "acoes": [
     "MANDA PRA 1 PESSOA"
    ],

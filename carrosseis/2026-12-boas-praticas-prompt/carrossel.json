@@ -16,7 +16,7 @@
    ],
    "corpo": "Cada uma que falta deixa a resposta mais genérica.",
    "recorte": "capa_recorte.png",
-   "recorte_largura": 560,
+   "recorte_largura": 491,
    "etiqueta": "CONTA AÍ",
    "imagem": "capa_fundo.jpg"
   },
@@ -510,7 +510,7 @@
    ],
    "corpo": "Comenta o número e qual delas você sempre esquece.",
    "imagem": "cta_foto.jpg",
-   "foco": "50% 20%",
+   "foco": "50% 30%",
    "acoes": [
     "COMENTA 1 A 5"
    ],

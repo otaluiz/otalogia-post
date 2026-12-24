@@ -16,7 +16,7 @@
    ],
    "corpo": "R$ 39 parece pouco. Olha a conta do ano.",
    "recorte": "capa_recorte.png",
-   "recorte_largura": 750,
+   "recorte_largura": 749,
    "recorte_lado": "direita",
    "etiqueta": "ABRE A FATURA",
    "imagem": "capa_fundo.jpg"
@@ -360,7 +360,7 @@
    ],
    "corpo": "Comenta só o número, sem dizer o valor.",
    "imagem": "cta_foto.jpg",
-   "foco": "50% 35%",
+   "foco": "50% 30%",
    "acoes": [
     "COMENTA QUANTAS"
    ],
