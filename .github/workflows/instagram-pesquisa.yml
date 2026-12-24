@@ -3,7 +3,7 @@ name: instagram-pesquisa
 on:
   workflow_dispatch:
   schedule:
-    - cron: "0 12 * * 0"  # domingo 9h BRT: o agendador do GitHub atrasa horas e a rotina de roteiro roda segunda 7h52
+    - cron: "0 12 * * 0,3"  # domingo e quarta 9h BRT, 90 posts por coleta (cerca de US$ 2/mês, cabe no grátis do Apify): o agendador do GitHub atrasa horas e a rotina de roteiro roda segunda 7h52
   push:
     paths: [pesquisa/instagram/alvos.txt]
 permissions:
@@ -26,7 +26,7 @@ jobs:
           perfis=$(grep '^@' pesquisa/instagram/alvos.txt | tr -d '@' | jq -R . | jq -sc .)
           run apify~instagram-profile-scraper "{\"usernames\":$perfis}" > "$out/perfis.json"
           for h in $(grep '^#' pesquisa/instagram/alvos.txt | tr -d '#'); do
-            run apify~instagram-hashtag-scraper "{\"hashtags\":[\"$h\"],\"resultsLimit\":30}" > "$out/hashtag-$h.json" || echo "falhou: $h"
+            run apify~instagram-hashtag-scraper "{\"hashtags\":[\"$h\"],\"resultsLimit\":15}" > "$out/hashtag-$h.json" || echo "falhou: $h"
           done
       - name: Commit
         run: |
