@@ -62,6 +62,24 @@
   function pad2(n) { return (n < 10 ? '0' : '') + n; }
 
   /* ---------- estilo post (P1 capa, P2 conteúdo, P3 CTA) ---------- */
+  // visual do P2: foto em card (imagem) ou, sem card, pixel art, ASCII ou só tipografia (estilos)
+  var VISUAIS = ['imagem', 'pixel', 'ascii', 'estilos'];
+  var ESTILOS = ['gigante', 'contorno', 'quente', 'serifa'];
+  var CORES_PIXEL = { k: 'var(--ink)', q: 'var(--quente)', p: 'var(--papel)', b: 'var(--branco)', s: 'var(--papel-sombra)' };
+  function validarVisual(s, p, errors) {
+    var tem = VISUAIS.filter(function (k) { return s[k] !== undefined; });
+    if (tem.length !== 1) errors.push(p + 'P2 pede exatamente um visual (' + VISUAIS.join(', ') + '), veio ' + (tem.join(' + ') || 'nenhum'));
+    if (s.fundo !== undefined && ['papel', 'ink', 'quente'].indexOf(s.fundo) < 0) errors.push(p + 'fundo: papel, ink ou quente');
+    if (s.pixel !== undefined) {
+      if (!Array.isArray(s.pixel) || !s.pixel.length) errors.push(p + 'pixel: lista de cenas');
+      else s.pixel.forEach(function (c, k) {
+        var g = c && c.grade;
+        if (!Array.isArray(g) || !g.length || g.some(function (l) { return typeof l !== 'string' || l.length !== g[0].length || /[^.kqpbs]/.test(l); })) errors.push(p + 'pixel ' + (k + 1) + ': grade com linhas do mesmo tamanho, usando só . k q p b s');
+      });
+    }
+    if (s.ascii !== undefined && (!Array.isArray(s.ascii) || !s.ascii.length || s.ascii.some(function (l) { return typeof l !== 'string' || /[^\x20-\x7e]/.test(l.replace(/[À-ÿ]/g, '')); }))) errors.push(p + 'ascii: lista de linhas, só caracteres de teclado');
+    if (s.estilos !== undefined && (!Array.isArray(s.estilos) || s.estilos.length !== (s.display || []).length || s.estilos.some(function (e) { return ESTILOS.indexOf(e) < 0; }))) errors.push(p + 'estilos: um por linha do display (' + ESTILOS.join(', ') + ')');
+  }
   function validarPost(sl) {
     var errors = [], n = sl.length;
     if (!tema().avatar) errors.push('estilo post exige "avatar" no tema.json');
@@ -70,7 +88,8 @@
       if (s.template !== esperado) errors.push(p + 'esperado ' + esperado + ', veio "' + s.template + '" (estilo post: P1, P2..., P3)');
       if (!Array.isArray(s.display) || !s.display.length) errors.push(p + 'display deve ser lista de linhas');
       else if (marcadores(s.display.join(' ')) > 1) errors.push(p + 'mais de um marcador');
-      if (!s.imagem) errors.push(p + 'imagem obrigatória');
+      if (s.template === 'P2') validarVisual(s, p, errors);
+      else if (!s.imagem && !(s.template === 'P1' && s.painel && s.recorte)) errors.push(p + 'imagem obrigatória (na capa, ou painel + recorte)');
       if (s.template !== 'P3' && !s.chip) errors.push(p + 'chip obrigatório');
       if (s.recorte && s.template !== 'P1') errors.push(p + 'no estilo post, recorte só no P1');
       if (s.template === 'P3' && (!Array.isArray(s.acoes) || !s.acoes.length || s.acoes.length > 3)) errors.push(p + 'acoes: de 1 a 3');
@@ -81,28 +100,62 @@
   }
   var RAIOS = '<svg class="p-raios" viewBox="-50 -50 100 100" stroke="currentColor" stroke-width="8">' + [0, 30, 60, 90, 120, 150].map(function (a) { return '<path d="M-50 0H50" transform="rotate(' + a + ')"/>'; }).join('') + '</svg>';
   var SELO = '<svg class="p-selo" viewBox="0 0 24 24"><path d="M12 0l3.6 2.4 4.3.3 1.4 4.1L24 12l-2.7 5.2-1.4 4.1-4.3.3L12 24l-3.6-2.4-4.3-.3-1.4-4.1L0 12l2.7-5.2 1.4-4.1 4.3-.3z" fill="var(--quente)"/><path d="M7 12.4l3.3 3.2L17 8.8" fill="none" stroke="var(--ink)" stroke-width="2.8"/></svg>';
+  function visualPost(s) {
+    if (s.estilos) return '';
+    if (s.ascii) return '<div class="p-visual"><pre class="p-ascii">' + s.ascii.map(marcar).join('\n') + '</pre></div>';
+    return '<div class="p-visual p-pixels">' + s.pixel.map(function (c) {
+      var w = c.grade[0].length, px = '';
+      c.grade.forEach(function (l, y) {
+        l.replace(/([^.])\1*/g, function (m, cor, x) { px += '<rect x="' + x + '" y="' + y + '" width="' + m.length + '" height="1" fill="' + CORES_PIXEL[cor] + '"/>'; });
+      });
+      return '<div class="p-cena">' + '<div>' + (c.rotulo ? '<span class="p-pill">' + esc(c.rotulo) + '</span>' : '') + '</div>' +
+        '<svg viewBox="0 0 ' + w + ' ' + c.grade.length + '" shape-rendering="crispEdges">' + px + '</svg>' +
+        '<div class="p-legenda">' + [].concat(c.legenda || []).map(function (l) { return '<span>' + esc(l) + '</span>'; }).join('') + '</div></div>';
+    }).join('') + '</div>';
+  }
   function slidePost(s, i, total) {
     var tm = tema(), t = s.template;
-    var foto = '<div class="p-foto"><div class="p-tela"><img src="' + esc(s.imagem) + '" alt="" style="object-position:' + esc(s.foco || '50% 50%') + ';transform:scale(' + (Number(s.zoom) || 1) + ')"></div>' +
-      (s.recorte ? '<div class="p-pop"><img src="' + esc(s.recorte) + '" alt="" style="width:' + (Number(s.recorte_largura) || 480) / 936 * 100 + '%"></div>' : '') +
-      (t === 'P1' ? RAIOS + (s.etiqueta ? '<span class="p-pill quente p-etiqueta">' + esc(s.etiqueta) + '</span>' : '') : '<i class="p-fita a"></i><i class="p-fita b"></i>') + '</div>';
+    var tela = s.imagem ? '<img src="' + esc(s.imagem) + '" alt="" style="object-position:' + esc(s.foco || '50% 50%') + ';transform:scale(' + (Number(s.zoom) || 1) + ')">'
+      : '<div class="p-painel">' + new Array(60).join(esc(s.painel) + ' ') + '</div>';
+    var foto = s.template === 'P2' && !s.imagem ? visualPost(s) : '<div class="p-foto"><div class="p-tela">' + tela + '</div>' +
+      (s.recorte ? '<div class="p-pop' + (s.recorte_lado === 'esquerda' ? ' esq' : '') + '"><img src="' + esc(s.recorte) + '" alt="" style="width:' + (Number(s.recorte_largura) || 480) / 936 * 100 + '%"></div>' : '') +
+      (t === 'P1' ? RAIOS + (s.etiqueta ? '<span class="p-pill' + (s.imagem ? ' quente' : '') + ' p-etiqueta">' + esc(s.etiqueta) + '</span>' : '') : '<i class="p-fita a"></i><i class="p-fita b"></i>') + '</div>';
     return '<div class="p-topo"><span class="p-avatar"><img src="' + esc(tm.avatar) + '" alt=""></span><div class="p-id"><div class="p-nome">' + esc(tm.nome) + (tm.selo ? SELO : '') + '</div><div class="p-handle">' + esc(tm.handle) + '</div></div>' +
       '<span class="p-num">' + pad2(i + 1) + ' / ' + pad2(total) + '</span></div>' +
       '<div class="p-corpo">' + (s.chip ? '<div class="p-chip"><span class="p-pill">' + esc(s.chip) + '</span>' + (t === 'P2' ? RAIOS : '') + '</div>' : '') +
-      '<div class="p-titulo">' + marcar(s.display.join(' ')) + '</div>' + (s.corpo ? '<div class="p-texto">' + esc(s.corpo) + '</div>' : '') +
+      (s.estilos ? '<div class="p-tipo">' + s.display.map(function (l, k) { return '<div class="' + s.estilos[k] + '"><span>' + esc(l) + '</span></div>'; }).join('') + '</div>' : '<div class="p-titulo">' + marcar(s.display.join(' ')) + '</div>') + (s.corpo ? '<div class="p-texto">' + esc(s.corpo) + '</div>' : '') +
       (t === 'P3' ? '<div class="p-cta">' + foto + '<div class="p-lado">' + s.acoes.map(function (a, k) { return '<span class="p-pill' + (k ? '' : ' quente') + '">' + esc(a) + '</span>'; }).join('') + RAIOS +
         '<div class="p-texto">' + esc(s.segue || 'Segue pra mais dicas de IA:') + '</div><div class="p-nome">' + esc(tm.handle) + '</div></div></div>' : foto) + '</div>' +
       (t === 'P3' ? '' : '<div class="p-rodape"><span class="p-ref">' + (s.ref ? 'REF · ' + esc(s.ref) : '') + '</span><span class="p-pill p-arrasta">arrasta<svg viewBox="0 0 48 26" fill="none" stroke="var(--quente)" stroke-width="4"><path d="M0 13h45M33 2l12 11-12 11"/></svg></span></div>');
+  }
+  // slide só de texto: a maior escala em que as linhas cabem na largura e na altura
+  function ajustarTipo(el, root, u) {
+    var corpo = el.querySelector('.p-corpo'), fs = 420;
+    for (var i = 0; i < 60; i++) {
+      root.style.setProperty('--ptipo', fs);
+      var w = 0; el.querySelectorAll('.p-tipo span').forEach(function (x) { w = Math.max(w, x.getBoundingClientRect().width); });
+      if (w / u <= 936 && corpo.scrollHeight <= corpo.clientHeight) break;
+      fs *= .97;
+    }
+    return { fs: Math.round(fs), efs: 0 };
   }
   // título e texto encolhem até sobrar altura mínima de foto; depois desenha o marca-texto atrás das letras
   function ajustarPost(el, s) {
     var root = el.querySelector('.s'), u = el.getBoundingClientRect().width / 1080, fs = s.template === 'P1' ? 96 : 78;
     var min = s.template === 'P3' ? 640 : 400, h = 0;
+    if (s.estilos) return ajustarTipo(el, root, u);
+    if (s.template === 'P2' && !s.imagem) min = 520;
     for (var i = 0; i < 20; i++) {
       root.style.setProperty('--ptit', fs);
-      h = el.querySelector('.p-foto').getBoundingClientRect().height / u;
+      h = el.querySelector('.p-foto, .p-visual').getBoundingClientRect().height / u;
       if (h >= min) break;
       fs *= 0.95;
+    }
+    if (s.ascii) {  // a maior fonte em que o desenho inteiro cabe na área
+      var pre = el.querySelector('.p-ascii'), cx = pre.parentNode.getBoundingClientRect();
+      root.style.setProperty('--pasc', 100);
+      var pr = pre.getBoundingClientRect();
+      root.style.setProperty('--pasc', Math.min(40, 100 * Math.min(cx.width / pr.width, cx.height / pr.height) * .99));
     }
     var tit = el.querySelector('.p-titulo'), b = tit.getBoundingClientRect();
     Array.prototype.forEach.call(tit.querySelectorAll('.hl'), function (x) {
@@ -301,7 +354,7 @@
     var el = document.createElement('div');
     el.className = 'slide ' + String(s.template).toLowerCase() + (s.template === 'T2' && s.imagem !== undefined ? ' com-foto' : '') + (s.template === 'T4' && s.imagem !== undefined ? ' com-foto' : '') + (s.recorte && ['T1', 'T1b', 'T2', 'T4'].indexOf(s.template) >= 0 ? ' camadas' : '') + (s.template === 'T4' && s.recorte && s.texto === 'topo' ? ' texto-topo' : '') + (s.bloco || s.sujeito ? ' lay' : '') + (s.recorte && (s.template === 'T1' || s.template === 'T2' || s.bloco || s.sujeito) ? ' cam2' : '') + (s.template === 'T1b' ? ' fundo-' + (s.fundo === 'papel' ? 'papel' : 'ink') : '') + (s.rodape === 'claro' ? ' rodape-claro' : '') + (s.texto_frente ? ' texto-frente' : '') + (s.colagem && s.template === 'T2c' ? ' com-colagem' : '') + (s.colagem_estilo === 'zine' && s.template === 'T2c' ? ' zine' : '');
     el.dataset.n = i + 1;
-    if (POST.indexOf(s.template) >= 0) { el.classList.add('post'); el.innerHTML = '<div class="s">' + slidePost(s, i, total) + '</div>'; return el; }
+    if (POST.indexOf(s.template) >= 0) { el.classList.add('post'); if (s.fundo) el.classList.add('f-' + s.fundo); el.innerHTML = '<div class="s">' + slidePost(s, i, total) + '</div>'; return el; }
     var meta = data.meta || {}, tm = tema();
     // topo só com ano/mês; a posição no carrossel fica nas bolinhas do rodapé
     var dots = '';

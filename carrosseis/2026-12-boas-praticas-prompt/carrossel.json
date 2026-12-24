@@ -7,28 +7,165 @@
  "slides": [
   {
    "template": "P1",
-   "chip": "BOAS PRÁTICAS",
+   "chip": "TESTE RÁPIDO",
    "display": [
-    "Sua IA só dá resposta genérica?",
-    "{Faz isso.}"
+    "Teu último prompt tinha {quantas} dessas 5 coisas?"
    ],
-   "corpo": "5 hábitos que mudam a resposta já no próximo pedido.",
-   "imagem": "../2026-10-site-invisivel/capa.png",
-   "foco": "50% 62%",
-   "recorte": "../2026-11-bio-responde/cta_recorte.png",
-   "recorte_largura": 560,
-   "etiqueta": "TESTA HOJE",
-   "ref": "Google: \"prompts de IA\" entre os destaques das buscas no Brasil em 2026 (A Crítica, dez/2026)"
+   "corpo": "Cada uma que falta deixa a resposta mais genérica.",
+   "painel": "Claro! Aqui está um post incrível para o seu negócio. No mundo de hoje, a presença digital é essencial.",
+   "recorte": "capa_recorte.png",
+   "recorte_largura": 760,
+   "recorte_lado": "esquerda",
+   "etiqueta": "CONTA AÍ"
+  },
+  {
+   "template": "P2",
+   "fundo": "ink",
+   "chip": "O PROBLEMA",
+   "display": [
+    "pedido",
+    "VAGO,",
+    "resposta",
+    "VAGA."
+   ],
+   "estilos": [
+    "serifa",
+    "gigante",
+    "serifa",
+    "contorno"
+   ],
+   "corpo": "A IA preenche o que você não disse com o mais comum da internet. Por isso o texto sai igual ao de todo mundo."
   },
   {
    "template": "P2",
    "chip": "#01 · CONTEXTO",
    "display": [
-    "Dê {contexto} antes do pedido."
+    "Diga {quem é você} e pra quem é."
    ],
-   "corpo": "Quem é você, pra quem é e qual o objetivo. \"Escreve um post\" vira \"post pra minha loja de roupas, público de 25 a 35, tom leve\".",
-   "imagem": "../2026-10-tarde-por-semana/slide2_raw.png",
-   "foco": "50% 60%"
+   "pixel": [
+    {
+     "rotulo": "SEM",
+     "grade": [
+      ".kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk.",
+      "kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk",
+      "kbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbk",
+      "kbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbk",
+      "kbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbk",
+      "kbbbbbbbbbbbbbbbbbbqqqqqqbbbbbbbbbbbbbbbbbbk",
+      "kbbbbbbbbbbbbbbbbbqqqqqqqqbbbbbbbbbbbbbbbbbk",
+      "kbbbbbbbbbbbbbbbbqqqbbbbqqqbbbbbbbbbbbbbbbbk",
+      "kbbbbbbbbbbbbbbbbqqbbbbbbqqbbbbbbbbbbbbbbbbk",
+      "kbbbbbbbbbbbbbbbbbbbbbbbqqqbbbbbbbbbbbbbbbbk",
+      "kbbbbbbbbbbbbbbbbbbbbbqqqqbbbbbbbbbbbbbbbbbk",
+      "kbbbbbbbbbbbbbbbbbbbbqqqbbbbbbbbbbbbbbbbbbbk",
+      "kbbbbbbbbbbbbbbbbbbbbqqbbbbbbbbbbbbbbbbbbbbk",
+      "kbbbbbbbbbbbbbbbbbbbbqqbbbbbbbbbbbbbbbbbbbbk",
+      "kbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbk",
+      "kbbbbbbbbbbbbbbbbbbbbqqbbbbbbbbbbbbbbbbbbbbk",
+      "kbbbbbbbbbbbbbbbbbbbbqqbbbbbbbbbbbbbbbbbbbbk",
+      "kbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbk",
+      "kbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbk",
+      "kbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbk",
+      "kbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbk",
+      "kbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbk",
+      "kbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbk",
+      "kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk",
+      ".kkkkkkkkkkkkkkkkkkkbbbkkkkkkkkkkkkkkkkkkkk.",
+      "...................kkbbk....................",
+      "....................kkbk....................",
+      ".....................kkk....................",
+      "......................kk....................",
+      "............................................",
+      ".....................qq.....................",
+      ".....................qq.....................",
+      ".....................kk.....................",
+      ".....................kk.....................",
+      "..............kkkkkkkkkkkkkkkk..............",
+      ".............kkkkkkkkkkkkkkkkkk.............",
+      ".............kkkppppppppppppkkk.............",
+      ".............kkkppkkppppkkppkkk.............",
+      ".............kkkppkkppppkkppkkk.............",
+      ".............kkkppppppppppppkkk.............",
+      ".............kkkppppppppppppkkk.............",
+      ".............kkkppppkkkkppppkkk.............",
+      ".............kkkppppppppppppkkk.............",
+      ".............kkkkkkkkkkkkkkkkkk.............",
+      "..............kkkkkkkkkkkkkkkk..............",
+      "............................................",
+      "...............kk.kkkkkkkk.kk...............",
+      "...............kk.kkkkkkkk.kk...............",
+      "...............kk.kkkqqkkk.kk...............",
+      "...............kk.kkkqqkkk.kk...............",
+      "...............kk.kkkkkkkk.kk...............",
+      "..................kkkkkkkk..................",
+      "............................................",
+      "..................kkk..kkk..................",
+      "..................kkk..kkk.................."
+     ],
+     "legenda": "\"escreve um post\""
+    },
+    {
+     "rotulo": "COM",
+     "grade": [
+      ".kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk.",
+      "kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk",
+      "kbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbk",
+      "kbbbbbbbkkkkkkkkkkkkkkkkkkkkkkkkkkkkbbbbbbbk",
+      "kbbbbbbbkkkkkkkkkkkkkkkkkkkkkkkkkkkkbbbbbbbk",
+      "kbbbbbbbkkkkkkkkkkkkkkkkkkkkkkkkkkkkbbbbbbbk",
+      "kbbbbbbbqqqqppppqqqqppppqqqqppppqqqqbbbbbbbk",
+      "kbbbbbbbqqqqppppqqqqppppqqqqppppqqqqbbbbbbbk",
+      "kbbbbbbbqqqqppppqqqqppppqqqqppppqqqqbbbbbbbk",
+      "kbbbbbbbqqqqppppqqqqppppqqqqppppqqqqbbbbbbbk",
+      "kbbbbbbbqqqqppppqqqqppppqqqqppppqqqqbbbbbbbk",
+      "kbbbbbbbbqqbbppbbqqbbppbbqqbbppbbqqbbbbbbbbk",
+      "kbbbbbbbbkkkkkkkkkkkkkkkkkkkkkkkkkkbbbbbbbbk",
+      "kbbbbbbbbkkpppppppppppppkkqqqqqqqkkbbbbbbbbk",
+      "kbbbbbbbbkkpppkkpkkpppppkkqqqqqqqkkbbbbbbbbk",
+      "kbbbbbbbbkkpppkkkkkpppppkkqqqqqqqkkbbbbbbbbk",
+      "kbbbbbbbbkkppppkkkppppppkkqqqqqqqkkbbbbbbbbk",
+      "kbbbbbbbbkkppppkkkppppppkkqqqqqkqkkbbbbbbbbk",
+      "kbbbbbbbbkkppppkkkppppppkkqqqqqqqkkbbbbbbbbk",
+      "kbbbbbbbbkkpppppppppppppkkqqqqqqqkkbbbbbbbbk",
+      "kbbbbbbbbkkkkkkkkkkkkkkkkkqqqqqqqkkbbbbbbbbk",
+      "kbbbbbbkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkbbbbbbk",
+      "kbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbk",
+      "kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk",
+      ".kkkkkkkkkkkkkkkkkkkbbbkkkkkkkkkkkkkkkkkkkk.",
+      "...................kkbbk....................",
+      "....................kkbk....................",
+      ".....................kkk....................",
+      "......................kk....................",
+      "............................................",
+      ".....................qq.....................",
+      ".....................qq.....................",
+      ".....................kk.....................",
+      ".....................kk.....................",
+      "..............kkkkkkkkkkkkkkkk..............",
+      ".............kkkkkkkkkkkkkkkkkk.............",
+      ".............kkkppppppppppppkkk.............",
+      ".............kkkppqqppppqqppkkk.............",
+      ".............kkkppqqppppqqppkkk.............",
+      ".............kkkppqqppppqqppkkk.............",
+      ".............kkkppppppppppppkkk.............",
+      ".............kkkpppkkkkkkpppkkk.............",
+      ".............kkkppppkkkkppppkkk.............",
+      ".............kkkkkkkkkkkkkkkkkk.............",
+      "..............kkkkkkkkkkkkkkkk..............",
+      "...............kk...........................",
+      "...............kk.kkkkkkkk.kk...............",
+      "...............kk.kkkkkkkk.kk...............",
+      "...............kk.kkkqqkkk.kk...............",
+      "..................kkkqqkkk.kk...............",
+      "..................kkkkkkkk.kk...............",
+      "..................kkkkkkkk..................",
+      "............................................",
+      "..................kkk..kkk..................",
+      "..................kkk..kkk.................."
+     ],
+     "legenda": "\"post pra minha loja de roupas, público de 25 a 35, tom leve\""
+    }
+   ]
   },
   {
    "template": "P2",
@@ -36,51 +173,146 @@
    "display": [
     "Mostre um {exemplo} do que você quer."
    ],
-   "corpo": "Cole um texto, print ou modelo que você gosta. A IA copia um estilo muito melhor do que entende uma descrição.",
+   "corpo": "Cole um texto, print ou modelo que você gosta. A IA copia um estilo bem melhor do que adivinha.",
    "imagem": "../2026-10-balcao-whatsapp/slide2_raw.png",
    "foco": "50% 55%"
   },
   {
    "template": "P2",
+   "fundo": "ink",
    "chip": "#03 · FORMATO",
    "display": [
     "Peça o {formato} da resposta."
    ],
-   "corpo": "Lista, tabela, 3 opções, até 100 palavras. Dizer o formato evita textão e economiza revisão.",
-   "imagem": "../2026-10-preco-some/slide2_raw.png"
+   "ascii": [
+    "você > 3 ideias de post em tabela:",
+    "       dia, tema e primeira frase",
+    "",
+    "              |",
+    "              v",
+    "",
+    "+-----+-----------+---------------------+",
+    "| [DIA] | TEMA      | PRIMEIRA FRASE      |",
+    "+-----+-----------+---------------------+",
+    "| seg | bastidor  | \"Chegou caixa nova\" |",
+    "| qua | dúvida    | \"Encolhe na lava?\"  |",
+    "| sex | promoção  | \"Só até sábado\"     |",
+    "+-----+-----------+---------------------+"
+   ],
+   "corpo": "Lista, tabela, 3 opções, até 100 palavras."
   },
   {
    "template": "P2",
+   "fundo": "quente",
    "chip": "#04 · ETAPAS",
    "display": [
-    "Divida o pedido em {etapas}."
+    "Vá por {etapas}, um degrau por vez."
    ],
-   "corpo": "Primeiro o plano, depois cada parte. Pedido gigante de uma vez costuma sair raso.",
-   "imagem": "../2026-10-custo-real/slide2_raw.png"
+   "corpo": "Pedido gigante de uma vez costuma sair raso. Aprove cada parte antes de pedir a próxima.",
+   "pixel": [
+    {
+     "grade": [
+      "................................................................................................",
+      "................................................................................bbkkbbkkk.......",
+      "................................................................................bbkkbbkkk.......",
+      "................................................................................kkbbkkbbk.......",
+      "...........................................................qq...................kkbbkkbbk.......",
+      "...........................................................qq...................bbkkbbkkk.......",
+      "...........................................................kk...................bbkkbbkkk.......",
+      "...........................................................kk...........................k.......",
+      "....................................................kkkkkkkkkkkkkkkk....................k.......",
+      "...................................................kkkkkkkkkkkkkkkkkk...................k.......",
+      "...................................................kkkppppppppppppkkk...................k.......",
+      "...................................................kkkppqqppppqqppkkk...................k.......",
+      "...................................................kkkppqqppppqqppkkk...................k.......",
+      "...................................................kkkppqqppppqqppkkk...................k.......",
+      "...................................................kkkppppppppppppkkk...................k.......",
+      "...................................................kkkpppkkkkkkpppkkk...................k.......",
+      "...................................................kkkppppkkkkppppkkk...................k.......",
+      "...................................................kkkkkkkkkkkkkkkkkk...................k.......",
+      "....................................................kkkkkkkkkkkkkkkk....................k.......",
+      ".....................................................kk.................................k.......",
+      ".....................................................kk.kkkkkkkk.kk.....................k.......",
+      ".....................................................kk.kkkkkkkk.kk.....pppppppppppppppppppppppp",
+      ".....................................................kk.kkkqqkkk.kk.....pppppppppppppppppppppppp",
+      "........................................................kkkqqkkk.kk.....kkkkkkkkkkkkkkkkkkkkkkkk",
+      "........................................................kkkkkkkk.kk.....kkkkkkkkkkqkkqkkkkkkkkkk",
+      "........................................................kkkkkkkk........kkkkkkkkkkqkkqkkkkkkkkkk",
+      "........................................................................kkkkkkkkkkqqqqkkkkkkkkkk",
+      "........................................................kkk..kkk........kkkkkkkkkkkkkqkkkkkkkkkk",
+      "........................................................kkk..kkk........kkkkkkkkkkkkkqkkkkkkkkkk",
+      "................................................ppppppppppppppppppppppppkkkkkkkkkkkkkkkkkkkkkkkk",
+      "................................................ppppppppppppppppppppppppkkkkkkkkkkkkkkkkkkkkkkkk",
+      "................................................kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+      "................................................kkkkkkkkkkqqqkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+      "................................................kkkkkkkkkkkkkqkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+      "................................................kkkkkkkkkkkqqkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+      "................................................kkkkkkkkkkkkkqkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+      "................................................kkkkkkkkkkqqqkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+      "........................ppppppppppppppppppppppppkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+      "........................ppppppppppppppppppppppppkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+      "........................kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+      "........................kkkkkkkkkkqqqkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+      "........................kkkkkkkkkkkkkqkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+      "........................kkkkkkkkkkkqqkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+      "........................kkkkkkkkkkqkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+      "........................kkkkkkkkkkqqqqkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+      "ppppppppppppppppppppppppkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+      "ppppppppppppppppppppppppkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+      "kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+      "kkkkkkkkkkkkqkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+      "kkkkkkkkkkkqqkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+      "kkkkkkkkkkkkqkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+      "kkkkkkkkkkkkqkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+      "kkkkkkkkkkkqqqkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+      "kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+      "kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+      "kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk"
+     ],
+     "legenda": [
+      "plano",
+      "rascunho",
+      "ajuste",
+      "final"
+     ]
+    }
+   ]
   },
   {
    "template": "P2",
    "chip": "#05 · REVISÃO",
    "display": [
-    "{Revise} antes de usar."
+    "Revise: ela erra {com confiança}."
    ],
-   "corpo": "Peça pra IA apontar os pontos fracos da própria resposta e confira dados na fonte. Ela erra com confiança.",
-   "imagem": "../2026-11-bio-responde/slide2_raw.png",
-   "foco": "50% 65%"
+   "corpo": "Peça os pontos fracos da própria resposta e confira os dados na fonte.",
+   "ascii": [
+    "         [o]",
+    "         |",
+    "  .-------------.",
+    "  |  (O)   (O)  |",
+    "  |             |",
+    "  |    \\___/    |",
+    "  '-------------'",
+    "     /|     |\\",
+    "",
+    "  \"A capital da Austrália é Sydney.\"",
+    "                            [^^^^^^]",
+    "                            |",
+    "           na fonte:  [Canberra]"
+   ]
   },
   {
    "template": "P3",
    "display": [
-    "Qual desses você {já faz}?"
+    "De 1 a 5: {quantas} teu prompt tinha?"
    ],
-   "corpo": "Comenta o número. Salva pro próximo prompt e manda pra quem vive brigando com a IA.",
-   "imagem": "../2026-11-bf-negocio-pequeno/cta_raw.png",
-   "zoom": 1.1,
+   "corpo": "Comenta o número e qual delas você sempre esquece.",
+   "imagem": "cta_foto.jpg",
+   "foco": "50% 20%",
    "acoes": [
-    "COMENTA O Nº",
-    "SALVA",
-    "MANDA PRA ALGUÉM"
-   ]
+    "COMENTA 1 A 5"
+   ],
+   "segue": "Salva pra colar no próximo pedido."
   }
  ]
 }

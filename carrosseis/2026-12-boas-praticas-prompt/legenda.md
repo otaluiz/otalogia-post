@@ -1,9 +1,15 @@
-Se a IA te devolve resposta genérica, o problema quase sempre está no pedido.
+Abre teu último prompt e conta: quantas dessas 5 coisas ele tinha?
 
-5 hábitos que mudam o resultado já no próximo prompt: contexto, exemplo, formato, etapas e revisão.
+1. Contexto
+2. Exemplo
+3. Formato
+4. Etapas
+5. Revisão
 
-Testa hoje e comenta o número do que você já faz.
+Cada uma que falta a IA preenche com o mais comum da internet, e o texto sai igual ao de todo mundo.
 
-Salva pro próximo prompt e manda pra quem vive brigando com a IA.
+Comenta de 1 a 5 e me conta qual delas você sempre esquece.
 
-#prompt #inteligenciaartificial #chatgpt #produtividade #iaparanegocios
+Salva pra colar no próximo pedido.
+
+#iaparanegocios #pequenosnegocios #automacaodeprocessos #criacaodesites

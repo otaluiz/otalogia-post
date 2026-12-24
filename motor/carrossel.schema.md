@@ -145,9 +145,20 @@ Cabeçalho em todos os slides, vindo do `tema.json`: `nome`, `handle`, `avatar` 
 | `display` | todos | lista de linhas, unidas por espaço (a quebra é automática); escrito em caixa normal; `{palavra}` = marca-texto laranja, no máximo 1. Capa com até 10 palavras |
 | `chip` | P1, P2 | etiqueta preta, obrigatória (ex.: `#01 · CONTEXTO`) |
 | `corpo` | todos | texto de apoio, opcional |
-| `imagem` | todos | obrigatória. `foco` (object-position, padrão `50% 50%`) e `zoom` (padrão 1) ajustam o corte |
-| `recorte` | P1 | PNG transparente da pessoa, vaza por cima do card; `recorte_largura` em u (padrão 480) |
+| `imagem` | todos | obrigatória no P3; na capa pode virar `painel` + `recorte`; no P2 é um dos quatro visuais abaixo. `foco` (object-position, padrão `50% 50%`) e `zoom` (padrão 1) ajustam o corte |
+| `recorte` | P1 | PNG transparente da pessoa, vaza por cima do card; `recorte_largura` em u (padrão 480). `recorte_lado: "esquerda"` encosta na borda do card, para foto em que o braço sai do quadro |
+| `painel` | P1 | sem `imagem`: texto repetido sobre laranja, atrás do `recorte` |
 | `etiqueta` | P1 | etiqueta laranja inclinada sobre a foto |
 | `ref` | P1, P2 | fonte do dado, no rodapé |
 | `acoes` | P3 | de 1 a 3; a primeira sai em laranja |
 | `segue` | P3 | padrão `Segue pra mais dicas de IA:` |
+| `fundo` | P2 | `papel` (padrão), `ink` ou `quente` |
+
+Cada `P2` leva **exatamente um** visual. Alterne entre eles para o carrossel não ficar igual do começo ao fim:
+
+| Visual | O que é |
+|---|---|
+| `imagem` | foto em card com fita |
+| `pixel` | lista de cenas `{ "grade": [...], "rotulo": "SEM", "legenda": "..." }`, lado a lado. A `grade` é uma lista de linhas do mesmo tamanho: `.` vazio, `k` ink, `q` laranja, `p` papel, `b` branco, `s` marrom. `legenda` em lista distribui os textos em colunas |
+| `ascii` | lista de linhas em fonte mono, só caracteres de teclado e acentos; `[trecho]` sai em laranja. Encolhe até caber |
+| `estilos` | slide só de texto: um estilo por linha do `display` (`gigante`, `contorno`, `quente`, `serifa`) |

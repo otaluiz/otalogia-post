@@ -1,5 +1,10 @@
 # Changelog do motor
 
+## 2.2.0 — 2026-12-24
+
+- **Estilo post com variações:** o `P2` aceita, no lugar da foto em card, `pixel` (pixel art), `ascii` ou `estilos`
+  (slide só de tipografia), e `fundo` papel, ink ou quente. A capa aceita `painel` (texto repetido) atrás do `recorte`.
+
 ## 2.1.0 — 2026-12-24
 
 - **Estilo post (`P1`, `P2`, `P3`):** carrossel com cara de post, recriado a partir dos slides "Estilo post 2026-12-23"
