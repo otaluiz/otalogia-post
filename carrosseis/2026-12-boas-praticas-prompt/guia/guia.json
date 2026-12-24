@@ -1,0 +1,66 @@
+{
+ "marca": "otalogia",
+ "categoria": "PROMPT",
+ "titulo": "Um prompt que dá pra reaproveitar",
+ "subtitulo": "Monte uma vez, teste com calma e use toda semana no seu negócio.",
+ "fontes": [
+  {
+   "titulo": "OpenAI: boas práticas de prompt",
+   "url": "https://help.openai.com/en/articles/6654000-best-practices-for-prompt-engineering-with-the-openai-api"
+  },
+  {
+   "titulo": "Anthropic: visão geral de prompt",
+   "url": "https://docs.claude.com/en/docs/build-with-claude/prompt-engineering/overview"
+  },
+  {
+   "titulo": "Anthropic: boas práticas de prompt",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices"
+  }
+ ],
+ "paginas": [
+  {
+   "titulo": "Escolha uma tarefa que se repete",
+   "texto": "Um modelo de prompt só compensa quando a tarefa volta. Comece pela que você mais refaz na semana.",
+   "itens": [
+    "Responder a mesma dúvida de cliente",
+    "Escrever a descrição de um produto",
+    "Resumir uma reunião em tarefas",
+    "Montar a legenda de um post"
+   ],
+   "dica": "Se a tarefa acontece uma vez por ano, um pedido simples resolve."
+  },
+  {
+   "titulo": "Modelo pra copiar",
+   "texto": "Troque o que está entre colchetes. As aspas triplas separam a instrução do material, prática recomendada pela OpenAI.",
+   "codigo": "Sou [negócio] em [cidade].\nEscreva [peça] para [público].\nObjetivo: [o que a pessoa deve fazer].\nFormato: [tamanho e estrutura].\nTom: igual ao do exemplo.\nSe faltar informação, pergunte antes.\n\nExemplo:\n\"\"\"\n[cole um texto seu que funcionou]\n\"\"\""
+  },
+  {
+   "titulo": "Modelo preenchido",
+   "texto": "O mesmo modelo em uma confeitaria fictícia.",
+   "codigo": "Sou uma confeitaria em Curitiba.\nEscreva uma mensagem de WhatsApp\npara quem encomendou no Natal passado.\nObjetivo: reservar a data da entrega.\nFormato: até 60 palavras, 1 pergunta.\nTom: igual ao do exemplo.\nSe faltar informação, pergunte antes.\n\nExemplo:\n\"\"\"\nOi, Ana! O forno já ligou por aqui.\n\"\"\""
+  },
+  {
+   "titulo": "Teste antes de confiar",
+   "texto": "Rode o mesmo prompt com três casos reais. Mude uma coisa por vez, senão você não sabe o que melhorou.",
+   "itens": [
+    "Um caso fácil",
+    "Um caso comum",
+    "Um caso estranho, daqueles que dão problema",
+    "Guarde a versão que passou nos três"
+   ]
+  },
+  {
+   "titulo": "Guarde e revise",
+   "texto": "Salve o modelo onde a equipe já trabalha, com nome claro e data.",
+   "itens": [
+    "Nome da tarefa e quem usa",
+    "Data da última revisão",
+    "Um exemplo de resposta boa",
+    "O que sempre precisa de conferência humana"
+   ],
+   "dica": "Preço, prazo e nome de cliente sempre passam por uma pessoa antes de sair."
+  }
+ ],
+ "como_usar": "Leia uma página por vez e aplique no seu negócio antes de passar pra próxima.",
+ "nota_fontes": "Material editorial otalogia, dezembro de 2026. Exemplos ilustrativos. Confira as condições atuais de cada fonte antes de aplicar."
+}

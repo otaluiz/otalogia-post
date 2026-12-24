@@ -1,0 +1,84 @@
+{
+  "carousel_id": "2026-12-boas-praticas-prompt",
+  "cliente": "otalogia",
+  "data_criacao": "2026-12-24",
+  "status": "rascunho",
+  "postado": false,
+  "postado_em": null,
+  "post_id": null,
+  "ordem_fila": 1,
+  "serie": "IA sem hype",
+  "tema": "Teu último prompt tinha quantas dessas 5 coisas?",
+  "familia_cor": "ink-laranja",
+  "template": "P1-P2-P2-P2-P2-P2-P2-P3",
+  "formato": "1080x1440",
+  "slides": [
+    {
+      "ordem": 1,
+      "arquivo": "slide-01.png",
+      "papel": "hook",
+      "texto": "Teu último prompt tinha quantas dessas 5 coisas?"
+    },
+    {
+      "ordem": 2,
+      "arquivo": "slide-02.png",
+      "papel": "tensao",
+      "texto": "pedido VAGO, resposta VAGA."
+    },
+    {
+      "ordem": 3,
+      "arquivo": "slide-03.png",
+      "papel": "desenvolvimento",
+      "texto": "Diga quem é você e pra quem é."
+    },
+    {
+      "ordem": 4,
+      "arquivo": "slide-04.png",
+      "papel": "desenvolvimento",
+      "texto": "Mostre um exemplo do que você quer."
+    },
+    {
+      "ordem": 5,
+      "arquivo": "slide-05.png",
+      "papel": "desenvolvimento",
+      "texto": "Peça o formato da resposta."
+    },
+    {
+      "ordem": 6,
+      "arquivo": "slide-06.png",
+      "papel": "desenvolvimento",
+      "texto": "Vá por etapas, um degrau por vez."
+    },
+    {
+      "ordem": 7,
+      "arquivo": "slide-07.png",
+      "papel": "desenvolvimento",
+      "texto": "Revise: ela erra com confiança."
+    },
+    {
+      "ordem": 8,
+      "arquivo": "slide-08.png",
+      "papel": "cta",
+      "texto": "De 1 a 5: quantas teu prompt tinha?"
+    }
+  ],
+  "legenda": "Abre teu último prompt e conta: quantas dessas 5 coisas ele tinha?\n\n1. Contexto\n2. Exemplo\n3. Formato\n4. Etapas\n5. Revisão\n\nCada uma que falta a IA preenche com o mais comum da internet, e o texto sai igual ao de todo mundo.\n\nComenta de 1 a 5 e me conta qual delas você sempre esquece.\n\nSalva pra colar no próximo pedido.\n\n#iaparanegocios #pequenosnegocios #automacaodeprocessos #criacaodesites",
+  "hashtags": [
+    "#iaparanegocios",
+    "#pequenosnegocios",
+    "#automacaodeprocessos",
+    "#criacaodesites"
+  ],
+  "handle": "@otalogia",
+  "material_pdf": {
+    "arquivo": "guia.pdf",
+    "titulo": "Um prompt que dá pra reaproveitar",
+    "categoria": "PROMPT",
+    "marca": "otalogia",
+    "template": "aidealab-azul-laranja-v1",
+    "paginas": 8,
+    "fonte_sha256": "85fea819ed1c67cc556e937a6f59c6aa9b0ee6aae0cfffc6ccd82313adf17dba",
+    "status": "rascunho",
+    "revisao_visual": "pendente"
+  }
+}

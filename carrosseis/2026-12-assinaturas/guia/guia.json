@@ -1,0 +1,71 @@
+{
+ "marca": "otalogia",
+ "categoria": "NEGOCIOS",
+ "titulo": "Faxina de assinaturas",
+ "subtitulo": "Um controle simples pra saber o que renova, quem usa e quando cortar.",
+ "fontes": [
+  {
+   "titulo": "Google Play: cancelar, pausar ou mudar assinatura",
+   "url": "https://support.google.com/googleplay/answer/7018481?hl=pt-BR&co=GENIE.Platform%3DAndroid"
+  },
+  {
+   "titulo": "Apple: cancelar uma assinatura",
+   "url": "https://support.apple.com/en-us/118428"
+  },
+  {
+   "titulo": "Ministério da Justiça: arrependimento em compras on-line",
+   "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/consumidor-tem-direito-ao-arrependimento-em-compras-on-line"
+  }
+ ],
+ "paginas": [
+  {
+   "titulo": "Onde elas se escondem",
+   "texto": "A fatura do cartão mostra parte da história. Procure também nestes lugares.",
+   "itens": [
+    "E-mail: busque por recibo, renovação e invoice",
+    "Assinaturas da Google Play e da App Store",
+    "Cartão pessoal de sócio e funcionário",
+    "Pix automático e débito em conta",
+    "Plano anual, que só aparece uma vez por ano"
+   ]
+  },
+  {
+   "titulo": "A planilha de uma linha",
+   "texto": "Uma linha por ferramenta. Plano anual entra dividido por 12.",
+   "itens": [
+    "Ferramenta: agenda, arte, backup",
+    "Dono: quem usa e responde por ela",
+    "Valor por mês: 59,00, 39,00, 24,90",
+    "Renovação: dia do mês ou data anual"
+   ],
+   "dica": "Linha sem dono é a primeira candidata ao corte."
+  },
+  {
+   "titulo": "Cancele no lugar certo",
+   "texto": "Google e Apple avisam: desinstalar o aplicativo não cancela a assinatura. O cancelamento é feito onde ela foi comprada.",
+   "itens": [
+    "Google Play: Pagamentos e assinaturas",
+    "iPhone: Ajustes, seu nome, Assinaturas",
+    "Direto no site: área de cobrança da conta",
+    "Guarde o comprovante do cancelamento"
+   ]
+  },
+  {
+   "titulo": "Renovou sem querer?",
+   "texto": "Escreva pro suporte no mesmo dia e peça o estorno por escrito.\n\nO Código de Defesa do Consumidor prevê sete dias de arrependimento em contratação on-line. Pra compra feita pela empresa, a regra pode mudar: confira o contrato e, se precisar, o Procon.",
+   "codigo": "Olá. A assinatura renovou em [data].\nNão uso o serviço e peço o cancelamento\ne o estorno do valor.\nPodem confirmar por aqui, com protocolo?"
+  },
+  {
+   "titulo": "Regra pra próxima compra",
+   "texto": "Cortar uma vez ajuda pouco se a lista cresce de novo.",
+   "itens": [
+    "Toda ferramenta nova tem um dono",
+    "Teste grátis só com lembrete criado",
+    "Comece no mensal e mude pro anual depois de três meses de uso",
+    "Revise a planilha a cada três meses"
+   ]
+  }
+ ],
+ "como_usar": "Leia uma página por vez e aplique no seu negócio antes de passar pra próxima.",
+ "nota_fontes": "Material editorial otalogia, dezembro de 2026. Exemplos ilustrativos. Confira as condições atuais de cada fonte antes de aplicar."
+}

@@ -1,0 +1,84 @@
+{
+  "carousel_id": "2026-12-assinaturas",
+  "cliente": "otalogia",
+  "data_criacao": "2026-12-24",
+  "status": "rascunho",
+  "postado": false,
+  "postado_em": null,
+  "post_id": null,
+  "ordem_fila": 3,
+  "serie": "Conta aberta",
+  "tema": "Quanto você paga por mês sem usar?",
+  "familia_cor": "ink-laranja",
+  "template": "P1-P2-P2-P2-P2-P2-P2-P3",
+  "formato": "1080x1440",
+  "slides": [
+    {
+      "ordem": 1,
+      "arquivo": "slide-01.png",
+      "papel": "hook",
+      "texto": "Quanto você paga por mês sem usar?"
+    },
+    {
+      "ordem": 2,
+      "arquivo": "slide-02.png",
+      "papel": "tensao",
+      "texto": "R$ 39 por mês vira R$ 468 por ano"
+    },
+    {
+      "ordem": 3,
+      "arquivo": "slide-03.png",
+      "papel": "desenvolvimento",
+      "texto": "Marque tudo que se repete."
+    },
+    {
+      "ordem": 4,
+      "arquivo": "slide-04.png",
+      "papel": "desenvolvimento",
+      "texto": "Usou nos últimos 30 dias?"
+    },
+    {
+      "ordem": 5,
+      "arquivo": "slide-05.png",
+      "papel": "desenvolvimento",
+      "texto": "Duas ferramentas, mesma função?"
+    },
+    {
+      "ordem": 6,
+      "arquivo": "slide-06.png",
+      "papel": "desenvolvimento",
+      "texto": "Baixe seus dados e cancele."
+    },
+    {
+      "ordem": 7,
+      "arquivo": "slide-07.png",
+      "papel": "desenvolvimento",
+      "texto": "Teste grátis pede lembrete."
+    },
+    {
+      "ordem": 8,
+      "arquivo": "slide-08.png",
+      "papel": "cta",
+      "texto": "Achou quantas sobrando?"
+    }
+  ],
+  "legenda": "R$ 39 por mês são R$ 468 por ano. E quase nunca é uma assinatura só.\n\nAbre as três últimas faturas e faz assim:\n1. Marca tudo que se repete\n2. Vê se usou nos últimos 30 dias\n3. Junta as que fazem a mesma coisa\n4. Baixa seus dados e cancela\n5. Põe lembrete em todo teste grátis\n\nOs valores do carrossel são exemplo. Os seus estão na fatura.\n\nAchou quantas sobrando? Comenta só o número.\n\n#pequenosnegocios #automacaodeprocessos #iaparanegocios #gestaofinanceira",
+  "hashtags": [
+    "#pequenosnegocios",
+    "#automacaodeprocessos",
+    "#iaparanegocios",
+    "#gestaofinanceira"
+  ],
+  "handle": "@otalogia",
+  "material_pdf": {
+    "arquivo": "guia.pdf",
+    "titulo": "Faxina de assinaturas",
+    "categoria": "NEGOCIOS",
+    "marca": "otalogia",
+    "template": "aidealab-azul-laranja-v1",
+    "paginas": 8,
+    "fonte_sha256": "e23ca637c401ea1b75496e5d1c7c12d7b4230ea25a8f3f82bc48c429134eeebf",
+    "status": "rascunho",
+    "revisao_visual": "pendente"
+  }
+}

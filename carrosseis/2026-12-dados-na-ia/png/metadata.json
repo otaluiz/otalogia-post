@@ -1,0 +1,84 @@
+{
+  "carousel_id": "2026-12-dados-na-ia",
+  "cliente": "otalogia",
+  "data_criacao": "2026-12-24",
+  "status": "rascunho",
+  "postado": false,
+  "postado_em": null,
+  "post_id": null,
+  "ordem_fila": 2,
+  "serie": "IA sem hype",
+  "tema": "Você já colou isso no ChatGPT?",
+  "familia_cor": "ink-laranja",
+  "template": "P1-P2-P2-P2-P2-P2-P2-P3",
+  "formato": "1080x1440",
+  "slides": [
+    {
+      "ordem": 1,
+      "arquivo": "slide-01.png",
+      "papel": "hook",
+      "texto": "Você já colou isso no ChatGPT?"
+    },
+    {
+      "ordem": 2,
+      "arquivo": "slide-02.png",
+      "papel": "tensao",
+      "texto": "o treino VEM de fábrica LIGADO."
+    },
+    {
+      "ordem": 3,
+      "arquivo": "slide-03.png",
+      "papel": "desenvolvimento",
+      "texto": "Troque o nome por um apelido."
+    },
+    {
+      "ordem": 4,
+      "arquivo": "slide-04.png",
+      "papel": "desenvolvimento",
+      "texto": "Senha no chat fica no histórico."
+    },
+    {
+      "ordem": 5,
+      "arquivo": "slide-05.png",
+      "papel": "desenvolvimento",
+      "texto": "Cole só a cláusula, sem os nomes."
+    },
+    {
+      "ordem": 6,
+      "arquivo": "slide-06.png",
+      "papel": "desenvolvimento",
+      "texto": "Troque valor por porcentagem."
+    },
+    {
+      "ordem": 7,
+      "arquivo": "slide-07.png",
+      "papel": "desenvolvimento",
+      "texto": "Desligue o treino em 1 minuto."
+    },
+    {
+      "ordem": 8,
+      "arquivo": "slide-08.png",
+      "papel": "cta",
+      "texto": "Manda pra quem cola tudo na IA."
+    }
+  ],
+  "legenda": "Você já colou nome de cliente, senha ou contrato no ChatGPT?\n\nNos planos pessoais, a OpenAI pode usar suas conversas pra treinar os modelos. Essa opção vem ligada e dá pra desligar em Configurações > Controles de dados.\n\nO que fica fora do chat:\n1. Dado de cliente\n2. Senha e código\n3. Contrato inteiro\n4. Valor do faturamento\n\nA IA ajuda do mesmo jeito com apelido, cláusula solta e porcentagem.\n\nManda pra aquela pessoa que cola tudo na IA.\n\nFonte: Central de Ajuda da OpenAI, consulta em dezembro de 2026.\n\n#iaparanegocios #pequenosnegocios #automacaodeprocessos #lgpd",
+  "hashtags": [
+    "#iaparanegocios",
+    "#pequenosnegocios",
+    "#automacaodeprocessos",
+    "#lgpd"
+  ],
+  "handle": "@otalogia",
+  "material_pdf": {
+    "arquivo": "guia.pdf",
+    "titulo": "IA no trabalho sem expor cliente",
+    "categoria": "AUTOMACAO",
+    "marca": "otalogia",
+    "template": "aidealab-azul-laranja-v1",
+    "paginas": 8,
+    "fonte_sha256": "9decb23c5edeb88bdb748883c33c1c8b16a7d7aa6446023a3ea367e7220a7856",
+    "status": "rascunho",
+    "revisao_visual": "pendente"
+  }
+}

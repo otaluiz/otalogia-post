@@ -1,0 +1,72 @@
+{
+ "marca": "otalogia",
+ "categoria": "AUTOMACAO",
+ "titulo": "IA no trabalho sem expor cliente",
+ "subtitulo": "Uma regra simples pra equipe usar chat de IA com menos risco.",
+ "fontes": [
+  {
+   "titulo": "OpenAI: controles de dados no ChatGPT",
+   "url": "https://help.openai.com/pt-br/articles/7730893-controles-de-dados-no-chatgpt"
+  },
+  {
+   "titulo": "OpenAI: como seus dados são usados",
+   "url": "https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance"
+  },
+  {
+   "titulo": "ANPD: segurança para agentes de pequeno porte",
+   "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-vf.pdf/@@display-file/file"
+  },
+  {
+   "titulo": "ANPD: transparência e proteção de dados",
+   "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-transparencia-e-protecao-de-dados.pdf/@@display-file/file"
+  }
+ ],
+ "paginas": [
+  {
+   "titulo": "Separe em três cores",
+   "texto": "Antes de colar, classifique. A equipe decora cores mais rápido do que política de dez páginas.",
+   "itens": [
+    "Verde: texto público, ideia, rascunho sem nome",
+    "Amarelo: dado interno, só depois de mascarar",
+    "Vermelho: senha, documento, saúde, dado bancário"
+   ],
+   "dica": "Na dúvida entre amarelo e vermelho, trate como vermelho."
+  },
+  {
+   "titulo": "Mascare e guarde a chave",
+   "texto": "Troque cada dado por um código e anote a correspondência fora do chat.\n\nIsso reduz a exposição, mas não apaga o vínculo: segundo a ANPD, dado pseudonimizado continua sujeito à LGPD.",
+   "itens": [
+    "CLIENTE A no chat, nome completo na planilha",
+    "PEDIDO 1 no chat, número real na planilha",
+    "VALOR X no chat, valor cobrado na planilha"
+   ]
+  },
+  {
+   "titulo": "Conta pessoal ou da empresa",
+   "texto": "A OpenAI informa que planos pessoais podem ter as conversas usadas em treino, com opção de desligar. Nos planos Business, Enterprise e Edu, isso não acontece por padrão.",
+   "itens": [
+    "Liste quem usa IA e com qual conta",
+    "Confira o controle de dados em cada conta pessoal",
+    "Avalie um plano de empresa se o uso for diário"
+   ],
+   "dica": "Avaliar uma resposta com joinha pode liberar aquela conversa pra treino, mesmo com a opção desligada."
+  },
+  {
+   "titulo": "Se alguém já colou",
+   "texto": "Acontece. Aja no mesmo dia.",
+   "itens": [
+    "Troque na hora qualquer senha ou chave exposta",
+    "Apague a conversa",
+    "Anote o que foi exposto, quando e de quem",
+    "Se envolver dado de cliente, procure orientação jurídica"
+   ]
+  },
+  {
+   "titulo": "Regra pra mandar no grupo",
+   "texto": "Copie, ajuste e fixe no grupo da equipe.",
+   "codigo": "1. Nome, CPF e telefone não vão pro chat.\n2. Senha, nunca. Nem \"só pra testar\".\n3. Contrato: só o trecho, sem as partes.\n4. Use a conta combinada, não a sua.\n5. Colou sem querer? Avise no mesmo dia."
+  }
+ ],
+ "como_usar": "Leia uma página por vez e aplique no seu negócio antes de passar pra próxima.",
+ "nota_fontes": "Material editorial otalogia, dezembro de 2026. Exemplos ilustrativos. Confira as condições atuais de cada fonte antes de aplicar."
+}
