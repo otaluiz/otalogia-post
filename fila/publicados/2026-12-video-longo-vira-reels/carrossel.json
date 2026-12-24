@@ -1,0 +1,112 @@
+{
+ "id": "2026-12-video-longo-vira-reels",
+ "meta": {
+  "serie": "IA SEM HYPE",
+  "data": "2026/12"
+ },
+ "slides": [
+  {
+   "template": "T1",
+   "display": [
+    "UM VÍDEO LONGO",
+    "VIRA VÁRIOS"
+   ],
+   "emocao": {
+    "texto": "[Reels].",
+    "posicao": "depois"
+   },
+   "imagem": "capa.png"
+  },
+  {
+   "template": "T2",
+   "display": [
+    "A LIVE ACABOU",
+    "E FICOU"
+   ],
+   "emocao": {
+    "texto": "{parada} no drive.",
+    "posicao": "depois"
+   },
+   "imagem": "slide2.png"
+  },
+  {
+   "template": "T3",
+   "display": [
+    "O QUE A IA",
+    "FAZ {SOZINHA}"
+   ],
+   "lista": [
+    "Transcreve a fala inteira",
+    "Sugere os trechos mais fortes",
+    "Corta no formato vertical",
+    "Coloca legenda automática"
+   ],
+   "textura": "grain"
+  },
+  {
+   "template": "T3",
+   "display": [
+    "O QUE AINDA",
+    "É {SEU}"
+   ],
+   "lista": [
+    "Escolher o gancho do começo",
+    "Tirar o que não faz sentido sozinho",
+    "Revisar a legenda palavra por palavra",
+    "Decidir o que não vai pro ar"
+   ],
+   "textura": "led"
+  },
+  {
+   "template": "T2c",
+   "display": [
+    "A IA CORTA.",
+    "QUEM EDITA"
+   ],
+   "emocao": {
+    "texto": "é {você}.",
+    "posicao": "depois"
+   }
+  },
+  {
+   "template": "T3",
+   "display": [
+    "PRA {TESTAR}"
+   ],
+   "lista": [
+    "Descript: edita o vídeo pelo texto",
+    "CapCut: legenda automática",
+    "Opus Clip: sugere cortes do vídeo longo",
+    "Premiere: corte pela transcrição"
+   ],
+   "textura": "grain"
+  },
+  {
+   "template": "T2",
+   "display": [
+    "GRAVA UMA VEZ.",
+    "PUBLICA"
+   ],
+   "emocao": {
+    "texto": "a {semana} toda.",
+    "posicao": "depois"
+   }
+  },
+  {
+   "template": "T4",
+   "display": [
+    "QUER MEU",
+    "FLUXO DE CORTE"
+   ],
+   "emocao": {
+    "texto": "com [IA]?",
+    "posicao": "depois"
+   },
+   "cta": {
+    "acao": "Comenta CORTE",
+    "texto": "que eu te mando no direct"
+   },
+   "imagem": "cta.png"
+  }
+ ]
+}
