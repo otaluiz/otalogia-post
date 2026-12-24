@@ -374,6 +374,10 @@ body.single #carrossel { padding: 0; gap: 0; display: block; }
 .p-lado .p-pill { margin-bottom: calc(46 * var(--u)); }
 .p-lado .p-raios { margin-top: calc(16 * var(--u)); width: calc(50 * var(--u)); height: calc(50 * var(--u)); }
 .p-lado .p-nome { margin-top: calc(8 * var(--u)); }
+.p-cta.so-texto { flex: 1 0 auto; margin-top: calc(56 * var(--u)); }
+.so-texto .p-lado { justify-content: flex-start; }
+.so-texto .p-pill { height: calc(88 * var(--u)); padding: 0 calc(38 * var(--u)); border-radius: calc(44 * var(--u)); font-size: calc(40 * var(--u)); }
+.so-texto .p-raios { margin-top: auto; }
 .p-rodape { position: absolute; left: calc(72 * var(--u)); right: calc(72 * var(--u)); bottom: calc(80 * var(--u)); height: calc(54 * var(--u)); display: flex; align-items: center; justify-content: space-between; }
 .p-ref { max-width: calc(690 * var(--u)); font: 400 calc(19 * var(--u))/1.45 var(--f-mono); color: color-mix(in srgb, var(--grafite) 68%, transparent); }
 .p-arrasta svg { width: calc(48 * var(--u)); height: calc(26 * var(--u)); }
@@ -383,6 +387,7 @@ body.single #carrossel { padding: 0; gap: 0; display: block; }
 .post.f-quente { --bg: var(--quente); --fg: var(--ink); --grafite: var(--ink); }
 .f-ink .p-nome, .f-ink .p-titulo { color: var(--papel); }
 .f-ink .p-pill { background: var(--papel); color: var(--ink); }
+.f-ink .p-cta .p-pill.quente { background: var(--quente); }
 .f-ink .p-titulo .hl { color: var(--ink); }
 .f-quente .p-avatar { border-color: var(--ink); }
 .f-quente .p-raios { color: var(--ink); }
@@ -407,6 +412,8 @@ body.single #carrossel { padding: 0; gap: 0; display: block; }
 .p-legenda { display: flex; width: 100%; font: 500 calc(27 * var(--u))/1.35 var(--f-mono); color: var(--fg); }
 .p-legenda span { flex: 1 1 0; }
 .p-legenda span:not(:only-child) { text-align: center; }
+.p-cta .p-visual { flex: 0 0 calc(588 * var(--u)); min-width: 0; }
+.p-cta .p-ascii { font-weight: 700; line-height: 1; }
 .p-tipo { display: flex; flex-direction: column; margin-top: calc(6 * var(--u)); letter-spacing: -.045em; }
 .p-tipo span { display: inline-block; white-space: nowrap; }
 .p-tipo > div { font: 900 calc(var(--ptipo) * var(--u))/.84 var(--f-display); color: var(--fg); }

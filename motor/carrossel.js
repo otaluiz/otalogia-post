@@ -68,7 +68,8 @@
   var CORES_PIXEL = { k: 'var(--ink)', q: 'var(--quente)', p: 'var(--papel)', b: 'var(--branco)', s: 'var(--papel-sombra)' };
   function validarVisual(s, p, errors) {
     var tem = VISUAIS.filter(function (k) { return s[k] !== undefined; });
-    if (tem.length !== 1) errors.push(p + 'P2 pede exatamente um visual (' + VISUAIS.join(', ') + '), veio ' + (tem.join(' + ') || 'nenhum'));
+    if (s.template === 'P3') { if (tem.length > 1 || s.pixel || s.estilos) errors.push(p + 'P3 aceita imagem, ascii ou só texto'); }
+    else if (tem.length !== 1) errors.push(p + 'P2 pede exatamente um visual (' + VISUAIS.join(', ') + '), veio ' + (tem.join(' + ') || 'nenhum'));
     if (s.fundo !== undefined && ['papel', 'ink', 'quente'].indexOf(s.fundo) < 0) errors.push(p + 'fundo: papel, ink ou quente');
     if (s.pixel !== undefined) {
       if (!Array.isArray(s.pixel) || !s.pixel.length) errors.push(p + 'pixel: lista de cenas');
@@ -88,8 +89,8 @@
       if (s.template !== esperado) errors.push(p + 'esperado ' + esperado + ', veio "' + s.template + '" (estilo post: P1, P2..., P3)');
       if (!Array.isArray(s.display) || !s.display.length) errors.push(p + 'display deve ser lista de linhas');
       else if (marcadores(s.display.join(' ')) > 1) errors.push(p + 'mais de um marcador');
-      if (s.template === 'P2') validarVisual(s, p, errors);
-      else if (!s.imagem && !(s.template === 'P1' && s.painel && s.recorte)) errors.push(p + 'imagem obrigatória (na capa, ou painel + recorte)');
+      if (s.template === 'P2' || s.template === 'P3') validarVisual(s, p, errors);
+      else if (s.template === 'P1' && !s.imagem && !(s.painel && s.recorte)) errors.push(p + 'imagem obrigatória (ou painel + recorte)');
       if (s.template !== 'P3' && !s.chip) errors.push(p + 'chip obrigatório');
       if (s.recorte && s.template !== 'P1') errors.push(p + 'no estilo post, recorte só no P1');
       if (s.template === 'P3' && (!Array.isArray(s.acoes) || !s.acoes.length || s.acoes.length > 3)) errors.push(p + 'acoes: de 1 a 3');
@@ -117,14 +118,14 @@
     var tm = tema(), t = s.template;
     var tela = s.imagem ? '<img src="' + esc(s.imagem) + '" alt="" style="object-position:' + esc(s.foco || '50% 50%') + ';transform:scale(' + (Number(s.zoom) || 1) + ')">'
       : '<div class="p-painel">' + new Array(60).join(esc(s.painel) + ' ') + '</div>';
-    var foto = s.template === 'P2' && !s.imagem ? visualPost(s) : '<div class="p-foto"><div class="p-tela">' + tela + '</div>' +
+    var foto = t === 'P3' && !s.imagem && !s.ascii ? '' : t !== 'P1' && !s.imagem ? visualPost(s) : '<div class="p-foto"><div class="p-tela">' + tela + '</div>' +
       (s.recorte ? '<div class="p-pop' + (s.recorte_lado === 'esquerda' ? ' esq' : s.recorte_lado === 'direita' ? ' dir' : '') + '"><img src="' + esc(s.recorte) + '" alt="" style="width:' + (Number(s.recorte_largura) || 480) / 936 * 100 + '%"></div>' : '') +
       (t === 'P1' ? (s.imagem ? RAIOS : '') + (s.etiqueta ? '<span class="p-pill' + (s.imagem ? ' quente' : '') + ' p-etiqueta">' + esc(s.etiqueta) + '</span>' : '') : '<i class="p-fita a"></i><i class="p-fita b"></i>') + '</div>';
     return '<div class="p-topo"><span class="p-avatar"><img src="' + esc(tm.avatar) + '" alt=""></span><div class="p-id"><div class="p-nome">' + esc(tm.nome) + (tm.selo ? SELO : '') + '</div><div class="p-handle">' + esc(tm.handle) + '</div></div>' +
       '<span class="p-num">' + pad2(i + 1) + ' / ' + pad2(total) + '</span></div>' +
       '<div class="p-corpo">' + (s.chip ? '<div class="p-chip"><span class="p-pill">' + esc(s.chip) + '</span>' + (t === 'P2' ? RAIOS : '') + '</div>' : '') +
       (s.estilos ? '<div class="p-tipo">' + s.display.map(function (l, k) { return '<div class="' + s.estilos[k] + '"><span>' + esc(l) + '</span></div>'; }).join('') + '</div>' : '<div class="p-titulo">' + marcar(s.display.join(' ')) + '</div>') + (s.corpo ? '<div class="p-texto">' + esc(s.corpo) + '</div>' : '') +
-      (t === 'P3' ? '<div class="p-cta">' + foto + '<div class="p-lado">' + s.acoes.map(function (a, k) { return '<span class="p-pill' + (k ? '' : ' quente') + '">' + esc(a) + '</span>'; }).join('') + RAIOS +
+      (t === 'P3' ? '<div class="p-cta' + (foto ? '' : ' so-texto') + '">' + foto + '<div class="p-lado">' + s.acoes.map(function (a, k) { return '<span class="p-pill' + (k ? '' : ' quente') + '">' + esc(a) + '</span>'; }).join('') + RAIOS +
         '<div class="p-texto">' + esc(s.segue || 'Segue pra mais dicas de IA:') + '</div><div class="p-nome">' + esc(tm.handle) + '</div></div></div>' : foto) + '</div>' +
       (t === 'P3' ? '' : '<div class="p-rodape"><span class="p-ref">' + (s.ref ? 'REF · ' + esc(s.ref) : '') + '</span><span class="p-pill p-arrasta">arrasta<svg viewBox="0 0 48 26" fill="none" stroke="var(--quente)" stroke-width="4"><path d="M0 13h45M33 2l12 11-12 11"/></svg></span></div>');
   }
@@ -145,10 +146,15 @@
     var min = s.template === 'P3' ? 640 : 400, h = 0;
     if (s.estilos) return ajustarTipo(el, root, u);
     if (s.template === 'P2' && !s.imagem) min = 520;
+    if (s.template === 'P3' && !s.imagem && !s.ascii) fs = 180;
     for (var i = 0; i < 20; i++) {
       root.style.setProperty('--ptit', fs);
-      h = el.querySelector('.p-foto, .p-visual').getBoundingClientRect().height / u;
-      if (h >= min) break;
+      var area = el.querySelector('.p-foto, .p-visual');
+      if (area) { h = area.getBoundingClientRect().height / u; if (h >= min) break; }
+      else {  // CTA só de texto: maior título que cabe na largura e na altura
+        var c = el.querySelector('.p-corpo'), tt = el.querySelector('.p-titulo');
+        if (c.scrollHeight <= c.clientHeight && tt.scrollWidth <= tt.clientWidth) break;
+      }
       fs *= 0.95;
     }
     if (s.ascii) {  // a maior fonte em que o desenho inteiro cabe na área
