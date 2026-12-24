@@ -12,10 +12,11 @@
     "Você já colou {isso} no ChatGPT?"
    ],
    "corpo": "4 coisas que deviam ficar fora do chat.",
-   "painel": "cliente: Maria S. CPF: ***.***.***-** senha: ******** contrato_final.pdf saldo: R$ ******",
    "recorte": "capa_recorte.png",
-   "recorte_largura": 620,
-   "etiqueta": "CONFERE AÍ"
+   "recorte_largura": 540,
+   "etiqueta": "CONFERE AÍ",
+   "imagem": "capa_fundo.jpg",
+   "recorte_lado": "direita"
   },
   {
    "template": "P2",

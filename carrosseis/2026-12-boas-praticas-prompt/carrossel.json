@@ -12,10 +12,10 @@
     "Teu último prompt tinha {quantas} dessas 5 coisas?"
    ],
    "corpo": "Cada uma que falta deixa a resposta mais genérica.",
-   "painel": "Claro! Aqui está um post incrível para o seu negócio. No mundo de hoje, a presença digital é essencial.",
    "recorte": "capa_recorte.png",
    "recorte_largura": 560,
-   "etiqueta": "CONTA AÍ"
+   "etiqueta": "CONTA AÍ",
+   "imagem": "capa_fundo.jpg"
   },
   {
    "template": "P2",

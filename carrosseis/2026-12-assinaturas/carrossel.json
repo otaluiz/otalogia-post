@@ -12,11 +12,11 @@
     "Quanto você paga por mês {sem usar}?"
    ],
    "corpo": "R$ 39 parece pouco. Olha a conta do ano.",
-   "painel": "assinatura renovada R$ 39,00 assinatura renovada R$ 59,90 assinatura renovada R$ 24,90",
    "recorte": "capa_recorte.png",
-   "recorte_largura": 620,
+   "recorte_largura": 750,
    "recorte_lado": "direita",
-   "etiqueta": "ABRE A FATURA"
+   "etiqueta": "ABRE A FATURA",
+   "imagem": "capa_fundo.jpg"
   },
   {
    "template": "P2",

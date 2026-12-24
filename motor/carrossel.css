@@ -393,6 +393,7 @@ body.single #carrossel { padding: 0; gap: 0; display: block; }
 .f-quente .p-titulo .hl { color: var(--papel); }
 .p-pop.esq img { margin-left: 0; }
 .p-pop.dir img { margin-right: 0; }
+.p1 .p-pop.dir ~ .p-raios { right: auto; left: calc(36 * var(--u)); }
 .f-quente .p-tipo > .contorno { -webkit-text-stroke-color: var(--ink); }
 .f-quente .p-tipo > .quente { color: var(--branco); }
 .p-pop.esq ~ .p-etiqueta { left: auto; right: calc(38 * var(--u)); }
