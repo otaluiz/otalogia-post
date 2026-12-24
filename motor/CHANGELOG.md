@@ -4,6 +4,7 @@
 
 - **Estilo post com variações:** o `P2` aceita, no lugar da foto em card, `pixel` (pixel art), `ascii` ou `estilos`
   (slide só de tipografia), e `fundo` papel, ink ou quente. A capa aceita `painel` (texto repetido) atrás do `recorte`.
+  `recorte_lado` encosta a figura na borda do card.
 
 ## 2.1.0 — 2026-12-24
 

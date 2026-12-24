@@ -1,0 +1,311 @@
+{
+ "id": "2026-12-dados-na-ia",
+ "meta": {
+  "serie": "IA sem hype",
+  "data": "2026/12"
+ },
+ "slides": [
+  {
+   "template": "P1",
+   "chip": "ANTES DE COLAR",
+   "display": [
+    "Você já colou {isso} no ChatGPT?"
+   ],
+   "corpo": "4 coisas que deviam ficar fora do chat.",
+   "painel": "cliente: Maria S. CPF: ***.***.***-** senha: ******** contrato_final.pdf saldo: R$ ******",
+   "recorte": "capa_recorte.png",
+   "recorte_largura": 620,
+   "etiqueta": "CONFERE AÍ"
+  },
+  {
+   "template": "P2",
+   "fundo": "ink",
+   "chip": "O QUE POUCA GENTE VÊ",
+   "display": [
+    "o treino",
+    "VEM",
+    "de fábrica",
+    "LIGADO."
+   ],
+   "estilos": [
+    "serifa",
+    "gigante",
+    "serifa",
+    "quente"
+   ],
+   "corpo": "Nos planos pessoais do ChatGPT, a OpenAI pode usar suas conversas pra treinar os modelos. Dá pra desligar: slide 7.",
+   "ref": "Central de Ajuda da OpenAI, consulta em dez/2026"
+  },
+  {
+   "template": "P2",
+   "chip": "#01 · DADO DE CLIENTE",
+   "display": [
+    "Troque o nome por um {apelido}."
+   ],
+   "corpo": "A resposta sai igual e o cliente continua protegido.",
+   "ascii": [
+    "  VOCÊ IA COLAR",
+    "  +--------------------------------+",
+    "  | Maria Souza CPF 000.000.000-00 |",
+    "  | (11) 90000-0000 reclamou do    |",
+    "  | atraso na entrega              |",
+    "  +--------------------------------+",
+    "                 |",
+    "                 v",
+    "  COLE ASSIM",
+    "  +--------------------------------+",
+    "  | [CLIENTE A] reclamou do atraso   |",
+    "  | na entrega                     |",
+    "  +--------------------------------+"
+   ]
+  },
+  {
+   "template": "P2",
+   "chip": "#02 · SENHA",
+   "display": [
+    "Senha no chat fica no {histórico}."
+   ],
+   "corpo": "Vale pra login, chave de API e código de verificação.",
+   "pixel": [
+    {
+     "rotulo": "SAI DA TUA MÃO",
+     "grade": [
+      ".kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk.",
+      "kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk",
+      "kbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbk",
+      "kbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbk",
+      "kbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbk",
+      "kbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbk",
+      "kbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbk",
+      "kbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbk",
+      "kbbbbbbbqqqqqqqqqqbbbbbbbbbbbbbbbbbbbbbbbbbk",
+      "kbbbbbbbqqqqqqqqqqbbbbbbbbbbbbbbbbbbbbbbbbbk",
+      "kbbbbbbbqqqqqqqqqqbbbbbbbbbbbbbbbbbbbbbbbbbk",
+      "kbbbbbbbqqqbbbbqqqqqqqqqqqqqqqqqqqqqbbbbbbbk",
+      "kbbbbbbbqqqbbbbqqqqqqqqqqqqqqqqqqqqqbbbbbbbk",
+      "kbbbbbbbqqqbbbbqqqqqqqqqqqqqqqqqqqqqbbbbbbbk",
+      "kbbbbbbbqqqqqqqqqqbbbbbbbbbbqqqbbqqqbbbbbbbk",
+      "kbbbbbbbqqqqqqqqqqbbbbbbbbbbqqqbbqqqbbbbbbbk",
+      "kbbbbbbbqqqqqqqqqqbbbbbbbbbbqqqbbqqqbbbbbbbk",
+      "kbbbbbbbbbbbbbbbbbbbbbbbbbbbqqqbbqqqbbbbbbbk",
+      "kbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbqqqbbbbbbbk",
+      "kbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbk",
+      "kbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbk",
+      "kbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbk",
+      "kbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbk",
+      "kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk",
+      ".kkkkkkkkkkkkkkkkkkkbbbkkkkkkkkkkkkkkkkkkkk.",
+      "...................kkbbk....................",
+      "....................kkbk....................",
+      ".....................kkk....................",
+      "......................kk....................",
+      "............................................",
+      ".....................qq.....................",
+      ".....................qq.....................",
+      ".....................kk.....................",
+      ".....................kk.....................",
+      "..............kkkkkkkkkkkkkkkk..............",
+      ".............kkkkkkkkkkkkkkkkkk.............",
+      ".............kkkppppppppppppkkk.............",
+      ".............kkkppqqppppqqppkkk.............",
+      ".............kkkppqqppppqqppkkk.............",
+      ".............kkkppqqppppqqppkkk.............",
+      ".............kkkppppppppppppkkk.............",
+      ".............kkkpppkkkkkkpppkkk.............",
+      ".............kkkppppkkkkppppkkk.............",
+      ".............kkkkkkkkkkkkkkkkkk.............",
+      "..............kkkkkkkkkkkkkkkk..............",
+      "...............kk...........................",
+      "...............kk.kkkkkkkk.kk...............",
+      "...............kk.kkkkkkkk.kk...............",
+      "...............kk.kkkqqkkk.kk...............",
+      "..................kkkqqkkk.kk...............",
+      "..................kkkkkkkk.kk...............",
+      "..................kkkkkkkk..................",
+      "............................................",
+      "..................kkk..kkk..................",
+      "..................kkk..kkk.................."
+     ],
+     "legenda": "\"segue o login do banco\""
+    },
+    {
+     "rotulo": "FICA GUARDADA",
+     "grade": [
+      "............................................",
+      "............................................",
+      "............................................",
+      "............................................",
+      "............kkkkkkkkkkkkkkkkkkkk............",
+      "............kkkkkkkkkkkkkkkkkkkk............",
+      "..........kkkkkkkkkkkkkkkkkkkkkkkk..........",
+      "..........kkkkkkkkkkkkkkkkkkkkkkkk..........",
+      "..........kkkkkk............kkkkkk..........",
+      "..........kkkkkk............kkkkkk..........",
+      "..........kkkkk..............kkkkk..........",
+      "..........kkkkk..............kkkkk..........",
+      "..........kkkkk..............kkkkk..........",
+      "..........kkkkk..............kkkkk..........",
+      "..........kkkkk..............kkkkk..........",
+      "..........kkkkk..............kkkkk..........",
+      "..........kkkkk..............kkkkk..........",
+      "..........kkkkk..............kkkkk..........",
+      "..........kkkkk..............kkkkk..........",
+      "..........kkkkk..............kkkkk..........",
+      "..........kkkkk..............kkkkk..........",
+      "..........kkkkk..............kkkkk..........",
+      "..........kkkkk..............kkkkk..........",
+      "..........kkkkk..............kkkkk..........",
+      "....kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk....",
+      "...kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk...",
+      "...kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk...",
+      "...kkkqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkkk...",
+      "...kkkqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkkk...",
+      "...kkkqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkkk...",
+      "...kkkqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkkk...",
+      "...kkkqqqqqqqqqqqqkkkkkkkkqqqqqqqqqqqqkkk...",
+      "...kkkqqqqqqqqqqqqkkkkkkkkqqqqqqqqqqqqkkk...",
+      "...kkkqqqqqqqqqqqqkkkkkkkkqqqqqqqqqqqqkkk...",
+      "...kkkqqqqqqqqqqqqkkkkkkkkqqqqqqqqqqqqkkk...",
+      "...kkkqqqqqqqqqqqqkkkkkkkkqqqqqqqqqqqqkkk...",
+      "...kkkqqqqqqqqqqqqkkkkkkkkqqqqqqqqqqqqkkk...",
+      "...kkkqqqqqqqqqqqqqqkkkkqqqqqqqqqqqqqqkkk...",
+      "...kkkqqqqqqqqqqqqqqkkkkqqqqqqqqqqqqqqkkk...",
+      "...kkkqqqqqqqqqqqqqqkkkkqqqqqqqqqqqqqqkkk...",
+      "...kkkqqqqqqqqqqqqqqkkkkqqqqqqqqqqqqqqkkk...",
+      "...kkkqqqqqqqqqqqqqqkkkkqqqqqqqqqqqqqqkkk...",
+      "...kkkqqqqqqqqqqqqqqkkkkqqqqqqqqqqqqqqkkk...",
+      "...kkkqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkkk...",
+      "...kkkqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkkk...",
+      "...kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk...",
+      "...kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk...",
+      "...kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk...",
+      "...kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk...",
+      "...kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk...",
+      "...kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk...",
+      "....kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk....",
+      "............................................",
+      "............................................",
+      "............................................"
+     ],
+     "legenda": "gerenciador de senhas"
+    }
+   ]
+  },
+  {
+   "template": "P2",
+   "chip": "#03 · CONTRATO",
+   "display": [
+    "Cole só a {cláusula}, sem os nomes."
+   ],
+   "corpo": "Tire valor, endereço e assinatura. A dúvida quase sempre cabe em um parágrafo.",
+   "imagem": "../2026-11-resposta-pronta/cta_raw.png",
+   "foco": "50% 45%"
+  },
+  {
+   "template": "P2",
+   "fundo": "ink",
+   "chip": "#04 · DINHEIRO",
+   "display": [
+    "Troque valor por {porcentagem}."
+   ],
+   "corpo": "A IA analisa a proporção sem saber quanto você fatura.",
+   "ascii": [
+    "faturamento  R$ ******  ->  [100%]",
+    "",
+    "equipe    ##################....  40%",
+    "estoque   ###########...........  25%",
+    "aluguel   #######...............  15%",
+    "anúncio   ####..................  10%",
+    "sobra     [####]..................  10%",
+    "",
+    "você > onde dá pra cortar sem",
+    "       mexer na equipe?"
+   ]
+  },
+  {
+   "template": "P2",
+   "fundo": "quente",
+   "chip": "FAÇA AGORA",
+   "display": [
+    "Desligue o {treino} em 1 minuto."
+   ],
+   "corpo": "Configurações > Controles de dados > \"Melhorar o modelo\". Vale pras conversas novas.",
+   "pixel": [
+    {
+     "rotulo": "DE FÁBRICA",
+     "grade": [
+      "....kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk....",
+      "....kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk....",
+      "..kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk..",
+      "..kkkqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkkk..",
+      "..kkkqqqqqqqqqqqqqqqqqqqqqkkkkkkkkkkkqqkkk..",
+      "kkkkkqqqqqqqqqqqqqqqqqqqqqkkkkkkkkkkkqqkkkkk",
+      "kkkqqqqqqqqqqqqqqqqqqqqqkkkbbbbbbbbbkkkqqkkk",
+      "kkkqqqqqqqqqqqqqqqqqqqqqkkkbbbbbbbbbkkkqqkkk",
+      "kkkqqqqqqqqqqqqqqqqqqqqqkkbbbbbbbbbbbkkqqkkk",
+      "kkkqqqqqqqqqqqqqqqqqqqqqkkbbbbbbbbbbbkkqqkkk",
+      "kkkqqqqqqqqqqqqqqqqqqqqqkkbbbbbbbbbbbkkqqkkk",
+      "kkkqqqqqqqqqqqqqqqqqqqqqkkbbbbbbbbbbbkkqqkkk",
+      "kkkqqqqqqqqqqqqqqqqqqqqqkkbbbbbbbbbbbkkqqkkk",
+      "kkkqqqqqqqqqqqqqqqqqqqqqkkbbbbbbbbbbbkkqqkkk",
+      "kkkqqqqqqqqqqqqqqqqqqqqqkkbbbbbbbbbbbkkqqkkk",
+      "kkkqqqqqqqqqqqqqqqqqqqqqkkbbbbbbbbbbbkkqqkkk",
+      "kkkqqqqqqqqqqqqqqqqqqqqqkkkbbbbbbbbbkkkqqkkk",
+      "kkkqqqqqqqqqqqqqqqqqqqqqkkkbbbbbbbbbkkkqqkkk",
+      "kkkkkqqqqqqqqqqqqqqqqqqqqqkkkkkkkkkkkqqkkkkk",
+      "..kkkqqqqqqqqqqqqqqqqqqqqqkkkkkkkkkkkqqkkk..",
+      "..kkkqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkkk..",
+      "..kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk..",
+      "....kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk....",
+      "....kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk...."
+     ],
+     "legenda": "pode treinar com seus chats"
+    },
+    {
+     "rotulo": "DEPOIS",
+     "grade": [
+      "....kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk....",
+      "....kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk....",
+      "..kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk..",
+      "..kkkppppppppppppppppppppppppppppppppppkkk..",
+      "..kkkppkkkkkkkkkkkpppppppppppppppppppppkkk..",
+      "kkkkkppkkkkkkkkkkkpppppppppppppppppppppkkkkk",
+      "kkkppkkkbbbbbbbbbkkkpppppppppppppppppppppkkk",
+      "kkkppkkkbbbbbbbbbkkkpppppppppppppppppppppkkk",
+      "kkkppkkbbbbbbbbbbbkkpppppppppppppppppppppkkk",
+      "kkkppkkbbbbbbbbbbbkkpppppppppppppppppppppkkk",
+      "kkkppkkbbbbbbbbbbbkkpppppppppppppppppppppkkk",
+      "kkkppkkbbbbbbbbbbbkkpppppppppppppppppppppkkk",
+      "kkkppkkbbbbbbbbbbbkkpppppppppppppppppppppkkk",
+      "kkkppkkbbbbbbbbbbbkkpppppppppppppppppppppkkk",
+      "kkkppkkbbbbbbbbbbbkkpppppppppppppppppppppkkk",
+      "kkkppkkbbbbbbbbbbbkkpppppppppppppppppppppkkk",
+      "kkkppkkkbbbbbbbbbkkkpppppppppppppppppppppkkk",
+      "kkkppkkkbbbbbbbbbkkkpppppppppppppppppppppkkk",
+      "kkkkkppkkkkkkkkkkkpppppppppppppppppppppkkkkk",
+      "..kkkppkkkkkkkkkkkpppppppppppppppppppppkkk..",
+      "..kkkppppppppppppppppppppppppppppppppppkkk..",
+      "..kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk..",
+      "....kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk....",
+      "....kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk...."
+     ],
+     "legenda": "chats novos ficam de fora"
+    }
+   ],
+   "ref": "Central de Ajuda da OpenAI, consulta em dez/2026"
+  },
+  {
+   "template": "P3",
+   "display": [
+    "Manda pra quem {cola tudo} na IA."
+   ],
+   "corpo": "Sócio, estagiário ou aquele amigo que resolve a vida no chat.",
+   "imagem": "cta_foto.jpg",
+   "foco": "50% 40%",
+   "acoes": [
+    "MANDA PRA 1 PESSOA"
+   ],
+   "segue": "Salva o passo de desligar o treino."
+  }
+ ]
+}

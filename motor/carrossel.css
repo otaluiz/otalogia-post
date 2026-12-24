@@ -392,6 +392,9 @@ body.single #carrossel { padding: 0; gap: 0; display: block; }
 .f-quente .p-marca { background: var(--ink); }
 .f-quente .p-titulo .hl { color: var(--papel); }
 .p-pop.esq img { margin-left: 0; }
+.p-pop.dir img { margin-right: 0; }
+.f-quente .p-tipo > .contorno { -webkit-text-stroke-color: var(--ink); }
+.f-quente .p-tipo > .quente { color: var(--branco); }
 .p-pop.esq ~ .p-etiqueta { left: auto; right: calc(38 * var(--u)); }
 .p-painel { position: absolute; inset: 0; padding: calc(26 * var(--u)); background: var(--quente); color: color-mix(in srgb, var(--ink) 42%, transparent); font: 500 calc(27 * var(--u))/1.55 var(--f-mono); overflow: hidden; }
 .p-visual { flex: 1 1 0; min-height: 0; margin-top: calc(44 * var(--u)); display: flex; align-items: center; justify-content: center; }

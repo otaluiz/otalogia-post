@@ -146,7 +146,7 @@ Cabeçalho em todos os slides, vindo do `tema.json`: `nome`, `handle`, `avatar` 
 | `chip` | P1, P2 | etiqueta preta, obrigatória (ex.: `#01 · CONTEXTO`) |
 | `corpo` | todos | texto de apoio, opcional |
 | `imagem` | todos | obrigatória no P3; na capa pode virar `painel` + `recorte`; no P2 é um dos quatro visuais abaixo. `foco` (object-position, padrão `50% 50%`) e `zoom` (padrão 1) ajustam o corte |
-| `recorte` | P1 | PNG transparente da pessoa, vaza por cima do card; `recorte_largura` em u (padrão 480). `recorte_lado: "esquerda"` encosta na borda do card, para foto em que o braço sai do quadro |
+| `recorte` | P1 | PNG transparente da pessoa, vaza por cima do card; `recorte_largura` em u (padrão 480). `recorte_lado` (`esquerda` ou `direita`) encosta na borda do card, para foto em que o braço sai do quadro |
 | `painel` | P1 | sem `imagem`: texto repetido sobre laranja, atrás do `recorte` |
 | `etiqueta` | P1 | etiqueta laranja inclinada sobre a foto |
 | `ref` | P1, P2 | fonte do dado, no rodapé |

@@ -118,8 +118,8 @@
     var tela = s.imagem ? '<img src="' + esc(s.imagem) + '" alt="" style="object-position:' + esc(s.foco || '50% 50%') + ';transform:scale(' + (Number(s.zoom) || 1) + ')">'
       : '<div class="p-painel">' + new Array(60).join(esc(s.painel) + ' ') + '</div>';
     var foto = s.template === 'P2' && !s.imagem ? visualPost(s) : '<div class="p-foto"><div class="p-tela">' + tela + '</div>' +
-      (s.recorte ? '<div class="p-pop' + (s.recorte_lado === 'esquerda' ? ' esq' : '') + '"><img src="' + esc(s.recorte) + '" alt="" style="width:' + (Number(s.recorte_largura) || 480) / 936 * 100 + '%"></div>' : '') +
-      (t === 'P1' ? RAIOS + (s.etiqueta ? '<span class="p-pill' + (s.imagem ? ' quente' : '') + ' p-etiqueta">' + esc(s.etiqueta) + '</span>' : '') : '<i class="p-fita a"></i><i class="p-fita b"></i>') + '</div>';
+      (s.recorte ? '<div class="p-pop' + (s.recorte_lado === 'esquerda' ? ' esq' : s.recorte_lado === 'direita' ? ' dir' : '') + '"><img src="' + esc(s.recorte) + '" alt="" style="width:' + (Number(s.recorte_largura) || 480) / 936 * 100 + '%"></div>' : '') +
+      (t === 'P1' ? (s.imagem ? RAIOS : '') + (s.etiqueta ? '<span class="p-pill' + (s.imagem ? ' quente' : '') + ' p-etiqueta">' + esc(s.etiqueta) + '</span>' : '') : '<i class="p-fita a"></i><i class="p-fita b"></i>') + '</div>';
     return '<div class="p-topo"><span class="p-avatar"><img src="' + esc(tm.avatar) + '" alt=""></span><div class="p-id"><div class="p-nome">' + esc(tm.nome) + (tm.selo ? SELO : '') + '</div><div class="p-handle">' + esc(tm.handle) + '</div></div>' +
       '<span class="p-num">' + pad2(i + 1) + ' / ' + pad2(total) + '</span></div>' +
       '<div class="p-corpo">' + (s.chip ? '<div class="p-chip"><span class="p-pill">' + esc(s.chip) + '</span>' + (t === 'P2' ? RAIOS : '') + '</div>' : '') +

@@ -1,0 +1,284 @@
+{
+ "id": "2026-12-assinaturas",
+ "meta": {
+  "serie": "Conta aberta",
+  "data": "2026/12"
+ },
+ "slides": [
+  {
+   "template": "P1",
+   "chip": "CONTA RÁPIDA",
+   "display": [
+    "Quanto você paga por mês {sem usar}?"
+   ],
+   "corpo": "R$ 39 parece pouco. Olha a conta do ano.",
+   "painel": "assinatura renovada R$ 39,00 assinatura renovada R$ 59,90 assinatura renovada R$ 24,90",
+   "recorte": "capa_recorte.png",
+   "recorte_largura": 620,
+   "recorte_lado": "direita",
+   "etiqueta": "ABRE A FATURA"
+  },
+  {
+   "template": "P2",
+   "fundo": "quente",
+   "chip": "A CONTA",
+   "display": [
+    "R$ 39",
+    "por mês vira",
+    "R$ 468",
+    "por ano"
+   ],
+   "estilos": [
+    "contorno",
+    "serifa",
+    "gigante",
+    "serifa"
+   ],
+   "corpo": "E quase nunca é uma só. Cinco passos pra achar as que sobraram."
+  },
+  {
+   "template": "P2",
+   "fundo": "ink",
+   "chip": "#01 · ACHE",
+   "display": [
+    "Marque tudo que se {repete}."
+   ],
+   "corpo": "Abra as três últimas faturas do cartão, lado a lado.",
+   "ascii": [
+    "+--------------+-----+-----+-----+",
+    "| COBRANÇA     | OUT | NOV | DEZ |",
+    "+--------------+-----+-----+-----+",
+    "| padaria      |  12 |     |     |",
+    "| app de arte  |  [39] |  [39] |  [39] |",
+    "| posto        | 180 |     | 210 |",
+    "| agenda       |  [59] |  [59] |  [59] |",
+    "| robô de chat |  [97] |  [97] |  [97] |",
+    "+--------------+-----+-----+-----+",
+    "",
+    "       3 meses iguais = assinatura"
+   ]
+  },
+  {
+   "template": "P2",
+   "chip": "#02 · TESTE",
+   "display": [
+    "Usou nos {últimos 30 dias}?"
+   ],
+   "corpo": "Olhe o último acesso. \"Um dia eu uso\" conta como não.",
+   "pixel": [
+    {
+     "rotulo": "FICA",
+     "grade": [
+      "............................................",
+      ".........kkkk..................kkkk.........",
+      ".........kppk..................kppk.........",
+      ".........kppk..................kppk.........",
+      ".........kppk..................kppk.........",
+      ".kkkkkkkkkppkkkkkkkkkkkkkkkkkkkkppkkkkkkkkk.",
+      "kkkkkkkkkkppkkkkkkkkkkkkkkkkkkkkppkkkkkkkkkk",
+      "kkkkkkkkkkppkkkkkkkkkkkkkkkkkkkkppkkkkkkkkkk",
+      "kkkqqqqqqkkkkqqqqqqqqqqqqqqqqqqkkkkqqqqqqkkk",
+      "kkkqqqqqqkkkkqqqqqqqqqqqqqqqqqqkkkkqqqqqqkkk",
+      "kkkqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkkk",
+      "kkkqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkkk",
+      "kkkqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkkk",
+      "kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+      "kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+      "kkkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkkk",
+      "kkkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkkk",
+      "kkkbbqqqqqqbqqqqqqbqqqqqqbppppppbqqqqqqbbkkk",
+      "kkkbbqqqqqqbqqqqqqbqqqqqqbppppppbqqqqqqbbkkk",
+      "kkkbbqqqqqqbqqqqqqbqqqqqqbppppppbqqqqqqbbkkk",
+      "kkkbbqqqqqqbqqqqqqbqqqqqqbppppppbqqqqqqbbkkk",
+      "kkkbbqqqqqqbqqqqqqbqqqqqqbppppppbqqqqqqbbkkk",
+      "kkkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkkk",
+      "kkkbbqqqqqqbppppppbqqqqqqbqqqqqqbqqqqqqbbkkk",
+      "kkkbbqqqqqqbppppppbqqqqqqbqqqqqqbqqqqqqbbkkk",
+      "kkkbbqqqqqqbppppppbqqqqqqbqqqqqqbqqqqqqbbkkk",
+      "kkkbbqqqqqqbppppppbqqqqqqbqqqqqqbqqqqqqbbkkk",
+      "kkkbbqqqqqqbppppppbqqqqqqbqqqqqqbqqqqqqbbkkk",
+      "kkkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkkk",
+      "kkkbbppppppbqqqqqqbqqqqqqbqqqqqqbqqqqqqbbkkk",
+      "kkkbbppppppbqqqqqqbqqqqqqbqqqqqqbqqqqqqbbkkk",
+      "kkkbbppppppbqqqqqqbqqqqqqbqqqqqqbqqqqqqbbkkk",
+      "kkkbbppppppbqqqqqqbqqqqqqbqqqqqqbqqqqqqbbkkk",
+      "kkkbbppppppbqqqqqqbqqqqqqbqqqqqqbqqqqqqbbkkk",
+      "kkkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkkk",
+      "kkkbbppppppbqqqqqqbqqqqqqbppppppbqqqqqqbbkkk",
+      "kkkbbppppppbqqqqqqbqqqqqqbppppppbqqqqqqbbkkk",
+      "kkkbbppppppbqqqqqqbqqqqqqbppppppbqqqqqqbbkkk",
+      "kkkbbppppppbqqqqqqbqqqqqqbppppppbqqqqqqbbkkk",
+      "kkkbbppppppbqqqqqqbqqqqqqbppppppbqqqqqqbbkkk",
+      "kkkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkkk",
+      "kkkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkkk",
+      "kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+      "kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+      ".kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk.",
+      "............................................"
+     ],
+     "legenda": "toda semana"
+    },
+    {
+     "rotulo": "SAI",
+     "grade": [
+      "............................................",
+      ".........kkkk..................kkkk.........",
+      ".........kppk..................kppk.........",
+      ".........kppk..................kppk.........",
+      ".........kppk..................kppk.........",
+      ".kkkkkkkkkppkkkkkkkkkkkkkkkkkkkkppkkkkkkkkk.",
+      "kkkkkkkkkkppkkkkkkkkkkkkkkkkkkkkppkkkkkkkkkk",
+      "kkkkkkkkkkppkkkkkkkkkkkkkkkkkkkkppkkkkkkkkkk",
+      "kkkqqqqqqkkkkqqqqqqqqqqqqqqqqqqkkkkqqqqqqkkk",
+      "kkkqqqqqqkkkkqqqqqqqqqqqqqqqqqqkkkkqqqqqqkkk",
+      "kkkqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkkk",
+      "kkkqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkkk",
+      "kkkqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkkk",
+      "kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+      "kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+      "kkkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkkk",
+      "kkkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkkk",
+      "kkkbbppppppbppppppbppppppbqqqqqqbppppppbbkkk",
+      "kkkbbppppppbppppppbppppppbqqqqqqbppppppbbkkk",
+      "kkkbbppppppbppppppbppppppbqqqqqqbppppppbbkkk",
+      "kkkbbppppppbppppppbppppppbqqqqqqbppppppbbkkk",
+      "kkkbbppppppbppppppbppppppbqqqqqqbppppppbbkkk",
+      "kkkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkkk",
+      "kkkbbppppppbppppppbppppppbppppppbppppppbbkkk",
+      "kkkbbppppppbppppppbppppppbppppppbppppppbbkkk",
+      "kkkbbppppppbppppppbppppppbppppppbppppppbbkkk",
+      "kkkbbppppppbppppppbppppppbppppppbppppppbbkkk",
+      "kkkbbppppppbppppppbppppppbppppppbppppppbbkkk",
+      "kkkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkkk",
+      "kkkbbppppppbppppppbppppppbppppppbppppppbbkkk",
+      "kkkbbppppppbppppppbppppppbppppppbppppppbbkkk",
+      "kkkbbppppppbppppppbppppppbppppppbppppppbbkkk",
+      "kkkbbppppppbppppppbppppppbppppppbppppppbbkkk",
+      "kkkbbppppppbppppppbppppppbppppppbppppppbbkkk",
+      "kkkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkkk",
+      "kkkbbppppppbppppppbppppppbppppppbppppppbbkkk",
+      "kkkbbppppppbppppppbppppppbppppppbppppppbbkkk",
+      "kkkbbppppppbppppppbppppppbppppppbppppppbbkkk",
+      "kkkbbppppppbppppppbppppppbppppppbppppppbbkkk",
+      "kkkbbppppppbppppppbppppppbppppppbppppppbbkkk",
+      "kkkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkkk",
+      "kkkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkkk",
+      "kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+      "kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+      ".kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk.",
+      "............................................"
+     ],
+     "legenda": "uma vez, pra testar"
+    }
+   ]
+  },
+  {
+   "template": "P2",
+   "chip": "#03 · REPETIDAS",
+   "display": [
+    "Duas ferramentas, {mesma função}?"
+   ],
+   "corpo": "Fique com a que a equipe já abre sozinha. A outra vai pra lista de corte.",
+   "imagem": "../2026-11-cliente-nao-sabe/slide2_raw.png",
+   "foco": "50% 40%"
+  },
+  {
+   "template": "P2",
+   "fundo": "ink",
+   "chip": "#04 · CORTE",
+   "display": [
+    "Baixe seus dados e {cancele}."
+   ],
+   "corpo": "Exporte antes: contatos, artes e relatórios podem sumir junto com a conta.",
+   "pixel": [
+    {
+     "grade": [
+      "...............................................pp...........................................",
+      "...............................................pp...........................................",
+      "............................................................................................",
+      "............................................................................................",
+      "...............................................pp...........................................",
+      "...............................................pp...........................................",
+      "............................................................................................",
+      "............................................................................................",
+      "....qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq.....pp.....qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq....",
+      "....qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq.....pp.....qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq....",
+      "..qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq........qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq..",
+      "..qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq........qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq..",
+      "..qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq.....pp...qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq..",
+      "..qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq.....pp...qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq..",
+      "..qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq..........qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq..",
+      "..kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkqq........qqkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk..",
+      "..kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkqq...pp...qqkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk..",
+      "..kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkqq...pp...qqkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk..",
+      "..kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk..........qqkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk..",
+      "..kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk..........qqkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk..",
+      "..kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk.....pp...qqkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk..",
+      "..qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq...pp...qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq..",
+      "..qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq........qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq..",
+      "..qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq........qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq..",
+      "..qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq.....pp...qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq..",
+      "..qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq.....pp...qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq..",
+      "..qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq..........qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq..",
+      "..qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq........qqqqqqqqqqqqqqqqqqqqppppppppppppqqqqqq..",
+      "..qqqqqqkkkkkkkkkkkkqqqqqqqqqqqqqqqqqqqqqqqq...pp...qqqqqqqqqqqqqqqqqqqqppppppppppppqqqqqq..",
+      "..qqqqqqkkkkkkkkkkkkqqqqqqqqqqqqqqqqqqqqqqqq...pp...qqqqqqqqqqqqqqqqqqqqppppppppppppqqqqqq..",
+      "..qqqqqqkkkkkkkkkkkkqqqqqqqqqqqqqqqqqqqqqq..........qqqqqqqqqqqqqqqqqqqqppppppppppppqqqqqq..",
+      "..qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq..........qqqqqqqqqqqqqqqqqqqqppppppppppppqqqqqq..",
+      "..qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq.....pp...qqqqqqqqqqqqqqqqqqqqppppppppppppqqqqqq..",
+      "..qqqqqqkkkkkkkkkkkkkkkkkkqqqqqqqqqqqqqqqqqq...pp...qqqqqqqqqqqqqqqqqqqqppppppppppppqqqqqq..",
+      "..qqqqqqkkkkkkkkkkkkkkkkkkqqqqqqqqqqqqqqqqqq........qqqqqqqqqqqqqqqqqqqqppppppppppppqqqqqq..",
+      "..qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq........qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq..",
+      "..qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq.....pp...qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq..",
+      "..qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq.....pp...qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq..",
+      "....qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq............qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq....",
+      "....qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq............qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq....",
+      "...............................................pp...........................................",
+      "...............................................pp...........................................",
+      "............................................................................................",
+      "............................................................................................",
+      "...............................................pp...........................................",
+      "...............................................pp..........................................."
+     ],
+     "legenda": [
+      "1. exporta",
+      "2. cancela"
+     ]
+    }
+   ]
+  },
+  {
+   "template": "P2",
+   "chip": "#05 · ALARME",
+   "display": [
+    "Teste grátis pede {lembrete}."
+   ],
+   "corpo": "Crie o aviso no mesmo minuto em que cadastrar o cartão.",
+   "ascii": [
+    "    .-------------------------.",
+    "    |  LEMBRETE         09:00 |",
+    "    |-------------------------|",
+    "    |  cancelar teste grátis  |",
+    "    |  [cobra em 2 dias]        |",
+    "    '-------------------------'",
+    "",
+    "dia 1        dia 5       dia 7",
+    "  o------------[o]-----------o",
+    "cadastro     [aviso]     cobrança"
+   ]
+  },
+  {
+   "template": "P3",
+   "display": [
+    "Achou {quantas} sobrando?"
+   ],
+   "corpo": "Comenta só o número, sem dizer o valor.",
+   "imagem": "cta_foto.jpg",
+   "foco": "50% 35%",
+   "acoes": [
+    "COMENTA QUANTAS"
+   ],
+   "segue": "Salva pra abrir junto com a próxima fatura."
+  }
+ ]
+}
