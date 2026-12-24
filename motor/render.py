@@ -13,6 +13,8 @@ Falha DURO (sem escrever PNG) se: a validacao tem erros, uma das fontes do tema 
 
 Setup: pip install playwright pillow && playwright install chromium
 """
+import base64
+import io
 import json
 import os
 import sys
@@ -28,6 +30,17 @@ AQUI = Path(__file__).resolve().parent
 def falhar(msg):
     print("ERRO:", msg, file=sys.stderr)
     sys.exit(1)
+
+
+def recorte_aparado(caminho):
+    """P1: apara a sobra transparente do recorte, para a figura encostar no topo da caixa e vazar do card."""
+    im = Image.open(caminho).convert("RGBA")
+    caixa = im.getchannel("A").point(lambda a: 255 if a > 40 else 0).getbbox()
+    if not caixa:
+        falhar(f"recorte vazio: {caminho}")
+    buf = io.BytesIO()
+    im.crop(caixa).save(buf, "PNG")
+    return "data:image/png;base64," + base64.b64encode(buf.getvalue()).decode()
 
 
 def auto_enfeites(data):
@@ -71,6 +84,10 @@ def main():
         falhar(f"tema invalido: faltam tema.json/tema.css em {tema_dir}")
     tema = json.loads((tema_dir / "tema.json").read_text(encoding="utf-8"))
     fontes = tema.get("fontes", [])
+    if tema.get("avatar"):
+        if not (tema_dir / tema["avatar"]).exists():
+            falhar(f"avatar do tema nao encontrado: {tema['avatar']}")
+        tema["avatar"] = (tema_dir / tema["avatar"]).as_uri()
     json_path = Path(args[0]).resolve()
     data = json.loads(json_path.read_text(encoding="utf-8"))
     out_dir = Path(args[1]) if len(args) > 1 else json_path.parent / data["id"]
@@ -80,7 +97,10 @@ def main():
     for s in data["slides"]:
         for k in ("imagem", "recorte"):
             if s.get(k):
-                s[k] = (json_path.parent / s[k]).resolve().as_uri()
+                arq = (json_path.parent / s[k]).resolve()
+                if s.get("template") in ("P1", "P2", "P3") and not arq.exists():
+                    falhar(f"imagem nao encontrada: {arq}")
+                s[k] = recorte_aparado(arq) if k == "recorte" and s.get("template") == "P1" else arq.as_uri()
         # T3 ícones / T2c stickers e colagem: imagens relativas ao JSON
         for k in ("stickers", "icones"):
             if s.get(k):

@@ -8,7 +8,7 @@
   function tema() {
     var t = window.__TEMA || {};
     return {
-      nome_meta: t.nome_meta != null ? t.nome_meta : 'MARCA', handle: t.handle != null ? t.handle : '@marca',
+      nome_meta: t.nome_meta != null ? t.nome_meta : 'MARCA', handle: t.handle != null ? t.handle : '@marca', nome: t.nome || t.marca || 'Marca', avatar: t.avatar || '', selo: !!t.selo,
       rodape_centro: t.rodape_centro != null ? t.rodape_centro : 'salva pra depois', fontes: t.fontes || [],
       // topo: lista de blocos do topo com {nome} {serie} {data}; padrão = 3 blocos
       topo: Array.isArray(t.topo) && t.topo.length ? t.topo : ['{nome}', '{serie}', '{data}']
@@ -46,7 +46,8 @@
   function colagem(lst) {
     return '<div class="colagem n' + lst.length + '">' + lst.map(function (f, i) { return '<div class="foto f' + i + '"><img src="' + esc(f) + '" alt=""></div>'; }).join('') + '</div>';
   }
-  var TEMPLATES = ['T1', 'T1b', 'T2', 'T2c', 'T3', 'T4', 'T5'];
+  var TEMPLATES = ['T1', 'T1b', 'T2', 'T2c', 'T3', 'T4', 'T5', 'P1', 'P2', 'P3'];
+  var POST = ['P1', 'P2', 'P3'];  // "estilo post": carrossel inteiro nele, sem misturar com os T
   var PAPEL = ['T2', 'T2c'];
   var INK = ['T3', 'T4'];
   var POSICOES = ['antes', 'depois', 'sobreposta', 'entre'];
@@ -60,6 +61,60 @@
   function marcadores(t) { return (String(t || '').match(/\[[^\]]*\]|\{[^}]*\}/g) || []).length; }
   function pad2(n) { return (n < 10 ? '0' : '') + n; }
 
+  /* ---------- estilo post (P1 capa, P2 conteúdo, P3 CTA) ---------- */
+  function validarPost(sl) {
+    var errors = [], n = sl.length;
+    if (!tema().avatar) errors.push('estilo post exige "avatar" no tema.json');
+    sl.forEach(function (s, i) {
+      var p = 'slide ' + (i + 1) + ': ', esperado = i === 0 ? 'P1' : i === n - 1 ? 'P3' : 'P2';
+      if (s.template !== esperado) errors.push(p + 'esperado ' + esperado + ', veio "' + s.template + '" (estilo post: P1, P2..., P3)');
+      if (!Array.isArray(s.display) || !s.display.length) errors.push(p + 'display deve ser lista de linhas');
+      else if (marcadores(s.display.join(' ')) > 1) errors.push(p + 'mais de um marcador');
+      if (!s.imagem) errors.push(p + 'imagem obrigatória');
+      if (s.template !== 'P3' && !s.chip) errors.push(p + 'chip obrigatório');
+      if (s.recorte && s.template !== 'P1') errors.push(p + 'no estilo post, recorte só no P1');
+      if (s.template === 'P3' && (!Array.isArray(s.acoes) || !s.acoes.length || s.acoes.length > 3)) errors.push(p + 'acoes: de 1 a 3');
+    });
+    var hook = ((sl[0] && sl[0].display) || []).join(' ').split(/\s+/).filter(Boolean).length;
+    if (hook > 10) errors.push('slide 1: hook com ' + hook + ' palavras (máx. 10)');
+    return { errors: errors, warnings: [] };
+  }
+  var RAIOS = '<svg class="p-raios" viewBox="-50 -50 100 100" stroke="currentColor" stroke-width="8">' + [0, 30, 60, 90, 120, 150].map(function (a) { return '<path d="M-50 0H50" transform="rotate(' + a + ')"/>'; }).join('') + '</svg>';
+  var SELO = '<svg class="p-selo" viewBox="0 0 24 24"><path d="M12 0l3.6 2.4 4.3.3 1.4 4.1L24 12l-2.7 5.2-1.4 4.1-4.3.3L12 24l-3.6-2.4-4.3-.3-1.4-4.1L0 12l2.7-5.2 1.4-4.1 4.3-.3z" fill="var(--quente)"/><path d="M7 12.4l3.3 3.2L17 8.8" fill="none" stroke="var(--ink)" stroke-width="2.8"/></svg>';
+  function slidePost(s, i, total) {
+    var tm = tema(), t = s.template;
+    var foto = '<div class="p-foto"><div class="p-tela"><img src="' + esc(s.imagem) + '" alt="" style="object-position:' + esc(s.foco || '50% 50%') + ';transform:scale(' + (Number(s.zoom) || 1) + ')"></div>' +
+      (s.recorte ? '<div class="p-pop"><img src="' + esc(s.recorte) + '" alt="" style="width:' + (Number(s.recorte_largura) || 480) / 936 * 100 + '%"></div>' : '') +
+      (t === 'P1' ? RAIOS + (s.etiqueta ? '<span class="p-pill quente p-etiqueta">' + esc(s.etiqueta) + '</span>' : '') : '<i class="p-fita a"></i><i class="p-fita b"></i>') + '</div>';
+    return '<div class="p-topo"><span class="p-avatar"><img src="' + esc(tm.avatar) + '" alt=""></span><div class="p-id"><div class="p-nome">' + esc(tm.nome) + (tm.selo ? SELO : '') + '</div><div class="p-handle">' + esc(tm.handle) + '</div></div>' +
+      '<span class="p-num">' + pad2(i + 1) + ' / ' + pad2(total) + '</span></div>' +
+      '<div class="p-corpo">' + (s.chip ? '<div class="p-chip"><span class="p-pill">' + esc(s.chip) + '</span>' + (t === 'P2' ? RAIOS : '') + '</div>' : '') +
+      '<div class="p-titulo">' + marcar(s.display.join(' ')) + '</div>' + (s.corpo ? '<div class="p-texto">' + esc(s.corpo) + '</div>' : '') +
+      (t === 'P3' ? '<div class="p-cta">' + foto + '<div class="p-lado">' + s.acoes.map(function (a, k) { return '<span class="p-pill' + (k ? '' : ' quente') + '">' + esc(a) + '</span>'; }).join('') + RAIOS +
+        '<div class="p-texto">' + esc(s.segue || 'Segue pra mais dicas de IA:') + '</div><div class="p-nome">' + esc(tm.handle) + '</div></div></div>' : foto) + '</div>' +
+      (t === 'P3' ? '' : '<div class="p-rodape"><span class="p-ref">' + (s.ref ? 'REF · ' + esc(s.ref) : '') + '</span><span class="p-pill p-arrasta">arrasta<svg viewBox="0 0 48 26" fill="none" stroke="var(--quente)" stroke-width="4"><path d="M0 13h45M33 2l12 11-12 11"/></svg></span></div>');
+  }
+  // título e texto encolhem até sobrar altura mínima de foto; depois desenha o marca-texto atrás das letras
+  function ajustarPost(el, s) {
+    var root = el.querySelector('.s'), u = el.getBoundingClientRect().width / 1080, fs = s.template === 'P1' ? 96 : 78;
+    var min = s.template === 'P3' ? 640 : 400, h = 0;
+    for (var i = 0; i < 20; i++) {
+      root.style.setProperty('--ptit', fs);
+      h = el.querySelector('.p-foto').getBoundingClientRect().height / u;
+      if (h >= min) break;
+      fs *= 0.95;
+    }
+    var tit = el.querySelector('.p-titulo'), b = tit.getBoundingClientRect();
+    Array.prototype.forEach.call(tit.querySelectorAll('.hl'), function (x) {
+      Array.prototype.forEach.call(x.getClientRects(), function (r) {
+        var m = document.createElement('i'), alt = fs * u, meio = r.top + r.height / 2;
+        m.className = 'p-marca'; m.style.cssText = 'left:' + (r.left - b.left) + 'px;width:' + r.width + 'px;top:' + (meio - alt * .5 - b.top) + 'px;height:' + alt * 1.02 + 'px';
+        tit.insertBefore(m, tit.firstChild);
+      });
+    });
+    return { fs: Math.round(fs), efs: 0, foto: Math.round(h) };
+  }
+
   /* ---------- validação ---------- */
   function validate(data) {
     var errors = [], warnings = [];
@@ -67,6 +122,7 @@
       errors.push('slides: lista vazia ou ausente');
       return { errors: errors, warnings: warnings };
     }
+    if (data.slides.some(function (s) { return POST.indexOf(s.template) >= 0; })) return validarPost(data.slides);
     var sl = data.slides, n = sl.length, runFam = null, runLen = 0;
     sl.forEach(function (s, i) {
       var k = i + 1, p = 'slide ' + k + ': ', t = s.template;
@@ -245,6 +301,7 @@
     var el = document.createElement('div');
     el.className = 'slide ' + String(s.template).toLowerCase() + (s.template === 'T2' && s.imagem !== undefined ? ' com-foto' : '') + (s.template === 'T4' && s.imagem !== undefined ? ' com-foto' : '') + (s.recorte && ['T1', 'T1b', 'T2', 'T4'].indexOf(s.template) >= 0 ? ' camadas' : '') + (s.template === 'T4' && s.recorte && s.texto === 'topo' ? ' texto-topo' : '') + (s.bloco || s.sujeito ? ' lay' : '') + (s.recorte && (s.template === 'T1' || s.template === 'T2' || s.bloco || s.sujeito) ? ' cam2' : '') + (s.template === 'T1b' ? ' fundo-' + (s.fundo === 'papel' ? 'papel' : 'ink') : '') + (s.rodape === 'claro' ? ' rodape-claro' : '') + (s.texto_frente ? ' texto-frente' : '') + (s.colagem && s.template === 'T2c' ? ' com-colagem' : '') + (s.colagem_estilo === 'zine' && s.template === 'T2c' ? ' zine' : '');
     el.dataset.n = i + 1;
+    if (POST.indexOf(s.template) >= 0) { el.classList.add('post'); el.innerHTML = '<div class="s">' + slidePost(s, i, total) + '</div>'; return el; }
     var meta = data.meta || {}, tm = tema();
     // topo só com ano/mês; a posição no carrossel fica nas bolinhas do rodapé
     var dots = '';
@@ -345,6 +402,7 @@
   /* ---------- ajuste do display (determinístico, ≤ 20 iterações) ---------- */
   function ajustar(el, s) {
     var t = s.template, root = el.querySelector('.s'), u = el.getBoundingClientRect().width / 1080;
+    if (POST.indexOf(t) >= 0) return ajustarPost(el, s);
     if (t === 'T5') return { fs: 0, efs: 0 };
     var n = (s.display || []).length;
     var fs = (t === 'T1' || (t === 'T1b' && s.recorte)) ? 220 : n <= 2 ? 140 : n === 3 ? 120 : 100;
@@ -403,6 +461,9 @@
     var lista = tema().fontes;
     var fontes = document.fonts && lista.length ? Promise.all(lista.map(function (f) { return document.fonts.load(f); })) : Promise.resolve();
     return fontes.catch(function () {}).then(function () {
+      // estilo post: espera as fotos decodificarem antes do screenshot
+      return Promise.all(Array.prototype.map.call(container.querySelectorAll('.post img'), function (m) { return m.decode(); }));
+    }).then(function () {
       var tamanhos = els.map(function (p) { return ajustar(p[0], p[1]); });
       var rel = { slides: slides.length, errors: v.errors, warnings: v.warnings, fit: tamanhos };
       var cams = tamanhos.map(function (x) { return x.camadas; }).filter(Boolean);

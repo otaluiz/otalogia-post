@@ -1,5 +1,11 @@
 # Changelog do motor
 
+## 2.1.0 — 2026-12-24
+
+- **Estilo post (`P1`, `P2`, `P3`):** carrossel com cara de post, recriado a partir dos slides "Estilo post 2026-12-23"
+  do Drive. Cabeçalho com avatar, nome e selo vindos do `tema.json`. Os templates T não mudam.
+- Motion: o estilo post ainda não tem versão animada.
+
 ## 2.0.0 — 2026-12-10 (aprovado no carrossel natal-avise-antes)
 
 - **Personagens:** @luizota e @wel sempre no hook e no CTA, um em cada, alternando entre carrosséis

@@ -17,7 +17,7 @@ from pathlib import Path
 
 from guia_pdf import preparar_material
 
-PAPEIS = {"T1": "hook", "T1b": "hook", "T4": "cta"}
+PAPEIS = {"T1": "hook", "T1b": "hook", "T4": "cta", "P1": "hook", "P3": "cta"}
 
 
 def limpar(t):

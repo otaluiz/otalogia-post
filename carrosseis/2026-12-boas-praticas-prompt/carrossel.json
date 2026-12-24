@@ -1,0 +1,86 @@
+{
+ "id": "2026-12-boas-praticas-prompt",
+ "meta": {
+  "serie": "IA sem hype",
+  "data": "2026/12"
+ },
+ "slides": [
+  {
+   "template": "P1",
+   "chip": "BOAS PRÁTICAS",
+   "display": [
+    "Sua IA só dá resposta genérica?",
+    "{Faz isso.}"
+   ],
+   "corpo": "5 hábitos que mudam a resposta já no próximo pedido.",
+   "imagem": "../2026-10-site-invisivel/capa.png",
+   "foco": "50% 62%",
+   "recorte": "../2026-11-bio-responde/cta_recorte.png",
+   "recorte_largura": 560,
+   "etiqueta": "TESTA HOJE",
+   "ref": "Google: \"prompts de IA\" entre os destaques das buscas no Brasil em 2026 (A Crítica, dez/2026)"
+  },
+  {
+   "template": "P2",
+   "chip": "#01 · CONTEXTO",
+   "display": [
+    "Dê {contexto} antes do pedido."
+   ],
+   "corpo": "Quem é você, pra quem é e qual o objetivo. \"Escreve um post\" vira \"post pra minha loja de roupas, público de 25 a 35, tom leve\".",
+   "imagem": "../2026-10-tarde-por-semana/slide2_raw.png",
+   "foco": "50% 60%"
+  },
+  {
+   "template": "P2",
+   "chip": "#02 · EXEMPLO",
+   "display": [
+    "Mostre um {exemplo} do que você quer."
+   ],
+   "corpo": "Cole um texto, print ou modelo que você gosta. A IA copia um estilo muito melhor do que entende uma descrição.",
+   "imagem": "../2026-10-balcao-whatsapp/slide2_raw.png",
+   "foco": "50% 55%"
+  },
+  {
+   "template": "P2",
+   "chip": "#03 · FORMATO",
+   "display": [
+    "Peça o {formato} da resposta."
+   ],
+   "corpo": "Lista, tabela, 3 opções, até 100 palavras. Dizer o formato evita textão e economiza revisão.",
+   "imagem": "../2026-10-preco-some/slide2_raw.png"
+  },
+  {
+   "template": "P2",
+   "chip": "#04 · ETAPAS",
+   "display": [
+    "Divida o pedido em {etapas}."
+   ],
+   "corpo": "Primeiro o plano, depois cada parte. Pedido gigante de uma vez costuma sair raso.",
+   "imagem": "../2026-10-custo-real/slide2_raw.png"
+  },
+  {
+   "template": "P2",
+   "chip": "#05 · REVISÃO",
+   "display": [
+    "{Revise} antes de usar."
+   ],
+   "corpo": "Peça pra IA apontar os pontos fracos da própria resposta e confira dados na fonte. Ela erra com confiança.",
+   "imagem": "../2026-11-bio-responde/slide2_raw.png",
+   "foco": "50% 65%"
+  },
+  {
+   "template": "P3",
+   "display": [
+    "Qual desses você {já faz}?"
+   ],
+   "corpo": "Comenta o número. Salva pro próximo prompt e manda pra quem vive brigando com a IA.",
+   "imagem": "../2026-11-bf-negocio-pequeno/cta_raw.png",
+   "zoom": 1.1,
+   "acoes": [
+    "COMENTA O Nº",
+    "SALVA",
+    "MANDA PRA ALGUÉM"
+   ]
+  }
+ ]
+}

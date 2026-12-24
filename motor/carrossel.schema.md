@@ -133,3 +133,21 @@ Trama de pano (`assets/pano.png`, soft-light, opacidade `--tex-pano`) por cima d
 ## Enfeites automáticos (render.py)
 
 Todo T2c (papel de caderno) sem `stickers`/`colagem` recebe 3 stickers zine de `assets/stickers/`; todo T3 sem `icones` recebe 4 ícones 3D translúcidos de `assets/icones3d/`. O sorteio usa o `id` do carrossel como semente (cada carrossel tem combinação própria) e não repete elemento entre slides do mesmo carrossel. Para ampliar a variação, adicione PNGs às pastas: stickers com `python sticker_zine.py foto.png assets/stickers/nome.png`; ícones 3D recortados (fundo transparente).
+
+
+## Estilo post (`P1`, `P2`, `P3`)
+
+Carrossel inteiro neste estilo, sem misturar com os T: primeiro slide `P1` (capa), meio `P2` (conteúdo), último `P3` (CTA). Exemplo: `carrosseis/2026-12-boas-praticas-prompt/carrossel.json`.
+Cabeçalho em todos os slides, vindo do `tema.json`: `nome`, `handle`, `avatar` (caminho relativo ao tema, obrigatório neste estilo) e `selo` (true/false). Para trocar a foto do perfil, substitua o arquivo do `avatar`.
+
+| Campo | Onde | Regra |
+|---|---|---|
+| `display` | todos | lista de linhas, unidas por espaço (a quebra é automática); escrito em caixa normal; `{palavra}` = marca-texto laranja, no máximo 1. Capa com até 10 palavras |
+| `chip` | P1, P2 | etiqueta preta, obrigatória (ex.: `#01 · CONTEXTO`) |
+| `corpo` | todos | texto de apoio, opcional |
+| `imagem` | todos | obrigatória. `foco` (object-position, padrão `50% 50%`) e `zoom` (padrão 1) ajustam o corte |
+| `recorte` | P1 | PNG transparente da pessoa, vaza por cima do card; `recorte_largura` em u (padrão 480) |
+| `etiqueta` | P1 | etiqueta laranja inclinada sobre a foto |
+| `ref` | P1, P2 | fonte do dado, no rodapé |
+| `acoes` | P3 | de 1 a 3; a primeira sai em laranja |
+| `segue` | P3 | padrão `Segue pra mais dicas de IA:` |
