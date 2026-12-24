@@ -1,0 +1,70 @@
+{
+ "marca": "otalogia",
+ "categoria": "NEGOCIOS",
+ "titulo": "Preço que fecha a conta",
+ "subtitulo": "Um roteiro pra montar o preço de um produto sem esquecer o que a venda gasta.",
+ "fontes": [
+  {
+   "titulo": "Sebrae PR: como calcular margem de lucro",
+   "url": "https://sebraepr.com.br/como-calcular-margem-de-lucro/"
+  },
+  {
+   "titulo": "Sebrae PR: aplicação correta do markup",
+   "url": "https://sebraepr.com.br/comunidade/artigo/aplicacao-correta-do-mark-up"
+  },
+  {
+   "titulo": "Sebrae: saiba como fazer seu preço de venda",
+   "url": "https://sebrae.com.br/Sebrae/Portal%20Sebrae/Arquivos/ebook_sebrae_saiba_como_fazer_seu_preco_de_venda.pdf"
+  }
+ ],
+ "paginas": [
+  {
+   "titulo": "O custo inteiro",
+   "texto": "O preço do fornecedor é só o começo. Some por unidade:",
+   "itens": [
+    "Produto ou matéria-prima",
+    "Frete de compra",
+    "Embalagem e etiqueta",
+    "Perda, quebra e troca"
+   ],
+   "dica": "Escolha um produto campeão de venda e faça só ele primeiro."
+  },
+  {
+   "titulo": "O que sai de cada venda",
+   "texto": "Esses valores acompanham o preço, então entram em porcentagem.",
+   "itens": [
+    "Taxa do cartão ou da maquininha",
+    "Imposto sobre a venda",
+    "Comissão de vendedor ou aplicativo",
+    "Uma parte das contas fixas do mês"
+   ]
+  },
+  {
+   "titulo": "A fórmula com tudo junto",
+   "texto": "O Sebrae PR mostra o cálculo com despesas e margem somadas. No exemplo: custo de R$ 50, despesas de 30% e margem de 20%.",
+   "codigo": "30% + 20% = 50%\n100 - 50 = 50\n100 / 50 = 2 (seu multiplicador)\nR$ 50 x 2 = R$ 100"
+  },
+  {
+   "titulo": "O preço ficou alto?",
+   "texto": "Antes de cortar a margem, veja o que mais dá pra mexer.",
+   "itens": [
+    "Negocie o frete ou compre em lote maior",
+    "Troque a embalagem",
+    "Monte um kit com item de margem melhor",
+    "Explique o que está incluso no preço"
+   ]
+  },
+  {
+   "titulo": "Regra pro desconto",
+   "texto": "Decida o limite com calma, fora da hora da venda.",
+   "itens": [
+    "Calcule quanto sobra com 5% e com 10%",
+    "Anote o menor preço que ainda paga tudo",
+    "Ofereça brinde de custo baixo no lugar",
+    "Refaça a conta quando o fornecedor mudar"
+   ]
+  }
+ ],
+ "como_usar": "Leia uma página por vez e aplique no seu negócio antes de passar pra próxima.",
+ "nota_fontes": "Material editorial otalogia, dezembro de 2026. Exemplos ilustrativos. Confira as condições atuais de cada fonte antes de aplicar."
+}

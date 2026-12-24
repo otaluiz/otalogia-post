@@ -1,0 +1,84 @@
+{
+  "carousel_id": "2026-12-rotulo-ia",
+  "cliente": "otalogia",
+  "data_criacao": "2026-12-24",
+  "status": "rascunho",
+  "postado": false,
+  "postado_em": null,
+  "post_id": null,
+  "ordem_fila": 4,
+  "serie": "IA sem hype",
+  "tema": "Post com IA sem rótulo sai das recomendações.",
+  "familia_cor": "ink-laranja",
+  "template": "P1-P2-P2-P2-P2-P2-P2-P3",
+  "formato": "1080x1440",
+  "slides": [
+    {
+      "ordem": 1,
+      "arquivo": "slide-01.png",
+      "papel": "hook",
+      "texto": "Post com IA sem rótulo sai das recomendações."
+    },
+    {
+      "ordem": 2,
+      "arquivo": "slide-02.png",
+      "papel": "tensao",
+      "texto": "o post fica NO AR, mas sai DA VITRINE."
+    },
+    {
+      "ordem": 3,
+      "arquivo": "slide-03.png",
+      "papel": "desenvolvimento",
+      "texto": "Parece foto real, mas saiu da IA."
+    },
+    {
+      "ordem": 4,
+      "arquivo": "slide-04.png",
+      "papel": "desenvolvimento",
+      "texto": "Retoque leve não pede rótulo."
+    },
+    {
+      "ordem": 5,
+      "arquivo": "slide-05.png",
+      "papel": "desenvolvimento",
+      "texto": "Ligue o rótulo antes de publicar."
+    },
+    {
+      "ordem": 6,
+      "arquivo": "slide-06.png",
+      "papel": "desenvolvimento",
+      "texto": "Insistir arrisca o perfil inteiro."
+    },
+    {
+      "ordem": 7,
+      "arquivo": "slide-07.png",
+      "papel": "desenvolvimento",
+      "texto": "Marque o post ou peça revisão."
+    },
+    {
+      "ordem": 8,
+      "arquivo": "slide-08.png",
+      "papel": "cta",
+      "texto": "Teu último post tinha IA?"
+    }
+  ],
+  "legenda": "Desde 2 de dezembro, post com IA realista e sem rótulo sai das recomendações do Instagram. Ele continua no ar, mas para de chegar em quem ainda não te segue.\n\nAntes de publicar, confere:\n1. Alguém confundiria com foto ou gravação de verdade?\n2. Foi só um retoque leve? Então fica de fora\n3. Rótulo ligado na última tela\n4. Post antigo sem rótulo? Marca também\n5. Marcaram sua foto real? Peça revisão\n\nA capa deste post é foto mesmo.\n\nTeu último post tinha IA? Comenta SIM ou NÃO.\n\n#instagramparanegocios #inteligenciaartificial #pequenosnegocios #marketingdigital",
+  "hashtags": [
+    "#instagramparanegocios",
+    "#inteligenciaartificial",
+    "#pequenosnegocios",
+    "#marketingdigital"
+  ],
+  "handle": "@otalogia",
+  "material_pdf": {
+    "arquivo": "guia.pdf",
+    "titulo": "IA no post, sem susto",
+    "categoria": "CONTEUDO",
+    "marca": "otalogia",
+    "template": "aidealab-azul-laranja-v1",
+    "paginas": 8,
+    "fonte_sha256": "213c700b345eb3e896104f55b02ca36ab48e6778e57d95e3f4f5eae2f3a8f5ac",
+    "status": "rascunho",
+    "revisao_visual": "pendente"
+  }
+}

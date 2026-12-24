@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Desenha um objeto 3D em caracteres, para o campo `ascii` do estilo post (P2/P3).
 
-Uso: python ascii3d.py balao|aviao|moeda [colunas]   -> imprime a lista JSON de linhas ([trecho] sai em laranja)
+Uso: python ascii3d.py balao|aviao|moeda|etiqueta|barras|lupa [colunas]   -> imprime a lista JSON de linhas ([trecho] sai em laranja)
 """
 import json
 import sys
@@ -68,7 +68,29 @@ def moeda(p):
     return disco, cifrao
 
 
-OBJETOS = {"balao": balao, "aviao": aviao, "moeda": moeda}
+def etiqueta(p):
+    p = gira(p, .15, -.5, -.5)
+    corpo = np.minimum(caixa(p - V(.25, 0, 0), V(.95, .68, .16), .08), triangulo(p, V(-.6, .56, 0), V(-.6, -.56, 0), V(-1.3, 0, 0), .15))
+    furo = segmento(p, V(-.88, 0, -1), V(-.88, 0, 1), .17)
+    linhas = np.min([caixa(p - V(x, y, .19), V(c, .09, .06), .03) for x, y, c in ((.35, .28, .62), (.35, 0, .62), (.15, -.28, .42))], 0)
+    return np.maximum(corpo, -furo), linhas
+
+
+def barras(p):
+    p = gira(p, .38, -.6)
+    torres = [caixa(p - V(x, h - 1.05, 0), V(.27, h, .27), .04) for x, h in ((-.95, .32), (-.3, .58), (.35, .85), (1., 1.12))]
+    return torres[3], np.min(torres[:3], 0)
+
+
+def lupa(p):
+    p = gira(p, .12, -.45, .75)
+    q = p - V(0, .45, 0)
+    r = np.sqrt(q[..., 0] ** 2 + q[..., 1] ** 2)
+    aro = np.sqrt((r - .85) ** 2 + q[..., 2] ** 2) - .17
+    return np.minimum(aro, segmento(p, V(0, -.6, 0), V(0, -1.5, 0), .2)), np.maximum(r - .72, np.abs(q[..., 2]) - .04)
+
+
+OBJETOS = {"balao": balao, "aviao": aviao, "moeda": moeda, "etiqueta": etiqueta, "barras": barras, "lupa": lupa}
 
 
 def desenhar(nome, colunas=56, aspecto=1 / .6, ss=3):

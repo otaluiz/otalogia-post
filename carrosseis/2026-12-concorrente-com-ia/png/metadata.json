@@ -1,0 +1,84 @@
+{
+  "carousel_id": "2026-12-concorrente-com-ia",
+  "cliente": "otalogia",
+  "data_criacao": "2026-12-24",
+  "status": "rascunho",
+  "postado": false,
+  "postado_em": null,
+  "post_id": null,
+  "ordem_fila": 6,
+  "serie": "IA sem hype",
+  "tema": "A IA da Meta lê o Instagram do concorrente.",
+  "familia_cor": "ink-laranja",
+  "template": "P1-P2-P2-P2-P2-P2-P2-P3",
+  "formato": "1080x1440",
+  "slides": [
+    {
+      "ordem": 1,
+      "arquivo": "slide-01.png",
+      "papel": "hook",
+      "texto": "A IA da Meta lê o Instagram do concorrente."
+    },
+    {
+      "ordem": 2,
+      "arquivo": "slide-02.png",
+      "papel": "tensao",
+      "texto": "ela lê SÓ O que é PÚBLICO."
+    },
+    {
+      "ordem": 3,
+      "arquivo": "slide-03.png",
+      "papel": "desenvolvimento",
+      "texto": "Separe cinco do seu tamanho."
+    },
+    {
+      "ordem": 4,
+      "arquivo": "slide-04.png",
+      "papel": "desenvolvimento",
+      "texto": "O que o cliente pergunta lá?"
+    },
+    {
+      "ordem": 5,
+      "arquivo": "slide-05.png",
+      "papel": "desenvolvimento",
+      "texto": "Peça o que todos repetem."
+    },
+    {
+      "ordem": 6,
+      "arquivo": "slide-06.png",
+      "papel": "desenvolvimento",
+      "texto": "Ache o assunto que ninguém cobre."
+    },
+    {
+      "ordem": 7,
+      "arquivo": "slide-07.png",
+      "papel": "desenvolvimento",
+      "texto": "Revise o que você conectou."
+    },
+    {
+      "ordem": 8,
+      "arquivo": "slide-08.png",
+      "papel": "cta",
+      "texto": "Qual perfil você olharia primeiro?"
+    }
+  ],
+  "legenda": "O Meta AI consegue comparar o seu Instagram com o de marcas parecidas. Ele olha só o que é público: posts e engajamento.\n\nO que vale perguntar:\n1. Separe cinco perfis do seu tamanho\n2. Leia as dúvidas que o cliente deixa nos comentários\n3. Peça o assunto que todos repetem\n4. Procure o assunto que ninguém cobre\n5. Revise o que você deixou conectado\n\nA liberação é aos poucos, então pode ainda não aparecer na sua conta. Os passos 1, 2 e 4 dá pra fazer hoje, no olho.\n\nManda pra quem decide o conteúdo com você.\n\n#iaparanegocios #instagramparanegocios #pequenosnegocios #marketingdigital",
+  "hashtags": [
+    "#iaparanegocios",
+    "#instagramparanegocios",
+    "#pequenosnegocios",
+    "#marketingdigital"
+  ],
+  "handle": "@otalogia",
+  "material_pdf": {
+    "arquivo": "guia.pdf",
+    "titulo": "Radar de concorrente",
+    "categoria": "CONTEUDO",
+    "marca": "otalogia",
+    "template": "aidealab-azul-laranja-v1",
+    "paginas": 8,
+    "fonte_sha256": "1b7c529aa8ea6812c5287fee9ce8e9d317dc71d96c509255806769930b65ab93",
+    "status": "rascunho",
+    "revisao_visual": "pendente"
+  }
+}

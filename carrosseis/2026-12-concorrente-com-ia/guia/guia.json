@@ -1,0 +1,67 @@
+{
+ "marca": "otalogia",
+ "categoria": "CONTEUDO",
+ "titulo": "Radar de concorrente",
+ "subtitulo": "Uma rotina mensal pra aprender com o mercado sem copiar ninguém.",
+ "fontes": [
+  {
+   "titulo": "Exame: Meta AI analisa métricas e sugere ações para PMEs",
+   "url": "https://exame.com/inteligencia-artificial/meta-ai-agora-analisa-metricas-do-instagram-e-facebook-e-sugere-acoes-para-pmes-veja-como-usar/"
+  },
+  {
+   "titulo": "Meta: Muse para pequenas e médias empresas",
+   "url": "https://about.fb.com/br/news/2026/12/coloque-o-trabalho-em-dia-e-faca-seu-negocio-crescer-com-o-muse-para-pmes/"
+  }
+ ],
+ "paginas": [
+  {
+   "titulo": "Quem entra no radar",
+   "texto": "Cinco perfis bastam. Misture os tipos pra não olhar sempre a mesma coisa.",
+   "itens": [
+    "Dois que disputam o mesmo cliente",
+    "Um da sua área em outra cidade",
+    "Um de outra área com o mesmo público",
+    "Um que cresceu nos últimos meses"
+   ]
+  },
+  {
+   "titulo": "A ficha de cada perfil",
+   "texto": "Preencha uma linha por perfil. Leva poucos minutos.",
+   "itens": [
+    "O que a bio promete",
+    "Três assuntos que mais aparecem",
+    "Post com mais comentário no mês",
+    "Dúvida que ficou sem resposta",
+    "Como a pessoa compra ou agenda"
+   ]
+  },
+  {
+   "titulo": "Pedidos prontos pra IA",
+   "texto": "Troque o que está entre colchetes. Peça sempre a origem do que ela afirmar.",
+   "codigo": "Compare os posts públicos do meu perfil\ncom os de [5 perfis] no último mês.\nMostre em tabela: assunto, formato\ne o que gerou conversa.\nInclua o link de cada exemplo\ne diga o que você não conseguiu ver."
+  },
+  {
+   "titulo": "Confira antes de decidir",
+   "texto": "A IA pode errar número e tirar conclusão de pouca amostra.",
+   "itens": [
+    "Abra os links e veja se o post existe",
+    "Desconfie de porcentagem sem fonte",
+    "Curtida mostra atenção, venda é outra coisa",
+    "Uma semana fora da curva não é tendência"
+   ]
+  },
+  {
+   "titulo": "Do radar pro calendário",
+   "texto": "Feche a revisão com uma decisão pequena.",
+   "itens": [
+    "Escolha uma dúvida sem resposta",
+    "Responda com caso ou bastidor seu",
+    "Publique e anote o resultado",
+    "Volte ao radar no mês seguinte"
+   ],
+   "dica": "Texto, foto e ideia visual do outro perfil ficam com ele."
+  }
+ ],
+ "como_usar": "Leia uma página por vez e aplique no seu negócio antes de passar pra próxima.",
+ "nota_fontes": "Material editorial otalogia, dezembro de 2026. Exemplos ilustrativos. Confira as condições atuais de cada fonte antes de aplicar."
+}

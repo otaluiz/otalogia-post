@@ -14,6 +14,7 @@ python ../../motor/metadata.py carrossel.json <ordem_fila> --tema ../../design-s
 ```
 
 Rotinas: `automation/daily-carousel-prompt.txt` (local, Windows) e `automation/cloud-carousel-prompt.md` (nuvem).
+Aprovação: os rascunhos do estilo post chegam no Telegram; Aprovar move a pasta para `06-Aprovados-para-Postar` (`automation/telegram_aprovacao.py`, secrets `TELEGRAM_BOT_TOKEN` e `TELEGRAM_CHAT_ID`).
 O motor é mantido em `D:/claude/carrossel-engine`; ao mudar lá, copie os arquivos para `motor/` aqui.
 
 ## Publicação no Instagram (@otalogia)

@@ -1,0 +1,67 @@
+{
+ "marca": "otalogia",
+ "categoria": "CONTEUDO",
+ "titulo": "IA no post, sem susto",
+ "subtitulo": "Um combinado simples pra equipe saber o que marcar e guardar a prova do que é real.",
+ "fontes": [
+  {
+   "titulo": "TechCrunch: Instagram e conteúdo realista de IA sem aviso",
+   "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/"
+  },
+  {
+   "titulo": "Variety: conteúdo de IA sem rótulo fora das recomendações",
+   "url": "https://variety.com/2026/digital/news/instagram-bans-unlabeled-realistic-ai-recommendations-1236963227/"
+  },
+  {
+   "titulo": "Instagram para criadores: rótulo de perfil gerado por IA",
+   "url": "https://creators.instagram.com/blog/ai-generated-profile-label/?locale=pt_BR"
+  }
+ ],
+ "paginas": [
+  {
+   "titulo": "Separe em três pastas",
+   "texto": "Quem publica precisa bater o olho e saber de onde veio a imagem.",
+   "itens": [
+    "REAL: foto e vídeo que alguém gravou",
+    "RETOQUE: arquivo real com luz, corte ou limpeza",
+    "IA: qualquer cena, pessoa ou produto gerado"
+   ],
+   "dica": "Na dúvida entre RETOQUE e IA, guarde em IA."
+  },
+  {
+   "titulo": "Guarde o original",
+   "texto": "Se uma foto sua for marcada por engano, o arquivo original ajuda a sustentar o pedido de revisão.",
+   "itens": [
+    "Salve o arquivo como saiu da câmera",
+    "Anote data, lugar e quem fotografou",
+    "Mantenha a versão editada em outra pasta"
+   ]
+  },
+  {
+   "titulo": "O combinado com quem faz seu post",
+   "texto": "Mande por escrito pra agência, freelancer ou quem cuida da conta.",
+   "codigo": "Todo arquivo entregue vem com a origem:\nREAL, RETOQUE ou IA.\nPeça com IA sobe com o rótulo ligado.\nCliente e equipe só aparecem com foto real."
+  },
+  {
+   "titulo": "Cuidado com o produto",
+   "texto": "Imagem gerada pode mostrar cor, tamanho ou acabamento que o produto não tem.",
+   "itens": [
+    "Use foto real na página de compra",
+    "Deixe a IA pra cenário e ideia de campanha",
+    "Confira cor e medida antes de publicar"
+   ]
+  },
+  {
+   "titulo": "Revisão de dez minutos",
+   "texto": "Faça uma vez por mês, com o perfil aberto.",
+   "itens": [
+    "Liste os últimos posts feitos com IA",
+    "Confira se o rótulo aparece em cada um",
+    "Veja os avisos na área de status da conta",
+    "Corrija e anote o que mudou"
+   ]
+  }
+ ],
+ "como_usar": "Leia uma página por vez e aplique no seu negócio antes de passar pra próxima.",
+ "nota_fontes": "Material editorial otalogia, dezembro de 2026. Exemplos ilustrativos. Confira as condições atuais de cada fonte antes de aplicar."
+}

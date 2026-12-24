@@ -1,0 +1,84 @@
+{
+  "carousel_id": "2026-12-margem-ou-markup",
+  "cliente": "otalogia",
+  "data_criacao": "2026-12-24",
+  "status": "rascunho",
+  "postado": false,
+  "postado_em": null,
+  "post_id": null,
+  "ordem_fila": 5,
+  "serie": "Conta aberta",
+  "tema": "Comprou por 10, vendeu por 20. Ganhou quanto?",
+  "familia_cor": "ink-laranja",
+  "template": "P1-P2-P2-P2-P2-P2-P2-P3",
+  "formato": "1080x1440",
+  "slides": [
+    {
+      "ordem": 1,
+      "arquivo": "slide-01.png",
+      "papel": "hook",
+      "texto": "Comprou por 10, vendeu por 20. Ganhou quanto?"
+    },
+    {
+      "ordem": 2,
+      "arquivo": "slide-02.png",
+      "papel": "tensao",
+      "texto": "markup 100% margem 50%"
+    },
+    {
+      "ordem": 3,
+      "arquivo": "slide-03.png",
+      "papel": "desenvolvimento",
+      "texto": "Quanto você subiu no custo."
+    },
+    {
+      "ordem": 4,
+      "arquivo": "slide-04.png",
+      "papel": "desenvolvimento",
+      "texto": "Quanto fica de cada venda."
+    },
+    {
+      "ordem": 5,
+      "arquivo": "slide-05.png",
+      "papel": "desenvolvimento",
+      "texto": "Somar 30% no custo não dá margem de 30%."
+    },
+    {
+      "ordem": 6,
+      "arquivo": "slide-06.png",
+      "papel": "desenvolvimento",
+      "texto": "Quer 30%? Divida por 0,70."
+    },
+    {
+      "ordem": 7,
+      "arquivo": "slide-07.png",
+      "papel": "desenvolvimento",
+      "texto": "10% off sai da sua parte."
+    },
+    {
+      "ordem": 8,
+      "arquivo": "slide-08.png",
+      "papel": "cta",
+      "texto": "Tua margem deu quanto?"
+    }
+  ],
+  "legenda": "Comprou por 10 e vendeu por 20. O markup é 100%. A margem é 50%.\n\nQuem mistura as duas contas cobra menos do que imagina:\n1. Markup: lucro dividido pelo custo\n2. Margem: lucro dividido pelo preço\n3. Somar 30% no custo dá 23% de margem\n4. Pra margem de 30%, divida o custo por 0,70\n5. Desconto sai inteiro da sua parte\n\nOs valores são exemplo. No seu custo entram também taxa, imposto, embalagem e entrega.\n\nFaz a conta de um produto só. Deu quanto? Comenta a porcentagem.\n\n#pequenosnegocios #precificacao #empreendedorismo #gestaofinanceira",
+  "hashtags": [
+    "#pequenosnegocios",
+    "#precificacao",
+    "#empreendedorismo",
+    "#gestaofinanceira"
+  ],
+  "handle": "@otalogia",
+  "material_pdf": {
+    "arquivo": "guia.pdf",
+    "titulo": "Preço que fecha a conta",
+    "categoria": "NEGOCIOS",
+    "marca": "otalogia",
+    "template": "aidealab-azul-laranja-v1",
+    "paginas": 8,
+    "fonte_sha256": "80552526c24c299aa40061f6221f4dec727ad5b13c0177698d0b49e93ca0461e",
+    "status": "rascunho",
+    "revisao_visual": "pendente"
+  }
+}

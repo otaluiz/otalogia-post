@@ -1,0 +1,408 @@
+{
+ "id": "2026-12-concorrente-com-ia",
+ "meta": {
+  "serie": "IA sem hype",
+  "data": "2026/12",
+  "guia": {
+   "fonte": "guia/guia.json"
+  }
+ },
+ "slides": [
+  {
+   "template": "P1",
+   "chip": "JÁ DÁ PRA FAZER",
+   "display": [
+    "A IA da Meta lê o {Instagram} do concorrente."
+   ],
+   "corpo": "Só o que é público. Veja o que vale perguntar.",
+   "etiqueta": "DE OLHO",
+   "imagem": "capa_fundo.jpg",
+   "foco": "50% 0%",
+   "recorte": "capa_recorte.png",
+   "recorte_largura": 460,
+   "recorte_lado": "direita"
+  },
+  {
+   "template": "P2",
+   "fundo": "ink",
+   "chip": "ATÉ ONDE VAI",
+   "display": [
+    "ela lê",
+    "SÓ O",
+    "que é",
+    "PÚBLICO."
+   ],
+   "estilos": [
+    "serifa",
+    "contorno",
+    "serifa",
+    "gigante"
+   ],
+   "corpo": "O Meta AI compara posts e engajamento de marcas parecidas. Venda, mensagem e número interno delas ficam de fora.",
+   "ref": "Exame, 19 ago 2026"
+  },
+  {
+   "template": "P2",
+   "chip": "#01 · ESCOLHA",
+   "display": [
+    "Separe {cinco} do seu tamanho."
+   ],
+   "corpo": "Mesmo serviço, mesma região. A marca gigante só distorce a conta.",
+   "pixel": [
+    {
+     "grade": [
+      "............................................................................................",
+      "............................................................................................",
+      "................................................................kkkkkkkkkkkkkkkkkkkkkkkkkkk.",
+      "................................................................kppbbbpppbbbpppbbbpppbbbppk.",
+      "................................................................kppbbbpppbbbpppbbbpppbbbppk.",
+      "................................................................kppbbbpppbbbpppbbbpppbbbppk.",
+      "................................................................kppbbbpppbbbpppbbbpppbbbppk.",
+      "................................................................kppbbbpppbbbpppbbbpppbbbppk.",
+      "................................................................kppbbbpppbbbpppbbbpppbbbppk.",
+      "................................................................kppbbbpppbbbpppbbbpppbbbppk.",
+      "................................................................kppbbbpppbbbpppbbbpppbbbppk.",
+      "................................................................kppbbbpppbbbpppbbbpppbbbppk.",
+      "................................................................kppbbbpppbbbpppbbbpppbbbppk.",
+      "................................................................kpppppppppppppppppppppppppk.",
+      "................................................................kpppppppppppppppppppppppppk.",
+      "................................................................kpppppppppppppppppppppppppk.",
+      "................................................................kpppppppppppppppppppppppppk.",
+      "................................................................kpppppppppppppppppppppppppk.",
+      "................................................................kpppppppppppppppppppppppppk.",
+      "................................................................kpppppppppppppppppppppppppk.",
+      "................................................................kppppppppkkppppppkkpppppppk.",
+      "................................................................kppppppppkkppppppkkpppppppk.",
+      "................................................................kppppppppppkkppkkpppppppppk.",
+      "................................................................kppppppppppkkppkkpppppppppk.",
+      "................................................................kppppppppppppkkpppppppppppk.",
+      "................................................................kppppppppppppkkpppppppppppk.",
+      "................................................................kppppppppppkkppkkpppppppppk.",
+      "................................................................kppppppppppkkppkkpppppppppk.",
+      ".kkkkkkkkkkk.kkkkkkkkkkk.kkkkkkkkkkk.kkkkkkkkkkk.kkkkkkkkkkk....kppppppppkkppppppkkpppppppk.",
+      ".kqqbbbqqqbk.kqqbbbqqqbk.kqqbbbqqqbk.kqqbbbqqqbk.kqqbbbqqqbk....kppppppppkkppppppkkpppppppk.",
+      ".kqqbbbqqqbk.kqqbbbqqqbk.kqqbbbqqqbk.kqqbbbqqqbk.kqqbbbqqqbk....kpppppppppkkkkkkppppppppppk.",
+      ".kqqbbbqqqbk.kqqbbbqqqbk.kqqbbbqqqbk.kqqbbbqqqbk.kqqbbbqqqbk....kpppppppppkkkkkkppppppppppk.",
+      ".kqqbbbqqqbk.kqqbbbqqqbk.kqqbbbqqqbk.kqqbbbqqqbk.kqqbbbqqqbk....kpppppppppkkkkkkppppppppppk.",
+      ".kpppppppppk.kpppppppppk.kpppppppppk.kpppppppppk.kpppppppppk....kpppppppppkkkkkkppppppppppk.",
+      ".kpppppppppk.kpppppppppk.kpppppppppk.kpppppppppk.kpppppppppk....kpppppppppkkkkkkppppppppppk.",
+      ".kpppppppppk.kpppppppppk.kpppppppppk.kpppppppppk.kpppppppppk....kpppppppppkkkkkkppppppppppk.",
+      ".kpppppppppk.kpppppppppk.kpppppppppk.kpppppppppk.kpppppppppk....kpppppppppkkkkkkppppppppppk.",
+      ".kpppppppppk.kpppppppppk.kpppppppppk.kpppppppppk.kpppppppppk....kpppppppppkkkkkkppppppppppk.",
+      ".kpppppppppk.kpppppppppk.kpppppppppk.kpppppppppk.kpppppppppk....kpppppppppkkkkkkppppppppppk.",
+      ".kpppkkppppk.kpppkkppppk.kpppkkppppk.kpppkkppppk.kpppkkppppk....kpppppppppkkkkkkppppppppppk.",
+      ".kpppkkppppk.kpppkkppppk.kpppkkppppk.kpppkkppppk.kpppkkppppk....kpppppppppkkkkkkppppppppppk.",
+      ".kpppkkppppk.kpppkkppppk.kpppkkppppk.kpppkkppppk.kpppkkppppk....kpppppppppkkkkkkppppppppppk.",
+      ".kpppkkppppk.kpppkkppppk.kpppkkppppk.kpppkkppppk.kpppkkppppk....kpppppppppkkkkkkppppppppppk.",
+      ".kpppkkppppk.kpppkkppppk.kpppkkppppk.kpppkkppppk.kpppkkppppk....kpppppppppkkkkkkppppppppppk.",
+      "kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+      "kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk"
+     ],
+     "legenda": [
+      "compare com elas",
+      "essa não"
+     ]
+    }
+   ]
+  },
+  {
+   "template": "P2",
+   "fundo": "quente",
+   "chip": "#02 · DÚVIDAS",
+   "display": [
+    "O que o cliente {pergunta} lá?"
+   ],
+   "corpo": "Abra os comentários dos posts mais falados. Dúvida sem resposta vira post seu.",
+   "pixel": [
+    {
+     "grade": [
+      ".kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk...............................",
+      "kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk..............................",
+      "kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk..............................",
+      "kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk..............................",
+      "kkbbbkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkbbbbbbbkk..............................",
+      "kkbbbkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkbbbbbbbkk..............................",
+      "kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk..............................",
+      "kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk..............................",
+      "kkbbbkkkkkkkkkkkkkkkkkkkkkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk..............................",
+      "kkbbbkkkkkkkkkkkkkkkkkkkkkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk..............................",
+      "kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk..............................",
+      "kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk..............................",
+      ".kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk...............................",
+      "............................................................................................",
+      "............................................................................................",
+      "............................................................................................",
+      "...................kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk.",
+      "..................kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+      "..................kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkkkkkkkkkkkkk",
+      "..................kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkkkbbbbkkkkkk",
+      "..................kkbbbkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkbbbbbbbbkkkkkkbkkkkkk",
+      "..................kkbbbkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkbbbbbbbbkkkkbbbkkkkkk",
+      "..................kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkkkkbkkkkkkkk",
+      "..................kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkkkkkkkkkkkkk",
+      "..................kkbbbkkkkkkkkkkkkkkkkkkkkkkkkkkkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkkkkbkkkkkkkk",
+      "..................kkbbbkkkkkkkkkkkkkkkkkkkkkkkkkkkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkkkkkkkkkkkkk",
+      "..................kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkkkkkkkkkkkkk",
+      "..................kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+      "...................kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk.",
+      "............................................................................................",
+      "............................................................................................",
+      "............................................................................................",
+      ".kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk.......................................",
+      "kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk......................................",
+      "kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk......................................",
+      "kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk......................................",
+      "kkbbbkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkbbbbbbbkk......................................",
+      "kkbbbkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkbbbbbbbkk......................................",
+      "kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk......................................",
+      "kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk......................................",
+      "kkbbbkkkkkkkkkkkkkkkkkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk......................................",
+      "kkbbbkkkkkkkkkkkkkkkkkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk......................................",
+      "kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk......................................",
+      "kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk......................................",
+      ".kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk.......................................",
+      "............................................................................................"
+     ],
+     "legenda": [
+      "\"entrega no sábado?\""
+     ]
+    }
+   ]
+  },
+  {
+   "template": "P2",
+   "chip": "#03 · REPETIÇÃO",
+   "display": [
+    "Peça o que {todos} repetem."
+   ],
+   "corpo": "\"Compare meus posts com os destes 5 perfis. Que assunto todo mundo faz?\"",
+   "imagem": "../2026-10-post-de-ia/slide2_raw.png",
+   "foco": "50% 60%"
+  },
+  {
+   "template": "P2",
+   "fundo": "ink",
+   "chip": "#04 · BURACO",
+   "display": [
+    "Ache o assunto que {ninguém} cobre."
+   ],
+   "corpo": "Copiar o deles te deixa igual. O espaço vazio te deixa visível.",
+   "pixel": [
+    {
+     "grade": [
+      ".pppppppppppppp.pppppppppppppp.pppppppppppppp.pppppppppppppp.pppppppppppppp.pppppppppppppp..",
+      ".pppppppppppppp.pppppppppppppp.pppppppppppppp.pppppppppppppp.pppppppppppppp.pppppppppppppp..",
+      ".ppkkkkkkkkkkpp.ppkkkkkkkkkkpp.ppkkkkkkkkkkpp.ppkkkkkkkkkkpp.ppkkkkkkkkkkpp.ppkkkkkkkkkkpp..",
+      ".ppkkkkkkkkkkpp.ppkkkkkkkkkkpp.ppkkkkkkkkkkpp.ppkkkkkkkkkkpp.ppkkkkkkkkkkpp.ppkkkkkkkkkkpp..",
+      ".ppkkkkkkkkkkpp.ppkkkkkkkkkkpp.ppkkkkkkkkkkpp.ppkkkkkkkkkkpp.ppkkkkkkkkkkpp.ppkkkkkkkkkkpp..",
+      ".ppkkkkkkkkkkpp.ppkkkkkkkkkkpp.ppkkkkkkkkkkpp.ppkkkkkkkkkkpp.ppkkkkkkkkkkpp.ppkkkkkkkkkkpp..",
+      ".ppkkkkkkkkkkpp.ppkkkkkkkkkkpp.ppkkkkkkkkkkpp.ppkkkkkkkkkkpp.ppkkkkkkkkkkpp.ppkkkkkkkkkkpp..",
+      ".ppkkkkkkkkkkpp.ppkkkkkkkkkkpp.ppkkkkkkkkkkpp.ppkkkkkkkkkkpp.ppkkkkkkkkkkpp.ppkkkkkkkkkkpp..",
+      ".pppppppppppppp.pppppppppppppp.pppppppppppppp.pppppppppppppp.pppppppppppppp.pppppppppppppp..",
+      ".pppppppppppppp.pppppppppppppp.pppppppppppppp.pppppppppppppp.pppppppppppppp.pppppppppppppp..",
+      ".ppkkkkkkkppppp.ppkkkkkkkppppp.ppkkkkkkkppppp.ppkkkkkkkppppp.ppkkkkkkkppppp.ppkkkkkkkppppp..",
+      ".ppkkkkkkkppppp.ppkkkkkkkppppp.ppkkkkkkkppppp.ppkkkkkkkppppp.ppkkkkkkkppppp.ppkkkkkkkppppp..",
+      ".pppppppppppppp.pppppppppppppp.pppppppppppppp.pppppppppppppp.pppppppppppppp.pppppppppppppp..",
+      ".pppppppppppppp.pppppppppppppp.pppppppppppppp.pppppppppppppp.pppppppppppppp.pppppppppppppp..",
+      "............................................................................................",
+      "............................................................................................",
+      ".pppppppppppppp.pppppppppppppp.pppppppppppppp.qqqqqqqqqqqqqq.pppppppppppppp.pppppppppppppp..",
+      ".pppppppppppppp.pppppppppppppp.pppppppppppppp.qqqqqqqqqqqqqq.pppppppppppppp.pppppppppppppp..",
+      ".ppkkkkkkkkkkpp.ppkkkkkkkkkkpp.ppkkkkkkkkkkpp.qqqqqqqqqqqqqq.ppkkkkkkkkkkpp.ppkkkkkkkkkkpp..",
+      ".ppkkkkkkkkkkpp.ppkkkkkkkkkkpp.ppkkkkkkkkkkpp.qqqqqqkkqqqqqq.ppkkkkkkkkkkpp.ppkkkkkkkkkkpp..",
+      ".ppkkkkkkkkkkpp.ppkkkkkkkkkkpp.ppkkkkkkkkkkpp.qqqqqqkkqqqqqq.ppkkkkkkkkkkpp.ppkkkkkkkkkkpp..",
+      ".ppkkkkkkkkkkpp.ppkkkkkkkkkkpp.ppkkkkkkkkkkpp.qqqqqqkkqqqqqq.ppkkkkkkkkkkpp.ppkkkkkkkkkkpp..",
+      ".ppkkkkkkkkkkpp.ppkkkkkkkkkkpp.ppkkkkkkkkkkpp.qqqkkkkkkkkqqq.ppkkkkkkkkkkpp.ppkkkkkkkkkkpp..",
+      ".ppkkkkkkkkkkpp.ppkkkkkkkkkkpp.ppkkkkkkkkkkpp.qqqkkkkkkkkqqq.ppkkkkkkkkkkpp.ppkkkkkkkkkkpp..",
+      ".pppppppppppppp.pppppppppppppp.pppppppppppppp.qqqqqqkkqqqqqq.pppppppppppppp.pppppppppppppp..",
+      ".pppppppppppppp.pppppppppppppp.pppppppppppppp.qqqqqqkkqqqqqq.pppppppppppppp.pppppppppppppp..",
+      ".ppkkkkkkkppppp.ppkkkkkkkppppp.ppkkkkkkkppppp.qqqqqqkkqqqqqq.ppkkkkkkkppppp.ppkkkkkkkppppp..",
+      ".ppkkkkkkkppppp.ppkkkkkkkppppp.ppkkkkkkkppppp.qqqqqqqqqqqqqq.ppkkkkkkkppppp.ppkkkkkkkppppp..",
+      ".pppppppppppppp.pppppppppppppp.pppppppppppppp.qqqqqqqqqqqqqq.pppppppppppppp.pppppppppppppp..",
+      ".pppppppppppppp.pppppppppppppp.pppppppppppppp.qqqqqqqqqqqqqq.pppppppppppppp.pppppppppppppp..",
+      "............................................................................................",
+      "............................................................................................",
+      ".pppppppppppppp.pppppppppppppp.pppppppppppppp.pppppppppppppp.pppppppppppppp.pppppppppppppp..",
+      ".pppppppppppppp.pppppppppppppp.pppppppppppppp.pppppppppppppp.pppppppppppppp.pppppppppppppp..",
+      ".ppkkkkkkkkkkpp.ppkkkkkkkkkkpp.ppkkkkkkkkkkpp.ppkkkkkkkkkkpp.ppkkkkkkkkkkpp.ppkkkkkkkkkkpp..",
+      ".ppkkkkkkkkkkpp.ppkkkkkkkkkkpp.ppkkkkkkkkkkpp.ppkkkkkkkkkkpp.ppkkkkkkkkkkpp.ppkkkkkkkkkkpp..",
+      ".ppkkkkkkkkkkpp.ppkkkkkkkkkkpp.ppkkkkkkkkkkpp.ppkkkkkkkkkkpp.ppkkkkkkkkkkpp.ppkkkkkkkkkkpp..",
+      ".ppkkkkkkkkkkpp.ppkkkkkkkkkkpp.ppkkkkkkkkkkpp.ppkkkkkkkkkkpp.ppkkkkkkkkkkpp.ppkkkkkkkkkkpp..",
+      ".ppkkkkkkkkkkpp.ppkkkkkkkkkkpp.ppkkkkkkkkkkpp.ppkkkkkkkkkkpp.ppkkkkkkkkkkpp.ppkkkkkkkkkkpp..",
+      ".ppkkkkkkkkkkpp.ppkkkkkkkkkkpp.ppkkkkkkkkkkpp.ppkkkkkkkkkkpp.ppkkkkkkkkkkpp.ppkkkkkkkkkkpp..",
+      ".pppppppppppppp.pppppppppppppp.pppppppppppppp.pppppppppppppp.pppppppppppppp.pppppppppppppp..",
+      ".pppppppppppppp.pppppppppppppp.pppppppppppppp.pppppppppppppp.pppppppppppppp.pppppppppppppp..",
+      ".ppkkkkkkkppppp.ppkkkkkkkppppp.ppkkkkkkkppppp.ppkkkkkkkppppp.ppkkkkkkkppppp.ppkkkkkkkppppp..",
+      ".ppkkkkkkkppppp.ppkkkkkkkppppp.ppkkkkkkkppppp.ppkkkkkkkppppp.ppkkkkkkkppppp.ppkkkkkkkppppp..",
+      ".pppppppppppppp.pppppppppppppp.pppppppppppppp.pppppppppppppp.pppppppppppppp.pppppppppppppp..",
+      ".pppppppppppppp.pppppppppppppp.pppppppppppppp.pppppppppppppp.pppppppppppppp.pppppppppppppp.."
+     ],
+     "legenda": [
+      "o seu próximo post"
+     ]
+    }
+   ]
+  },
+  {
+   "template": "P2",
+   "chip": "#05 · ACESSO",
+   "display": [
+    "Revise o que você {conectou}."
+   ],
+   "corpo": "A IA só lê sua conta com permissão, e ela é ampla. Desligue o que não usa.",
+   "pixel": [
+    {
+     "rotulo": "TUDO LIGADO",
+     "grade": [
+      "............................................",
+      "..................kkkkkkkkkkkkkkkkkkkkkkkk..",
+      ".................kkkkkkkkkkkkkkkkkkkkkkkkkk.",
+      "kkkkkkkkkkkk.....kkqqqqqqqqqqqqqqqqqqqqqqkk.",
+      "kkkkkkkkkkkk.....kkqqqqqqqqqqqqkkkkkkkkkqkk.",
+      "kkqqqqqqqqkk.....kkqqqqqqqqqqqqkbbbbbbbkqkk.",
+      "kkqqqqqqqqkk.....kkqqqqqqqqqqqqkbbbbbbbkqkk.",
+      "kkqqqqqqqqkk.....kkqqqqqqqqqqqqkbbbbbbbkqkk.",
+      "kkqqqqqqqqkk.....kkqqqqqqqqqqqqkbbbbbbbkqkk.",
+      "kkqqqqqqqqkk.....kkqqqqqqqqqqqqkbbbbbbbkqkk.",
+      "kkqqqqqqqqkk.....kkqqqqqqqqqqqqkbbbbbbbkqkk.",
+      "kkkkkkkkkkkk.....kkqqqqqqqqqqqqkkkkkkkkkqkk.",
+      "kkkkkkkkkkkk.....kkqqqqqqqqqqqqqqqqqqqqqqkk.",
+      ".................kkkkkkkkkkkkkkkkkkkkkkkkkk.",
+      "..................kkkkkkkkkkkkkkkkkkkkkkkk..",
+      "............................................",
+      "............................................",
+      "..................kkkkkkkkkkkkkkkkkkkkkkkk..",
+      ".................kkkkkkkkkkkkkkkkkkkkkkkkkk.",
+      "kkkkkkkkkkkk.....kkqqqqqqqqqqqqqqqqqqqqqqkk.",
+      "kkkkkkkkkkkk.....kkqqqqqqqqqqqqkkkkkkkkkqkk.",
+      "kkqqqqqqqqkk.....kkqqqqqqqqqqqqkbbbbbbbkqkk.",
+      "kkqqqqqqqqkk.....kkqqqqqqqqqqqqkbbbbbbbkqkk.",
+      "kkqqqqqqqqkk.....kkqqqqqqqqqqqqkbbbbbbbkqkk.",
+      "kkqqqqqqqqkk.....kkqqqqqqqqqqqqkbbbbbbbkqkk.",
+      "kkqqqqqqqqkk.....kkqqqqqqqqqqqqkbbbbbbbkqkk.",
+      "kkqqqqqqqqkk.....kkqqqqqqqqqqqqkbbbbbbbkqkk.",
+      "kkkkkkkkkkkk.....kkqqqqqqqqqqqqkkkkkkkkkqkk.",
+      "kkkkkkkkkkkk.....kkqqqqqqqqqqqqqqqqqqqqqqkk.",
+      ".................kkkkkkkkkkkkkkkkkkkkkkkkkk.",
+      "..................kkkkkkkkkkkkkkkkkkkkkkkk..",
+      "............................................",
+      "............................................",
+      "..................kkkkkkkkkkkkkkkkkkkkkkkk..",
+      ".................kkkkkkkkkkkkkkkkkkkkkkkkkk.",
+      "kkkkkkkkkkkk.....kkqqqqqqqqqqqqqqqqqqqqqqkk.",
+      "kkkkkkkkkkkk.....kkqqqqqqqqqqqqkkkkkkkkkqkk.",
+      "kkqqqqqqqqkk.....kkqqqqqqqqqqqqkbbbbbbbkqkk.",
+      "kkqqqqqqqqkk.....kkqqqqqqqqqqqqkbbbbbbbkqkk.",
+      "kkqqqqqqqqkk.....kkqqqqqqqqqqqqkbbbbbbbkqkk.",
+      "kkqqqqqqqqkk.....kkqqqqqqqqqqqqkbbbbbbbkqkk.",
+      "kkqqqqqqqqkk.....kkqqqqqqqqqqqqkbbbbbbbkqkk.",
+      "kkqqqqqqqqkk.....kkqqqqqqqqqqqqkbbbbbbbkqkk.",
+      "kkkkkkkkkkkk.....kkqqqqqqqqqqqqkkkkkkkkkqkk.",
+      "kkkkkkkkkkkk.....kkqqqqqqqqqqqqqqqqqqqqqqkk.",
+      ".................kkkkkkkkkkkkkkkkkkkkkkkkkk."
+     ],
+     "legenda": "post, anúncio, e-mail"
+    },
+    {
+     "rotulo": "SÓ O QUE USA",
+     "grade": [
+      "............................................",
+      "..................kkkkkkkkkkkkkkkkkkkkkkkk..",
+      ".................kkkkkkkkkkkkkkkkkkkkkkkkkk.",
+      "kkkkkkkkkkkk.....kkqqqqqqqqqqqqqqqqqqqqqqkk.",
+      "kkkkkkkkkkkk.....kkqqqqqqqqqqqqkkkkkkkkkqkk.",
+      "kkqqqqqqqqkk.....kkqqqqqqqqqqqqkbbbbbbbkqkk.",
+      "kkqqqqqqqqkk.....kkqqqqqqqqqqqqkbbbbbbbkqkk.",
+      "kkqqqqqqqqkk.....kkqqqqqqqqqqqqkbbbbbbbkqkk.",
+      "kkqqqqqqqqkk.....kkqqqqqqqqqqqqkbbbbbbbkqkk.",
+      "kkqqqqqqqqkk.....kkqqqqqqqqqqqqkbbbbbbbkqkk.",
+      "kkqqqqqqqqkk.....kkqqqqqqqqqqqqkbbbbbbbkqkk.",
+      "kkkkkkkkkkkk.....kkqqqqqqqqqqqqkkkkkkkkkqkk.",
+      "kkkkkkkkkkkk.....kkqqqqqqqqqqqqqqqqqqqqqqkk.",
+      ".................kkkkkkkkkkkkkkkkkkkkkkkkkk.",
+      "..................kkkkkkkkkkkkkkkkkkkkkkkk..",
+      "............................................",
+      "............................................",
+      "..................kkkkkkkkkkkkkkkkkkkkkkkk..",
+      ".................kkkkkkkkkkkkkkkkkkkkkkkkkk.",
+      "kkkkkkkkkkkk.....kkppppppppppppppppppppppkk.",
+      "kkkkkkkkkkkk.....kkpkkkkkkkkkppppppppppppkk.",
+      "kkbbbbbbbbkk.....kkpkbbbbbbbkppppppppppppkk.",
+      "kkbbbbbbbbkk.....kkpkbbbbbbbkppppppppppppkk.",
+      "kkbbbbbbbbkk.....kkpkbbbbbbbkppppppppppppkk.",
+      "kkbbbbbbbbkk.....kkpkbbbbbbbkppppppppppppkk.",
+      "kkbbbbbbbbkk.....kkpkbbbbbbbkppppppppppppkk.",
+      "kkbbbbbbbbkk.....kkpkbbbbbbbkppppppppppppkk.",
+      "kkkkkkkkkkkk.....kkpkkkkkkkkkppppppppppppkk.",
+      "kkkkkkkkkkkk.....kkppppppppppppppppppppppkk.",
+      ".................kkkkkkkkkkkkkkkkkkkkkkkkkk.",
+      "..................kkkkkkkkkkkkkkkkkkkkkkkk..",
+      "............................................",
+      "............................................",
+      "..................kkkkkkkkkkkkkkkkkkkkkkkk..",
+      ".................kkkkkkkkkkkkkkkkkkkkkkkkkk.",
+      "kkkkkkkkkkkk.....kkppppppppppppppppppppppkk.",
+      "kkkkkkkkkkkk.....kkpkkkkkkkkkppppppppppppkk.",
+      "kkbbbbbbbbkk.....kkpkbbbbbbbkppppppppppppkk.",
+      "kkbbbbbbbbkk.....kkpkbbbbbbbkppppppppppppkk.",
+      "kkbbbbbbbbkk.....kkpkbbbbbbbkppppppppppppkk.",
+      "kkbbbbbbbbkk.....kkpkbbbbbbbkppppppppppppkk.",
+      "kkbbbbbbbbkk.....kkpkbbbbbbbkppppppppppppkk.",
+      "kkbbbbbbbbkk.....kkpkbbbbbbbkppppppppppppkk.",
+      "kkkkkkkkkkkk.....kkpkkkkkkkkkppppppppppppkk.",
+      "kkkkkkkkkkkk.....kkppppppppppppppppppppppkk.",
+      ".................kkkkkkkkkkkkkkkkkkkkkkkkkk."
+     ],
+     "legenda": "post"
+    }
+   ],
+   "ref": "Exame, 19 ago 2026"
+  },
+  {
+   "template": "P3",
+   "fundo": "ink",
+   "display": [
+    "Qual perfil você {olharia} primeiro?"
+   ],
+   "corpo": "Manda pra quem decide o conteúdo com você. Sem marcar o concorrente, por favor.",
+   "acoes": [
+    "MANDA PRA 1 PESSOA"
+   ],
+   "segue": "Salva as perguntas pra segunda-feira.",
+   "ascii": [
+    "                             [--======--]",
+    "                        [-=+**#######**++==-]",
+    "                      [+*######******####**+=-:]",
+    "                   [-+*###*++==-----===++*##*+=-:]",
+    "                  [+*##*+=--::.-+++++=:--=+*#*+=-:]",
+    "                [=*##*+=-:.=]#@@@@@@@@@@@#[=-=+**+=-:]",
+    "               [=*##*=-:.*]@@@@@@@@@@@@@@@@@[==+**+=-:]",
+    "              [=*##+=-.+]@@@@@@@@@@@@@@@@@@@@[*=+**=-::]",
+    "             [=*##+=:.]@@@@@@@@@@@@@@@@@@@@@@@[*=+*+=-.]",
+    "             [+*#*=-.]@@@@@@@@@@@@@@@@@@@@@@@@@[=+**=-.:]",
+    "            [=*##+-:*]@@@@@@@@@@@@@@@@@@@@@@@@@%[=**=-:.]",
+    "            [+*#*=-.]@@@@@@@@@@@@@@@@@@@@@@@@@@@[=**=-..]",
+    "           [-+*#+=-+]@@@@@@@@@@@@@@@@@@@@@@@@@@@[+*+-:..]",
+    "           [-+*#+=-+]@@@@@@@@@@@@@@@@@@@@@@@@@@[#+*=-:.:]",
+    "           [-=*#*=-+]@@@@@@@@@@@@@@@@@@@@@@@@@@[+++-:..]",
+    "            [=+**+=:]@@@@@@@@@@@@@@@@@@@@@@@@@[*++=-:..]",
+    "            [-=+#*=-+]@@@@@@@@@@@@@@@@@@@@@@@[#++=-:..]",
+    "             [-=**+=-*]@@@@@@@@@@@@@@@@@@@@@[+++=-:..]",
+    "             [:-=+**+=+]@@@@@@@@@@@@@@@@@@[#+++-:...]",
+    "              [:-=+**++=*]@@@@@@@@@@@@@%[*+++=-:...]",
+    "              [=+++=+***++=#*]@@@@@[*#++++=--:....]",
+    "            [=+**+=---=++***+++++++++==-::....]",
+    "          [-+***+--:..:----======---:::.....]",
+    "         [=+**+=-:....:...:::::::........]",
+    "       [=+**+=-::...]      [:..........]",
+    "     [-++*+=-::...:]",
+    "    [++**+--:....]",
+    "  [=+**+=-:....]",
+    " [=+*+=-::...]",
+    "[--==--:...:]",
+    "[:::::....]",
+    " [:.....]"
+   ]
+  }
+ ]
+}

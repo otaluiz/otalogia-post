@@ -10,7 +10,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
-  actions: write  # dispara o motion-drive (workflow_dispatch é o único gatilho que o GITHUB_TOKEN aciona)
+  actions: write  # dispara o motion-drive e o telegram-aprovacao (workflow_dispatch é o único gatilho que o GITHUB_TOKEN aciona)
 concurrency: drive
 jobs:
   entregar:
@@ -47,6 +47,11 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add carrosseis/*/png/metadata.json iscas/links.md iscas/links.json 2>/dev/null || git add carrosseis/*/png/metadata.json
           git diff --cached --quiet || { git commit -qm "chore: status dos carrosséis e links das iscas do Drive [skip ci]" && git push origin main; }
+      - name: manda os rascunhos novos para aprovação no Telegram
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run telegram-aprovacao.yml --ref main
       - name: motion novo -> render e Drive
         env:
           GH_TOKEN: ${{ github.token }}

@@ -1,0 +1,51 @@
+# Manda os rascunhos novos para o Telegram e, com o botão Aprovar, move a pasta para a fila do Drive (06).
+# Sem os secrets TELEGRAM_* não faz nada. Grupo de concurrency próprio: no "drive" ele cancelaria um entregar pendente.
+name: telegram-aprovacao
+on:
+  schedule:
+    - cron: "3,13,23,33,43,53 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: telegram
+jobs:
+  aprovar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+    steps:
+      - id: cfg
+        run: |
+          [ -n "$TELEGRAM_BOT_TOKEN" ] && echo "ok=1" >> "$GITHUB_OUTPUT" || echo "secret TELEGRAM_BOT_TOKEN ainda não cadastrado"
+      - uses: actions/checkout@v4
+        if: steps.cfg.outputs.ok
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        if: steps.cfg.outputs.ok
+        with:
+          python-version: "3.11"
+      - if: steps.cfg.outputs.ok
+        run: pip install -q requests google-api-python-client google-auth
+      - name: botões e envios
+        id: processar
+        if: steps.cfg.outputs.ok
+        env:
+          GOOGLE_DRIVE_CLIENT_ID: ${{ secrets.GOOGLE_DRIVE_CLIENT_ID }}
+          GOOGLE_DRIVE_CLIENT_SECRET: ${{ secrets.GOOGLE_DRIVE_CLIENT_SECRET }}
+          GOOGLE_DRIVE_REFRESH_TOKEN: ${{ secrets.GOOGLE_DRIVE_REFRESH_TOKEN }}
+        run: python automation/telegram_aprovacao.py processar
+      - name: grava o status no repo
+        if: always() && steps.cfg.outputs.ok
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add carrosseis/*/png/metadata.json
+          git diff --cached --quiet && exit 0
+          git commit -qm "chore: aprovação pelo Telegram [skip ci]"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0; sleep 5; done
+          exit 1
+      - if: steps.cfg.outputs.ok
+        run: python automation/telegram_aprovacao.py confirmar
