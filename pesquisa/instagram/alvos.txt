@@ -4,5 +4,5 @@
 #automacaodeprocessos
 #iaparanegocios
 #inteligenciaartificial
-#pequenosnegocios
+#edicaodevideo
 #marketingdigital
