@@ -176,8 +176,61 @@
     "Peça o que {todos} repetem."
    ],
    "corpo": "\"Compare meus posts com os destes 5 perfis. Que assunto todo mundo faz?\"",
-   "imagem": "../2026-10-post-de-ia/slide2_raw.png",
-   "foco": "50% 60%"
+   "pixel": [
+    {
+     "grade": [
+      ".....kkkkk..............kkkkk..............kkkkk..............kkkkk..............kkkkk......",
+      "....kkkkkkk............kkkkkkk............kkkkkkk............kkkkkkk............kkkkkkk.....",
+      "...kkkkkkkkk..........kkkkkkkkk..........kkkkkkkkk..........kkkkkkkkk..........kkkkkkkkk....",
+      "...kkpppppkk..........kkpppppkk..........kkpppppkk..........kkpppppkk..........kkpppppkk....",
+      "...kkpppppkk..........kkpppppkk..........kkpppppkk..........kkpppppkk..........kkpppppkk....",
+      "...kkpppppkk..........kkpppppkk..........kkpppppkk..........kkpppppkk..........kkpppppkk....",
+      "...kkkkkkkkk..........kkkkkkkkk..........kkkkkkkkk..........kkkkkkkkk..........kkkkkkkkk....",
+      "....kkkkkkk............kkkkkkk............kkkkkkk............kkkkkkk............kkkkkkk.....",
+      ".....kkkkk..............kkkkk..............kkkkk..............kkkkk..............kkkkk......",
+      "............................................................................................",
+      "............................................................................................",
+      "kkkkkkkkkkkkkkkk...kkkkkkkkkkkkkkkk...kkkkkkkkkkkkkkkk...kkkkkkkkkkkkkkkk...kkkkkkkkkkkkkkkk",
+      "kbbbbbbbbbbbbbbk...kqqqqqqqqqqqqqqk...kbbbbbbbbbbbbbbk...kbbbbbbbbbbbbbbk...kqqqqqqqqqqqqqqk",
+      "kbbbbbbbbbbbbbbk...kqqqqqqqqqqqqqqk...kbbbbbbbbbbbbbbk...kbbbbbbbbbbbbbbk...kqqqqqqqqqqqqqqk",
+      "kbbbbbbbbbbbbbbk...kqqqqqkkkkqqqqqk...kbbbbbbbbbbbbbbk...kbbbbbbbbbbbbbbk...kqqqqqkkkkqqqqqk",
+      "kbbbssssssssbbbk...kqqqkkkkkkkkqqqk...kbbbssssssssbbbk...kbbbssssssssbbbk...kqqqkkkkkkkkqqqk",
+      "kbbbbbbbbbbbbbbk...kqqqkkkkkkkkqqqk...kbbbbbbbbbbbbbbk...kbbbbbbbbbbbbbbk...kqqqkkkkkkkkqqqk",
+      "kbbbsssssbbbbbbk...kqqqkkkkkkkkqqqk...kbbbsssssbbbbbbk...kbbbsssssbbbbbbk...kqqqkkkkkkkkqqqk",
+      "kbbbbbbbbbbbbbbk...kqqqqqkkkkqqqqqk...kbbbbbbbbbbbbbbk...kbbbbbbbbbbbbbbk...kqqqqqkkkkqqqqqk",
+      "kbbbbbbbbbbbbbbk...kqqqqqqqqqqqqqqk...kbbbbbbbbbbbbbbk...kbbbbbbbbbbbbbbk...kqqqqqqqqqqqqqqk",
+      "kbbbbbbbbbbbbbbk...kqqqqqqqqqqqqqqk...kbbbbbbbbbbbbbbk...kbbbbbbbbbbbbbbk...kqqqqqqqqqqqqqqk",
+      "kkkkkkkkkkkkkkkk...kkkkkkkkkkkkkkkk...kkkkkkkkkkkkkkkk...kkkkkkkkkkkkkkkk...kkkkkkkkkkkkkkkk",
+      "............................................................................................",
+      "kkkkkkkkkkkkkkkk...kkkkkkkkkkkkkkkk...kkkkkkkkkkkkkkkk...kkkkkkkkkkkkkkkk...kkkkkkkkkkkkkkkk",
+      "kqqqqqqqqqqqqqqk...kbbbbbbbbbbbbbbk...kbbbbbbbbbbbbbbk...kqqqqqqqqqqqqqqk...kbbbbbbbbbbbbbbk",
+      "kqqqqqqqqqqqqqqk...kbbbbbbbbbbbbbbk...kbbbbbbbbbbbbbbk...kqqqqqqqqqqqqqqk...kbbbbbbbbbbbbbbk",
+      "kqqqqqkkkkqqqqqk...kbbbbbbbbbbbbbbk...kbbbbbbbbbbbbbbk...kqqqqqkkkkqqqqqk...kbbbbbbbbbbbbbbk",
+      "kqqqkkkkkkkkqqqk...kbbbssssssssbbbk...kbbbssssssssbbbk...kqqqkkkkkkkkqqqk...kbbbssssssssbbbk",
+      "kqqqkkkkkkkkqqqk...kbbbbbbbbbbbbbbk...kbbbbbbbbbbbbbbk...kqqqkkkkkkkkqqqk...kbbbbbbbbbbbbbbk",
+      "kqqqkkkkkkkkqqqk...kbbbsssssbbbbbbk...kbbbsssssbbbbbbk...kqqqkkkkkkkkqqqk...kbbbsssssbbbbbbk",
+      "kqqqqqkkkkqqqqqk...kbbbbbbbbbbbbbbk...kbbbbbbbbbbbbbbk...kqqqqqkkkkqqqqqk...kbbbbbbbbbbbbbbk",
+      "kqqqqqqqqqqqqqqk...kbbbbbbbbbbbbbbk...kbbbbbbbbbbbbbbk...kqqqqqqqqqqqqqqk...kbbbbbbbbbbbbbbk",
+      "kqqqqqqqqqqqqqqk...kbbbbbbbbbbbbbbk...kbbbbbbbbbbbbbbk...kqqqqqqqqqqqqqqk...kbbbbbbbbbbbbbbk",
+      "kkkkkkkkkkkkkkkk...kkkkkkkkkkkkkkkk...kkkkkkkkkkkkkkkk...kkkkkkkkkkkkkkkk...kkkkkkkkkkkkkkkk",
+      "............................................................................................",
+      "kkkkkkkkkkkkkkkk...kkkkkkkkkkkkkkkk...kkkkkkkkkkkkkkkk...kkkkkkkkkkkkkkkk...kkkkkkkkkkkkkkkk",
+      "kbbbbbbbbbbbbbbk...kbbbbbbbbbbbbbbk...kqqqqqqqqqqqqqqk...kbbbbbbbbbbbbbbk...kbbbbbbbbbbbbbbk",
+      "kbbbbbbbbbbbbbbk...kbbbbbbbbbbbbbbk...kqqqqqqqqqqqqqqk...kbbbbbbbbbbbbbbk...kbbbbbbbbbbbbbbk",
+      "kbbbbbbbbbbbbbbk...kbbbbbbbbbbbbbbk...kqqqqqkkkkqqqqqk...kbbbbbbbbbbbbbbk...kbbbbbbbbbbbbbbk",
+      "kbbbssssssssbbbk...kbbbssssssssbbbk...kqqqkkkkkkkkqqqk...kbbbssssssssbbbk...kbbbssssssssbbbk",
+      "kbbbbbbbbbbbbbbk...kbbbbbbbbbbbbbbk...kqqqkkkkkkkkqqqk...kbbbbbbbbbbbbbbk...kbbbbbbbbbbbbbbk",
+      "kbbbsssssbbbbbbk...kbbbsssssbbbbbbk...kqqqkkkkkkkkqqqk...kbbbsssssbbbbbbk...kbbbsssssbbbbbbk",
+      "kbbbbbbbbbbbbbbk...kbbbbbbbbbbbbbbk...kqqqqqkkkkqqqqqk...kbbbbbbbbbbbbbbk...kbbbbbbbbbbbbbbk",
+      "kbbbbbbbbbbbbbbk...kbbbbbbbbbbbbbbk...kqqqqqqqqqqqqqqk...kbbbbbbbbbbbbbbk...kbbbbbbbbbbbbbbk",
+      "kbbbbbbbbbbbbbbk...kbbbbbbbbbbbbbbk...kqqqqqqqqqqqqqqk...kbbbbbbbbbbbbbbk...kbbbbbbbbbbbbbbk",
+      "kkkkkkkkkkkkkkkk...kkkkkkkkkkkkkkkk...kkkkkkkkkkkkkkkk...kkkkkkkkkkkkkkkk...kkkkkkkkkkkkkkkk"
+     ],
+     "legenda": [
+      "5 perfis, o mesmo assunto"
+     ]
+    }
+   ]
   },
   {
    "template": "P2",

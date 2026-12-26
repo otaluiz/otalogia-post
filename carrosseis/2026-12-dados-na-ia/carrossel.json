@@ -311,8 +311,62 @@
     "Cole só a {cláusula}, sem os nomes."
    ],
    "corpo": "Tire valor, endereço e assinatura. A dúvida quase sempre cabe em um parágrafo.",
-   "imagem": "../2026-11-resposta-pronta/cta_raw.png",
-   "foco": "50% 45%"
+   "pixel": [
+    {
+     "grade": [
+      ".kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk.......................................................",
+      "kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk......................................................",
+      "kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk......................................................",
+      "kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk......................................................",
+      "kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk......................................................",
+      "kkbbbkkkkkkkkkkkkkkkkbbbbbbbbbbbbbbbkk......................................................",
+      "kkbbbkkkkkkkkkkkkkkkkbbbbbbbbbbbbbbbkk......................................................",
+      "kkbbbkkkkkkkkkkkkkkkkbbbbbbbbbbbbbbbkk......................................................",
+      "kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk.....................kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk.",
+      "kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk....................kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+      "kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk....................kkqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkk",
+      "kkbbbssssssssssssssssssssssssssssbbbkk....................kkqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkk",
+      "kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk....................kkqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkk",
+      "kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk....................kkqqqkkkkkkkkkkkkkkkkkkkkkkkkqqqkk",
+      "kkbbbssssssssssssssssssssssssbbbbbbbkk....................kkqqqkkkkkkkkkkkkkkkkkkkkkkkkqqqkk",
+      "kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk....................kkqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkk",
+      "kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk....................kkqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkk",
+      "kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk...........qq.......kkqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkk",
+      "kkbqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqbkk...........qq.......kkqqqbbbbbbbbqqqqqqqqqqqqqqqqqqqkk",
+      "kkbqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqbkk...........qqqq.....kkqqqbbbbbbbbqqkkkkkkkkkkkkkkqqqkk",
+      "kkbqqkkkkkkkkkkkkkkkkkkkkkkkkkkqqqqbkk...........qqqq.....kkqqqbbbbbbbbqqkkkkkkkkkkkkkkqqqkk",
+      "kkbqqkkkkkkkkkkkkkkkkkkkkkkkkkkqqqqbkk...qqqqqqqqqqqqqq...kkqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkk",
+      "kkbqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqbkk...qqqqqqqqqqqqqq...kkqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkk",
+      "kkbqqkkkkkkkkkkkkkkkkkkkkkkkkkkkkqqbkk...qqqqqqqqqqqqqq...kkqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkk",
+      "kkbqqkkkkkkkkkkkkkkkkkkkkkkkkkkkkqqbkk...qqqqqqqqqqqqqq...kkqqqkkkkkkkkkkkkkkkkkkkkkkkkqqqkk",
+      "kkbqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqbkk...........qqqq.....kkqqqkkkkkkkkkkkkkkkkkkkkkkkkqqqkk",
+      "kkbqqkkkkkkkkkkkkkkkkkkqqqqqqqqqqqqbkk...........qqqq.....kkqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkk",
+      "kkbqqkkkkkkkkkkkkkkkkkkqqqqqqqqqqqqbkk...........qq.......kkqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkk",
+      "kkbqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqbkk...........qq.......kkqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkk",
+      "kkbqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqbkk....................kkqqqkkkkkkkkkkkkkkqqqqqqqqqqqqqkk",
+      "kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk....................kkqqqkkkkkkkkkkkkkkqqqqqqqqqqqqqkk",
+      "kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk....................kkqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkk",
+      "kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk....................kkqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkk",
+      "kkbbbssssssssssssssssssssssssssssbbbkk....................kkqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkk",
+      "kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk....................kkqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkk",
+      "kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk....................kkqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkk",
+      "kkbbbssssssssssssssssssssbbbbbbbbbbbkk....................kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+      "kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk.....................kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk.",
+      "kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk......................................................",
+      "kkbbbssssssssssssssssssssssssssbbbbbkk......................................................",
+      "kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk......................................................",
+      "kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk......................................................",
+      "kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk......................................................",
+      "kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk......................................................",
+      "kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk......................................................",
+      ".kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk......................................................."
+     ],
+     "legenda": [
+      "contrato inteiro",
+      "só o trecho"
+     ]
+    }
+   ]
   },
   {
    "template": "P2",

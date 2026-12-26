@@ -82,16 +82,9 @@
     "revisao_visual": "pendente"
   },
   "aprovacao": {
-    "mensagem": 22,
-    "fotos": [
-      14,
-      15,
-      16,
-      17,
-      18,
-      19,
-      20,
-      21
+    "pronto": true,
+    "historico": [
+      "Tirar a arte do Higgsfield, deixar só as ilustrações, e tratar a foto da capa."
     ]
   }
 }

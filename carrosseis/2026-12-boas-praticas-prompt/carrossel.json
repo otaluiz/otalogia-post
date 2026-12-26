@@ -176,8 +176,62 @@
     "Mostre um {exemplo} do que você quer."
    ],
    "corpo": "Cole um texto, print ou modelo que você gosta. A IA copia um estilo bem melhor do que adivinha.",
-   "imagem": "../2026-10-balcao-whatsapp/slide2_raw.png",
-   "foco": "50% 55%"
+   "pixel": [
+    {
+     "grade": [
+      ".kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk......................kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk.",
+      "kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk....................kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+      "kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk....................kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk",
+      "kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk....................kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk",
+      "kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk....................kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk",
+      "kkbbbqqqqqqqqqqqqqqqqqqqqqqqqqqbbbkk....................kkbbbqqqqqqqqqqqqqqqqqqqqqqqqqqbbbkk",
+      "kkbbbqqqqqqqqqqqqqqqqqqqqqqqqqqbbbkk....................kkbbbqqqqqqqqqqqqqqqqqqqqqqqqqqbbbkk",
+      "kkbbbqqqqqqqqqqqqqqqqqqqqqqqqqqbbbkk....................kkbbbqqqqqqqqqqqqqqqqqqqqqqqqqqbbbkk",
+      "kkbbbqqqkkkkkqqqkkkkkkkkkkkkqqqbbbkk....................kkbbbqqqkkkkkqqqkkkkkkkkkkkkqqqbbbkk",
+      "kkbbbqqqkkkkkqqqkkkkkkkkkkkkqqqbbbkk....................kkbbbqqqkkkkkqqqkkkkkkkkkkkkqqqbbbkk",
+      "kkbbbqqqkkkkkqqqqqqqqqqqqqqqqqqbbbkk....................kkbbbqqqkkkkkqqqqqqqqqqqqqqqqqqbbbkk",
+      "kkbbbqqqkkkkkqqqkkkkkkkkqqqqqqqbbbkk....................kkbbbqqqkkkkkqqqkkkkkkkkqqqqqqqbbbkk",
+      "kkbbbqqqkkkkkqqqkkkkkkkkqqqqqqqbbbkk....................kkbbbqqqkkkkkqqqkkkkkkkkqqqqqqqbbbkk",
+      "kkbbbqqqqqqqqqqqqqqqqqqqqqqqqqqbbbkk....................kkbbbqqqqqqqqqqqqqqqqqqqqqqqqqqbbbkk",
+      "kkbbbqqqqqqqqqqqqqqqqqqqqqqqqqqbbbkk....................kkbbbqqqqqqqqqqqqqqqqqqqqqqqqqqbbbkk",
+      "kkbbbqqqqqqqqqqqqqqqqqqqqqqqqqqbbbkk....................kkbbbqqqqqqqqqqqqqqqqqqqqqqqqqqbbbkk",
+      "kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk....................kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk",
+      "kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk...........qq.......kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk",
+      "kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk...........qq.......kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk",
+      "kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk...........qqqq.....kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk",
+      "kkbbbkkkkkkkkkkkkkkkkkkkkkkkkkkbbbkk...........qqqq.....kkbbbkkkkkkkkkkkkkkkkkkkkkkkkkkbbbkk",
+      "kkbbbkkkkkkkkkkkkkkkkkkkkkkkkkkbbbkk...qqqqqqqqqqqqqq...kkbbbkkkkkkkkkkkkkkkkkkkkkkkkkkbbbkk",
+      "kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk...qqqqqqqqqqqqqq...kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk",
+      "kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk...qqqqqqqqqqqqqq...kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk",
+      "kkbbbkkkkkkkkkkkkkkkkkkkkbbbbbbbbbkk...qqqqqqqqqqqqqq...kkbbbkkkkkkkkkkkkkkkkkkkkbbbbbbbbbkk",
+      "kkbbbkkkkkkkkkkkkkkkkkkkkbbbbbbbbbkk...........qqqq.....kkbbbkkkkkkkkkkkkkkkkkkkkbbbbbbbbbkk",
+      "kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk...........qqqq.....kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk",
+      "kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk...........qq.......kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk",
+      "kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk...........qq.......kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk",
+      "kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk....................kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk",
+      "kkbbbpppppppppppbbbbpppppppppppbbbkk....................kkbbbpppppppppppbbbbpppppppppppbbbkk",
+      "kkbbbpppppppppppbbbbpppppppppppbbbkk....................kkbbbpppppppppppbbbbpppppppppppbbbkk",
+      "kkbbbpppppppppppbbbbpppppppppppbbbkk....................kkbbbpppppppppppbbbbpppppppppppbbbkk",
+      "kkbbbpppppppppppbbbbpppppppppppbbbkk....................kkbbbpppppppppppbbbbpppppppppppbbbkk",
+      "kkbbbpppppppppppbbbbpppppppppppbbbkk....................kkbbbpppppppppppbbbbpppppppppppbbbkk",
+      "kkbbbpppppppppppbbbbpppppppppppbbbkk....................kkbbbpppppppppppbbbbpppppppppppbbbkk",
+      "kkbbbppkkkkkkkppbbbbppkkkkkkkppbbbkk....................kkbbbppkkkkkkkppbbbbppkkkkkkkppbbbkk",
+      "kkbbbppkkkkkkkppbbbbppkkkkkkkppbbbkk....................kkbbbppkkkkkkkppbbbbppkkkkkkkppbbbkk",
+      "kkbbbpppppppppppbbbbpppppppppppbbbkk....................kkbbbpppppppppppbbbbpppppppppppbbbkk",
+      "kkbbbpppppppppppbbbbpppppppppppbbbkk....................kkbbbpppppppppppbbbbpppppppppppbbbkk",
+      "kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk....................kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk",
+      "kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk....................kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk",
+      "kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk....................kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk",
+      "kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk....................kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk",
+      "kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk....................kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+      ".kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk......................kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk."
+     ],
+     "legenda": [
+      "teu exemplo",
+      "resposta no estilo dele"
+     ]
+    }
+   ]
   },
   {
    "template": "P2",

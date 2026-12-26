@@ -17,7 +17,7 @@ Se forem 6 ou mais, escreva "backlog cheio (N esperando aprovação)" e pare aqu
 
 ## 1. Tema: o que está em alta agora
 1. `pesquisa/instagram/dados/hashtag-*.json`: só as hashtags que estão em `alvos.txt` e só posts com `timestamp` dos últimos 14 dias, em português, ordenados por comentários e curtidas.
-   Não rode o Apify: a coleta sai sozinha domingo e quarta (custo controlado).
+   Não rode o Apify: a coleta sai sozinha no domingo (custo controlado).
 2. De 3 a 5 buscas na web (WebSearch) por novidades da última semana em: ferramentas de IA, marketing com IA, web design e
    criação de site, edição de vídeo, Instagram. Prefira a fonte oficial.
 3. Leia `aprovacao.comentario` dos carrosséis com status `rejeitado`: é o motivo da recusa. Não repita o erro.
@@ -34,19 +34,20 @@ Leia "Estilo post" em `motor/carrossel.schema.md` e copie a estrutura de `carros
 Pasta nova: `carrosseis/AAAA-MM-<slug>/`, slug curto (até 40 caracteres).
 
 - **De 8 a 10 slides:** P1 capa, de seis a oito P2, P3 CTA. O slide 2 é só tipografia (`estilos`). Os outros P2 alternam `papel`, `ink` e `quente`,
-  com no máximo 1 `quente` e 1 `imagem`; o resto é pixel art que explica o texto do slide.
+  com no máximo 1 `quente`. O visual do miolo é pixel art que explica o texto do slide.
 - **Profundidade:** o dono já recusou tema raso. Explique a causa, mostre um exemplo ou teste real e entregue algo que a pessoa usa na hora
   (ferramenta com nome, comando ou pedido pronto). Só diga que testou o que você rodou de verdade. Exemplo: `carrosseis/2026-12-site-cara-de-ia`.
 - **Capa:** foto real do Luiz, só na capa. Fotos na pasta do Drive `14bWntMUZRGY9wXrHaaOBnFceaOQPn50E` (conector Google Drive, só leitura).
   Escolha a menos usada segundo a coluna Capa do `roteiro-carrosseis.md`. Não use `20261017_164932(1).jpg` nem arquivo acima de 10 MB.
-  `python motor/capa.py <foto> <carrossel.json> --crop x0,y0,x1,y1`: recorta e usa o fundo original alinhado. O JSON precisa existir com ao menos
+  `python motor/capa.py <foto> <carrossel.json> --crop x0,y0,x1,y1`: recorta, usa o fundo original alinhado e já aplica o tratamento de cor. O JSON precisa existir com ao menos
   `{"slides":[{}]}`. Enquadre do peito para cima. Outra pessoa reconhecível no fundo: escolha outra foto ou outro `--crop`.
   Sem o conector do Drive na sessão: copie `capa_recorte.png` e `capa_fundo.jpg` do carrossel `P1` que usa a foto há mais tempo, com as mesmas
   chaves do slide 1 dele, e avise no resumo.
   Nunca gere nem altere o rosto dele com IA. Sem Higgsfield nesta rotina.
 - **Pixel art:** `motor/pixel.py` (classe `Tela`): uma cena 92x46 ou duas 44x46. Nada de ASCII no miolo.
 - **CTA:** sem foto, fundo `ink`, desenho ASCII 3D: `python motor/ascii3d.py <objeto>`. Uma ação só (comentar, mandar ou salvar).
-- **Imagem de card:** reaproveite uma do repo sem rosto, ou não use imagem.
+- **Imagem de card:** nunca arte gerada por IA (Higgsfield), nem reaproveitada do repo (`slide*_raw.png`, `cta_raw.png`): o dono mandou tirar.
+  Só entra `imagem` no miolo se for print real que prova o que o slide diz, no máximo 1.
 - **Texto:** hook de até 10 palavras com cena, conta ou pergunta; português falado; nada de número inventado, travessão ou "não é X, é Y".
   Número ilustrativo é marcado como exemplo. Fonte do dado em `ref`.
 - **Legenda:** `legenda.md`, primeira linha com o gancho, um pedido claro, de 3 a 5 hashtags de IA, design, site ou vídeo

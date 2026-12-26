@@ -226,8 +226,62 @@
     "Duas ferramentas, {mesma função}?"
    ],
    "corpo": "Fique com a que a equipe já abre sozinha. A outra vai pra lista de corte.",
-   "imagem": "../2026-11-cliente-nao-sabe/slide2_raw.png",
-   "foco": "50% 40%"
+   "pixel": [
+    {
+     "grade": [
+      "............................................................................................",
+      "............................................................................................",
+      ".kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk......................kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk.",
+      "kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk....................kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+      "kkqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkk....................kkppppppppppppppppppppppppppppppppkk",
+      "kkqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkk....................kkppppppppppppppppppppppppppppppppkk",
+      "kkqqqkkqqkkqqqqqqqqqqqqqqqqqqqqqqqkk....................kkpppkkppkkpppppppppppppppppppppppkk",
+      "kkqqqkkqqkkqqqqqqqqqqqqqqqqqqqqqqqkk....................kkpppkkppkkpppppppppppppppppppppppkk",
+      "kkqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkk....................kkppppppppppppppppppppppppppppppppkk",
+      "kkqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkk....................kkppppppppppppppppppppppppppppppppkk",
+      "kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk....................kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk",
+      "kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk....................kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk",
+      "kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk....................kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk",
+      "kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk....................kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk",
+      "kkbbbbqqqqqqqqqqqqqqqqqqqqqqqqbbbbkk....................kkbbbbppppppppppppppppppppppppbbbbkk",
+      "kkbbbbqqqqqqqqqqqqqqqqqqqqqqqqbbbbkk....................kkbbbbppppppppppppppppppppppppbbbbkk",
+      "kkbbbbqqqqqqqqqqqqqqqqqqqqqqqqbbbbkk....................kkbbbbppppppppppppppppppppppppbbbbkk",
+      "kkbbbbqqqqqqqqqqqqqqqqqqqqqqqqbbbbkk....................kkbbbbppppppppppppppppppppppppbbbbkk",
+      "kkbbbbqqqqqqqqqqqqqqqqqqqqqqqqbbbbkk....................kkbbbbppppppppppppppppppppppppbbbbkk",
+      "kkbbbbqqqqqkkkqqqkkkqqqkkkqqqqbbbbkk....kkkkkkkkkkkk....kkbbbbpppppkkkpppkkkpppkkkppppbbbbkk",
+      "kkbbbbqqqqqkkkqqqkkkqqqkkkqqqqbbbbkk....kkkkkkkkkkkk....kkbbbbpppppkkkpppkkkpppkkkppppbbbbkk",
+      "kkbbbbqqqqqkkkqqqkkkqqqkkkqqqqbbbbkk....kkkkkkkkkkkk....kkbbbbpppppkkkpppkkkpppkkkppppbbbbkk",
+      "kkbbbbqqqqqqqqqqqqqqqqqqqqqqqqbbbbkk....................kkbbbbppppppppppppppppppppppppbbbbkk",
+      "kkbbbbqqqqqqqqqqqqqqqqqqqqqqqqbbbbkk....................kkbbbbppppppppppppppppppppppppbbbbkk",
+      "kkbbbbqqqqqqqqqqqqqqqqqqqqqqqqbbbbkk....................kkbbbbppppppppppppppppppppppppbbbbkk",
+      "kkbbbbqqqqqqqqqqqqqqqqqqqqqqqqbbbbkk....kkkkkkkkkkkk....kkbbbbppppppppppppppppppppppppbbbbkk",
+      "kkbbbbqqqqqqqqqqqqqqqqqqqqqqqqbbbbkk....kkkkkkkkkkkk....kkbbbbppppppppppppppppppppppppbbbbkk",
+      "kkbbbbbbbbqqqqqbbbbbbbbbbbbbbbbbbbkk....kkkkkkkkkkkk....kkbbbbbbbbpppppbbbbbbbbbbbbbbbbbbbkk",
+      "kkbbbbbbbbqqqqqbbbbbbbbbbbbbbbbbbbkk....................kkbbbbbbbbpppppbbbbbbbbbbbbbbbbbbbkk",
+      "kkbbbbbbbbqqqqqbbbbbbbbbbbbbbbbbbbkk....................kkbbbbbbbbpppppbbbbbbbbbbbbbbbbbbbkk",
+      "kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk....................kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk",
+      "kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk....................kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk",
+      "kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk....................kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbkk",
+      "kkbbbbkkkkkkkkkkkkkkkkkkkkkkkkbbbbkk....................kkbbbbkkkkkkkkkkkkkkkkkkkkkkkkbbbbkk",
+      "kkbbbbkkkkkkkkkkkkkkkkkkkkkkkkbbbbkk....................kkbbbbkkkkkkkkkkkkkkkkkkkkkkkkbbbbkk",
+      "kkbbbbbbbbbbbbbbbbbbbbbbbbbbbbkkkkkkk...................kkbbbbbbbbbbbbbbbbbbbbbbbbkkkkkkkbkk",
+      "kkbbbbbbbbbbbbbbbbbbbbbbbbbbbkkkkkkkkk..................kkbbbbbbbbbbbbbbbbbbbbbbbkkkkkkkkkkk",
+      "kkbbbbkkkkkkkkkkkkkkkkbbbbbbkkkkkkkkbkk.................kkbbbbkkkkkkkkkkkkkkkkbbkkkkkkkkkkkk",
+      "kkbbbbkkkkkkkkkkkkkkkkbbbbbbkkkkkkkbbkk.................kkbbbbkkkkkkkkkkkkkkkkbbkkkqkkkqkkkk",
+      "kkbbbbbbbbbbbbbbbbbbbbbbbbbbkkbkkkbbkkk.................kkbbbbbbbbbbbbbbbbbbbbbbkkkkqkqkkkkk",
+      "kkbbbbbbbbbbbbbbbbbbbbbbbbbbkkbbkbbkkkk.................kkbbbbbbbbbbbbbbbbbbbbbbkkkkkqkkkkkk",
+      "kkbbbbbbbbbbbbbbbbbbbbbbbbbbkkkbbbkkkkk.................kkbbbbbbbbbbbbbbbbbbbbbbkkkkqkqkkkkk",
+      "kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkbkkkkkk.................kkkkkkkkkkkkkkkkkkkkkkkkkkkqkkkqkkkk",
+      ".kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk..................kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk.",
+      ".............................kkkkkkkkk...........................................kkkkkkkkk..",
+      "..............................kkkkkkk.............................................kkkkkkk..."
+     ],
+     "legenda": [
+      "essa fica",
+      "essa corta"
+     ]
+    }
+   ]
   },
   {
    "template": "P2",
