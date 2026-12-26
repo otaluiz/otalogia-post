@@ -4,11 +4,14 @@ processar: lê botões e respostas. Aprovar move a pasta do Drive 04 -> 06; Recu
            vira "aprovacao.comentario". Texto em resposta a um carrossel não recusado vira "aprovacao.ajuste" (e ele sai da
            fila): a rotina de ajustes (ajustes.py) refaz, marca "pronto" e a versão nova é enviada de novo.
            Por fim envia os rascunhos novos e os ajustados do estilo post.
-confirmar: descarta no Telegram os toques já processados. Só roda depois do push, para nada se perder se ele falhar.
+confirmar: apaga os toques já processados. Só roda depois do push, para nada se perder se ele falhar.
+
+Os toques chegam pela função telegram-otalogia do Supabase, que responde na hora e os guarda em otalogia_telegram_updates.
 
 Secrets: TELEGRAM_BOT_TOKEN e TELEGRAM_CHAT_ID. Sem o segundo, o bot só responde /start com o número a cadastrar.
 O repo e os logs são públicos: nunca imprimir token, chat ou comentário.
 """
+import hashlib
 import io
 import json
 import os
@@ -40,6 +43,25 @@ def api(metodo, arquivos=None, **dados):
     return r["result"]
 
 
+def banco(verbo, tabela, corpo=None, **filtros):
+    chave = os.environ["SUPABASE_SERVICE_ROLE_KEY"]
+    try:
+        r = requests.request(verbo, f"{os.environ['NEXT_PUBLIC_SUPABASE_URL'].rstrip('/')}/rest/v1/otalogia_telegram_{tabela}", params=filtros, json=corpo,
+                             headers={"apikey": chave, "Authorization": f"Bearer {chave}", "Prefer": "resolution=merge-duplicates"}, timeout=30)
+        r.raise_for_status()
+        return r.json() if verbo == "GET" else None
+    except (requests.RequestException, ValueError) as e:
+        raise RuntimeError(f"Supabase {verbo} {tabela}: {type(e).__name__}") from None
+
+
+def ligar(chat):
+    """Aponta o bot para a função do Supabase. O segredo sai do token, então trocar o token já troca o segredo."""
+    segredo = hashlib.sha256(("otalogia-webhook:" + os.environ["TELEGRAM_BOT_TOKEN"]).encode()).hexdigest()
+    banco("POST", "config", {"id": 1, "segredo": segredo, "chat_id": chat})
+    api("setWebhook", url=f"{os.environ['NEXT_PUBLIC_SUPABASE_URL'].rstrip('/')}/functions/v1/telegram-otalogia",
+        secret_token=segredo, allowed_updates=["message", "callback_query"])
+
+
 def ler(slug):
     return json.loads((RAIZ / slug / "png" / "metadata.json").read_text(encoding="utf-8"))
 
@@ -55,14 +77,12 @@ def enviados():
 
 
 def decisoes(updates, chat, conhecidos):
-    """Último toque e textos de cada carrossel, e as mensagens que não deu para ligar a um deles. Só vale o chat cadastrado."""
-    toques, notas, soltas = {}, {}, []
+    """Último toque e textos de cada carrossel, mensagens sem carrossel e botões de versão antiga. Só vale o chat cadastrado."""
+    toques, notas, soltas, velhas = {}, {}, [], []
     por_msg = {}  # mensagem do Telegram -> (carrossel, prefixo do texto)
     for s, d in conhecidos.items():
         ap = d["aprovacao"]
         por_msg[ap["mensagem"]] = (s, "")
-        if ap.get("pergunta"):
-            por_msg[ap["pergunta"]] = (s, "")
         for i, m in enumerate(ap.get("fotos", []), 1):
             por_msg[m] = (s, f"[slide {i}] ")
     for u in updates:
@@ -71,16 +91,18 @@ def decisoes(updates, chat, conhecidos):
             acao, _, slug = (cb.get("data") or "").partition(":")
             origem = cb.get("message", {})
             dono = str(cb["from"]["id"]) == chat and str(origem.get("chat", {}).get("id")) == chat
-            # botão de uma versão antiga não vale para a nova
-            if dono and acao in ("a", "j", "r") and slug in conhecidos and origem.get("message_id") == conhecidos[slug]["aprovacao"]["mensagem"]:
-                toques[slug] = acao
+            if dono and acao in ("a", "j", "r"):
+                if slug in conhecidos and origem.get("message_id") == conhecidos[slug]["aprovacao"]["mensagem"]:
+                    toques[slug] = acao
+                else:
+                    velhas.append(origem.get("message_id"))
         elif msg and str(msg["chat"]["id"]) == chat and str(msg.get("from", {}).get("id")) == chat:
             slug, slide = por_msg.get(msg.get("reply_to_message", {}).get("message_id"), (None, ""))
             if slug and msg.get("text"):
                 notas.setdefault(slug, []).append((slide + msg["text"])[:1500])
             elif not msg.get("text", "").startswith("/"):
                 soltas.append(msg["message_id"])
-    return toques, notas, soltas
+    return toques, notas, soltas, velhas
 
 
 def pastas(svc):
@@ -109,12 +131,7 @@ def aplicar(svc, ids, dentro, toques, notas):
         if d.get("status") != "rascunho" or d["aprovacao"].get("ajuste") or (acao == "a" and slug in notas):
             continue  # já decidido, ou tem ajuste pedido: o texto vale mais que o toque
         if acao == "j":
-            if slug not in notas:
-                m = api("sendMessage", chat_id=chat, text=f"O que ajustar em \"{d['tema']}\"? Responda esta mensagem.",
-                        reply_markup={"force_reply": True})
-                d["aprovacao"]["pergunta"] = m["message_id"]
-                gravar(slug, d)
-            continue
+            continue  # a função do Supabase já explicou como responder
         if acao == "a" and slug not in dentro["06"]:
             if slug not in dentro["04"]:
                 print("sem pasta no Drive:", slug)
@@ -191,29 +208,40 @@ def enviar(svc, dentro, limite=6):
 
 
 def processar():
-    updates = api("getUpdates", allowed_updates=["message", "callback_query"])
     chat = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
     if chat:
+        ligar(chat)
+        updates = [x["dados"] for x in banco("GET", "updates", select="dados", order="update_id")]
         from upload_drive import servico
         svc = servico()
         ids, dentro = pastas(svc)
-        toques, notas, soltas = decisoes(updates, chat, enviados())
+        toques, notas, soltas, velhas = decisoes(updates, chat, enviados())
         aplicar(svc, ids, dentro, toques, notas)
+        for m in set(velhas):
+            try:
+                api("editMessageText", chat_id=chat, message_id=m, text="Versão antiga. Use a mensagem mais nova deste carrossel.")
+            except RuntimeError as e:
+                print(e)
         if soltas:
             api("sendMessage", chat_id=chat, reply_parameters={"message_id": soltas[-1], "allow_sending_without_reply": True},
                 text="Não sei de qual carrossel você fala. Responda, por escrito, a mensagem ou a foto dele com o ajuste. Áudio eu não consigo ler.")
         enviar(svc, dentro)
     else:
+        updates = api("getUpdates", allowed_updates=["message"])
         for c in {u["message"]["chat"]["id"] for u in updates if u.get("message", {}).get("text", "").startswith("/start")}:
             api("sendMessage", chat_id=c, text=f"Cadastre este número no GitHub como TELEGRAM_CHAT_ID: {c}")
         print("falta o secret TELEGRAM_CHAT_ID")
     if updates:
-        OFFSET.write_text(str(updates[-1]["update_id"] + 1))
+        OFFSET.write_text(str(updates[-1]["update_id"]))
 
 
 def confirmar():
     if OFFSET.exists():
-        api("getUpdates", offset=int(OFFSET.read_text()), limit=1)
+        ultimo = int(OFFSET.read_text())
+        if os.environ.get("TELEGRAM_CHAT_ID", "").strip():
+            banco("DELETE", "updates", update_id=f"lte.{ultimo}")
+        else:
+            api("getUpdates", offset=ultimo + 1, limit=1)
 
 
 if __name__ == "__main__":

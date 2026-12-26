@@ -1,0 +1,68 @@
+// Webhook do bot de aprovação da otalogia: responde ao toque na hora e guarda o pedido.
+// Quem aplica (Drive, status, reenvio) é o telegram-aprovacao.yml, que lê e apaga otalogia_telegram_updates.
+// Não usa o token do bot: a resposta vai no próprio corpo do webhook. Não registrar mensagem, chat nem segredo em log.
+
+const REST = `${Deno.env.get("SUPABASE_URL")}/rest/v1`;
+const CHAVE = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY") ?? "";
+const CAB = { apikey: CHAVE, Authorization: `Bearer ${CHAVE}`, "Content-Type": "application/json" };
+
+export function igual(a: string, b: string): boolean {
+  if (!a || a.length !== b.length) return false;
+  let d = 0;
+  for (let i = 0; i < a.length; i++) d |= a.charCodeAt(i) ^ b.charCodeAt(i);
+  return d === 0;
+}
+
+// deno-lint-ignore no-explicit-any
+export function responder(u: any): Record<string, unknown> | null {
+  const cb = u.callback_query, msg = u.message;
+  if (cb) {
+    const ajuste = String(cb.data ?? "").startsWith("j:");
+    return {
+      method: "answerCallbackQuery",
+      callback_query_id: cb.id,
+      show_alert: ajuste,
+      text: ajuste
+        ? "Responda esta mensagem, ou a foto do slide, escrevendo o que mudar."
+        : "Recebido! Confirmo aqui na mensagem em alguns minutos.",
+    };
+  }
+  if (msg?.reply_to_message && msg.text) {
+    return {
+      method: "sendMessage",
+      chat_id: msg.chat.id,
+      text: "Recebido! Confirmo em alguns minutos.",
+      reply_parameters: { message_id: msg.message_id, allow_sending_without_reply: true },
+    };
+  }
+  return null; // mensagem solta: o Actions explica como responder
+}
+
+// deno-lint-ignore no-explicit-any
+export function doDono(u: any, chat: string): boolean {
+  const de = u.callback_query?.from?.id ?? u.message?.from?.id;
+  const onde = u.callback_query?.message?.chat?.id ?? u.message?.chat?.id;
+  return !!chat && String(de) === chat && String(onde) === chat;
+}
+
+export async function tratar(req: Request): Promise<Response> {
+  if (req.method !== "POST") return new Response("ok");
+  const r = await fetch(`${REST}/otalogia_telegram_config?select=segredo,chat_id&id=eq.1`, { headers: CAB });
+  if (!r.ok) return new Response("config", { status: 500 });
+  const [cfg] = await r.json();
+  if (!cfg || !igual(req.headers.get("x-telegram-bot-api-secret-token") ?? "", cfg.segredo)) {
+    return new Response("negado", { status: 401 });
+  }
+  const u = await req.json().catch(() => null);
+  if (!u || !Number.isInteger(u.update_id) || !doDono(u, cfg.chat_id)) return new Response("ok"); // 200: não é do dono, não repetir
+  const g = await fetch(`${REST}/otalogia_telegram_updates?on_conflict=update_id`, {
+    method: "POST",
+    headers: { ...CAB, Prefer: "resolution=ignore-duplicates,return=minimal" },
+    body: JSON.stringify({ update_id: u.update_id, dados: u }),
+  });
+  if (!g.ok) return new Response("grava", { status: 500 }); // o Telegram tenta de novo
+  const resp = responder(u);
+  return resp ? Response.json(resp) : new Response("ok");
+}
+
+if (import.meta.main) Deno.serve(tratar);

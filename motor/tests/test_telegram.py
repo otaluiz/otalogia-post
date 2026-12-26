@@ -43,11 +43,11 @@ class TelegramTests(unittest.TestCase):
     def test_so_o_chat_cadastrado_decide(self):
         ups = [toque(9, "a:x"), toque(7, "a:x", de=9), toque(7, "a:nao-existe"), toque(7, "z:y", msg=11),
                texto("troca", 10, chat=9, de=9), texto("troca", 10, de=9), toque(7, "a:x", msg=3)]  # o último é botão de versão antiga
-        self.assertEqual(t.decisoes(ups, "7", t.enviados()), ({}, {}, []))
+        self.assertEqual(t.decisoes(ups, "7", t.enviados()), ({}, {}, [], [10, 3]))
 
     def test_ultimo_toque_vale_e_resposta_vira_nota(self):
         ups = [toque(7, "a:x"), toque(7, "r:x"), texto("troca a capa", 11), texto("menor", 112), texto("/start"), texto("oi")]
-        self.assertEqual(t.decisoes(ups, "7", t.enviados()), ({"x": "r"}, {"y": ["troca a capa", "[slide 2] menor"]}, [99]))
+        self.assertEqual(t.decisoes(ups, "7", t.enviados()), ({"x": "r"}, {"y": ["troca a capa", "[slide 2] menor"]}, [99], []))
 
     def test_aprovar_move_e_recusar_nao(self):
         self.aplicar({"x": "a", "y": "r"}, {"y": ["fraco"]})
@@ -67,10 +67,9 @@ class TelegramTests(unittest.TestCase):
         self.aplicar({"y": "a"})  # aprovar com ajuste pendente não vale
         self.assertEqual(t.ler("y")["status"], "rascunho")
 
-    def test_botao_ajustar_pergunta_e_publicado_nao_ajusta(self):
+    def test_botao_ajustar_espera_o_texto_e_publicado_nao_ajusta(self):
         self.aplicar({"x": "j"}, {"y": ["tarde"]}, quatro=("x",))
-        self.assertEqual(t.ler("x")["aprovacao"]["pergunta"], 50)
-        self.assertEqual(t.decisoes([texto("muda a cor", 50)], "7", t.enviados())[1], {"x": ["muda a cor"]})
+        self.assertNotIn("ajuste", t.ler("x")["aprovacao"])
         self.assertNotIn("ajuste", t.ler("y")["aprovacao"])
 
     def test_concluir_libera_reenvio_e_guarda_historico(self):
@@ -90,6 +89,24 @@ class TelegramTests(unittest.TestCase):
             aprovar_drive.devolver(self.svc, ["x"])
         self.svc.files().update.assert_called_once_with(fileId="id-x", addParents="Q", removeParents="S", fields="id")
         self.assertEqual((t.ler("x")["status"], "aprovacao" in t.ler("x")), ("rascunho", False))
+
+    def test_processar_le_do_banco_e_so_apaga_no_confirmar(self):
+        chamadas = []
+
+        def banco(verbo, tabela, corpo=None, **f):
+            chamadas.append((verbo, tabela, f.get("update_id")))
+            return [{"dados": {**toque(7, "a:x"), "update_id": 5}}] if verbo == "GET" else None
+        with mock.patch.object(t, "banco", banco), mock.patch.object(t, "api", return_value={}) as api, \
+                mock.patch.object(t, "pastas", return_value=({"04": "Q", "06": "S"}, {"04": {"x": "id-x"}, "06": {}})), \
+                mock.patch.object(t, "OFFSET", t.RAIZ / "offset"), mock.patch.object(t, "enviar"), \
+                mock.patch.dict(os.environ, NEXT_PUBLIC_SUPABASE_URL="https://s"), mock.patch.dict(sys.modules, {"upload_drive": mock.MagicMock()}):
+            t.processar()
+            self.assertEqual([c[:2] for c in chamadas], [("POST", "config"), ("GET", "updates")])
+            t.confirmar()
+        self.assertEqual(chamadas[-1], ("DELETE", "updates", "lte.5"))
+        self.assertEqual(api.call_args_list[0].args[0], "setWebhook")
+        self.assertNotIn("segredo", api.call_args_list[0].kwargs["secret_token"])
+        self.assertEqual(t.ler("x")["status"], "aprovado")
 
     def test_erro_de_rede_nao_mostra_o_token(self):
         with mock.patch.object(t.requests, "post", side_effect=t.requests.ConnectionError("https://api.telegram.org/botsegredo/x")):
