@@ -1,0 +1,38 @@
+# Move carrosséis aprovados pelo dono do perfil do Drive 04 para a fila (06). Disparo manual; o Telegram faz o mesmo pelo botão.
+name: aprovar no drive
+on:
+  workflow_dispatch:
+    inputs:
+      pastas:
+        description: "pastas aprovadas, separadas por vírgula"
+        required: true
+permissions:
+  contents: write
+concurrency: drive
+jobs:
+  aprovar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q requests google-api-python-client google-auth
+      - name: move para a fila
+        env:
+          GOOGLE_DRIVE_CLIENT_ID: ${{ secrets.GOOGLE_DRIVE_CLIENT_ID }}
+          GOOGLE_DRIVE_CLIENT_SECRET: ${{ secrets.GOOGLE_DRIVE_CLIENT_SECRET }}
+          GOOGLE_DRIVE_REFRESH_TOKEN: ${{ secrets.GOOGLE_DRIVE_REFRESH_TOKEN }}
+          PASTAS: ${{ inputs.pastas }}
+        run: python automation/aprovar_drive.py "$PASTAS"
+      - name: grava o status no repo
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add carrosseis/*/png/metadata.json
+          git diff --cached --quiet && exit 0
+          git commit -qm "chore: carrosséis aprovados para a fila [skip ci]"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0; sleep 5; done
+          exit 1
