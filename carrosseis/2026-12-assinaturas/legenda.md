@@ -11,4 +11,4 @@ Os valores do carrossel são exemplo. Os seus estão na fatura.
 
 Achou quantas sobrando? Comenta só o número.
 
-#pequenosnegocios #automacaodeprocessos #iaparanegocios #gestaofinanceira
+#ferramentasdeia #inteligenciaartificial #tecnologia #produtividade

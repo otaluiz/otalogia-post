@@ -11,4 +11,4 @@ A capa deste post é foto mesmo.
 
 Teu último post tinha IA? Comenta SIM ou NÃO.
 
-#instagramparanegocios #inteligenciaartificial #pequenosnegocios #marketingdigital
+#inteligenciaartificial #marketingcomia #criacaodeconteudo #marketingdigital

@@ -11,4 +11,4 @@ A liberação é aos poucos, então pode ainda não aparecer na sua conta. Os pa
 
 Manda pra quem decide o conteúdo com você.
 
-#iaparanegocios #instagramparanegocios #pequenosnegocios #marketingdigital
+#inteligenciaartificial #marketingcomia #metaai #marketingdigital

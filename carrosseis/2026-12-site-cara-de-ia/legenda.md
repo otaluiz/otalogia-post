@@ -5,11 +5,10 @@ npx skills add https://github.com/referodesign/refero_skill --skill refero-desig
 Os guias da skill são abertos. A busca ao vivo pela IA pede plano pago.
 
 2. DESIGN.md: cor, fonte e regra da marca em um arquivo
-npx @google/design.md lint DESIGN.md
-Esse comando confere o arquivo e avisa se faltar contraste.
+Crie o arquivo na raiz do projeto e mande a IA ler antes de tudo.
 
 3. frontend-design: a skill da Anthropic pra criar
-/plugin install frontend-design@claude-plugins-official
+No Claude Code, digite /plugin e procure por frontend-design
 
 4. Impeccable: revisa e corrige o que ficou genérico
 npx impeccable install

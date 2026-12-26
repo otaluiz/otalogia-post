@@ -12,4 +12,4 @@ Comenta de 1 a 5 e me conta qual delas você sempre esquece.
 
 Salva pra colar no próximo pedido.
 
-#iaparanegocios #pequenosnegocios #automacaodeprocessos #criacaodesites
+#engenhariadeprompt #inteligenciaartificial #chatgpt #marketingcomia

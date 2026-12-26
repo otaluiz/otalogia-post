@@ -14,4 +14,4 @@ Manda pra aquela pessoa que cola tudo na IA.
 
 Fonte: Central de Ajuda da OpenAI, consulta em dezembro de 2026.
 
-#iaparanegocios #pequenosnegocios #automacaodeprocessos #lgpd
+#inteligenciaartificial #chatgpt #segurancadigital #lgpd
