@@ -6,6 +6,10 @@ on:
       pastas:
         description: "pastas aprovadas, separadas por vírgula"
         required: true
+      devolver:
+        description: "tirar da fila e pedir aprovação no Telegram"
+        type: boolean
+        default: false
 permissions:
   contents: write
 concurrency: drive
@@ -26,7 +30,7 @@ jobs:
           GOOGLE_DRIVE_CLIENT_SECRET: ${{ secrets.GOOGLE_DRIVE_CLIENT_SECRET }}
           GOOGLE_DRIVE_REFRESH_TOKEN: ${{ secrets.GOOGLE_DRIVE_REFRESH_TOKEN }}
           PASTAS: ${{ inputs.pastas }}
-        run: python automation/aprovar_drive.py "$PASTAS"
+        run: python automation/aprovar_drive.py "$PASTAS" ${{ inputs.devolver && '--devolver' || '' }}
       - name: grava o status no repo
         run: |
           git config user.name "github-actions[bot]"

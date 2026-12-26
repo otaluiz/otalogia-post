@@ -1,7 +1,9 @@
 """Aprovação dos carrosséis pelo Telegram. Roda no telegram-aprovacao.yml.
 
-processar: lê os botões tocados. Aprovar move a pasta do Drive 04 -> 06; Recusar marca "rejeitado" no repo; resposta
-           à mensagem vira "aprovacao.comentario" no metadata. Depois envia os rascunhos novos do estilo post.
+processar: lê botões e respostas. Aprovar move a pasta do Drive 04 -> 06; Recusar marca "rejeitado" no repo e a resposta seguinte
+           vira "aprovacao.comentario". Texto em resposta a um carrossel não recusado vira "aprovacao.ajuste" (e ele sai da
+           fila): a rotina de ajustes (ajustes.py) refaz, marca "pronto" e a versão nova é enviada de novo.
+           Por fim envia os rascunhos novos e os ajustados do estilo post.
 confirmar: descarta no Telegram os toques já processados. Só roda depois do push, para nada se perder se ele falhar.
 
 Secrets: TELEGRAM_BOT_TOKEN e TELEGRAM_CHAT_ID. Sem o segundo, o bot só responde /start com o número a cadastrar.
@@ -49,25 +51,36 @@ def gravar(slug, dados):
 def enviados():
     """slug -> metadata dos carrosséis que já foram para o Telegram."""
     r = {p.parts[-3]: json.loads(p.read_text(encoding="utf-8")) for p in RAIZ.glob("*/png/metadata.json")}
-    return {s: d for s, d in r.items() if d.get("aprovacao")}
+    return {s: d for s, d in r.items() if (d.get("aprovacao") or {}).get("mensagem")}
 
 
 def decisoes(updates, chat, conhecidos):
-    """Último toque e última resposta de cada carrossel. Só vale o que veio do chat cadastrado."""
-    toques, notas = {}, {}
-    por_msg = {d["aprovacao"]["mensagem"]: s for s, d in conhecidos.items()}
+    """Último toque e textos de cada carrossel, e as mensagens que não deu para ligar a um deles. Só vale o chat cadastrado."""
+    toques, notas, soltas = {}, {}, []
+    por_msg = {}  # mensagem do Telegram -> (carrossel, prefixo do texto)
+    for s, d in conhecidos.items():
+        ap = d["aprovacao"]
+        por_msg[ap["mensagem"]] = (s, "")
+        if ap.get("pergunta"):
+            por_msg[ap["pergunta"]] = (s, "")
+        for i, m in enumerate(ap.get("fotos", []), 1):
+            por_msg[m] = (s, f"[slide {i}] ")
     for u in updates:
         cb, msg = u.get("callback_query"), u.get("message")
         if cb:
             acao, _, slug = (cb.get("data") or "").partition(":")
-            dono = str(cb["from"]["id"]) == chat and str(cb.get("message", {}).get("chat", {}).get("id")) == chat
-            if dono and acao in ("a", "r") and slug in conhecidos:
+            origem = cb.get("message", {})
+            dono = str(cb["from"]["id"]) == chat and str(origem.get("chat", {}).get("id")) == chat
+            # botão de uma versão antiga não vale para a nova
+            if dono and acao in ("a", "j", "r") and slug in conhecidos and origem.get("message_id") == conhecidos[slug]["aprovacao"]["mensagem"]:
                 toques[slug] = acao
-        elif msg and str(msg["chat"]["id"]) == chat and msg.get("text"):
-            slug = por_msg.get(msg.get("reply_to_message", {}).get("message_id"))
-            if slug:
-                notas[slug] = msg["text"][:500]
-    return toques, notas
+        elif msg and str(msg["chat"]["id"]) == chat and str(msg.get("from", {}).get("id")) == chat:
+            slug, slide = por_msg.get(msg.get("reply_to_message", {}).get("message_id"), (None, ""))
+            if slug and msg.get("text"):
+                notas.setdefault(slug, []).append((slide + msg["text"])[:1500])
+            elif not msg.get("text", "").startswith("/"):
+                soltas.append(msg["message_id"])
+    return toques, notas, soltas
 
 
 def pastas(svc):
@@ -76,31 +89,58 @@ def pastas(svc):
     return ids, {k: filhos(svc, v, True) for k, v in ids.items()}
 
 
+def mover(svc, ids, dentro, slug, de, para):
+    svc.files().update(fileId=dentro[de][slug], addParents=ids[para], removeParents=ids[de], fields="id").execute()
+    dentro[para][slug] = dentro[de].pop(slug)
+
+
+def avisar(d, texto):
+    """Troca o texto da mensagem do carrossel, o que também tira os botões."""
+    try:
+        api("editMessageText", chat_id=os.environ["TELEGRAM_CHAT_ID"], message_id=d["aprovacao"]["mensagem"], text=f"{d['tema']}\n\n{texto}")
+    except RuntimeError as e:
+        print(e)  # a decisão já valeu; só o texto do aviso ficou velho
+
+
 def aplicar(svc, ids, dentro, toques, notas):
-    for slug, texto in notas.items():
-        d = ler(slug)
-        d["aprovacao"]["comentario"] = texto
-        gravar(slug, d)
+    chat = os.environ["TELEGRAM_CHAT_ID"]
     for slug, acao in toques.items():
         d = ler(slug)
-        if d.get("status") != "rascunho":
-            continue  # já decidido
+        if d.get("status") != "rascunho" or d["aprovacao"].get("ajuste") or (acao == "a" and slug in notas):
+            continue  # já decidido, ou tem ajuste pedido: o texto vale mais que o toque
+        if acao == "j":
+            if slug not in notas:
+                m = api("sendMessage", chat_id=chat, text=f"O que ajustar em \"{d['tema']}\"? Responda esta mensagem.",
+                        reply_markup={"force_reply": True})
+                d["aprovacao"]["pergunta"] = m["message_id"]
+                gravar(slug, d)
+            continue
         if acao == "a" and slug not in dentro["06"]:
             if slug not in dentro["04"]:
                 print("sem pasta no Drive:", slug)
                 continue
-            svc.files().update(fileId=dentro["04"][slug], addParents=ids["06"], removeParents=ids["04"], fields="id").execute()
-            dentro["06"][slug] = dentro["04"].pop(slug)
+            mover(svc, ids, dentro, slug, "04", "06")
         d["status"] = "aprovado" if acao == "a" else "rejeitado"
         gravar(slug, d)
         print(d["status"] + ":", slug)
-        fim = "✅ Aprovado. Já está na fila de postagem." if acao == "a" else \
-            "❌ Recusado. Não vai pra fila. Responda esta mensagem com o motivo pra eu ajustar os próximos."
-        try:
-            api("editMessageText", chat_id=os.environ["TELEGRAM_CHAT_ID"], message_id=d["aprovacao"]["mensagem"],
-                text=f"{d['tema']}\n\n{fim}")
-        except RuntimeError as e:
-            print(e)  # a decisão já valeu; só o texto do aviso ficou velho
+        avisar(d, "✅ Aprovado. Já está na fila de postagem. Mudou de ideia? Responda esta mensagem com o ajuste antes de postar." if acao == "a" else
+               "❌ Recusado. Não vai pra fila. Responda esta mensagem com o motivo pra eu ajustar os próximos.")
+    for slug, textos in notas.items():
+        d = ler(slug)
+        ap, texto = d["aprovacao"], "\n".join(textos)
+        if d.get("status") == "rejeitado":
+            ap["comentario"] = texto
+        elif d.get("status") == "publicado" or slug not in {**dentro["04"], **dentro["06"]}:
+            api("sendMessage", chat_id=chat, text=f"\"{d['tema']}\" já foi publicado, não dá mais para ajustar.")
+            continue
+        else:
+            if slug in dentro["06"]:
+                mover(svc, ids, dentro, slug, "06", "04")  # sai da fila até a nova aprovação
+            d["status"] = "rascunho"
+            ap["ajuste"] = "\n".join(filter(None, [ap.get("ajuste"), texto]))
+            avisar(d, "✏️ Ajuste anotado. Mando a versão nova aqui quando ficar pronta.")
+            print("ajuste pedido:", slug)
+        gravar(slug, d)
 
 
 def enviar(svc, dentro, limite=6):
@@ -120,21 +160,29 @@ def enviar(svc, dentro, limite=6):
         if not (RAIZ / slug / "png" / "metadata.json").exists():
             continue
         d = ler(slug)
-        if d.get("status") != "rascunho" or d.get("aprovacao") or not d.get("template", "").startswith("P1"):
+        ap = d.get("aprovacao") or {}
+        if d.get("status") != "rascunho" or (ap and not ap.get("pronto")) or not d.get("template", "").startswith("P1"):
             continue
+        if ap.get("pronto"):
+            from atualizar_cta_drive import sincronizar
+            sincronizar(svc, slug, dentro["04"][slug])
         arq = filhos(svc, dentro["04"][slug])
         slides = sorted(n for n in arq if n.startswith("slide-") and n.endswith(".png"))
         if len(slides) != len(d["slides"]) or "metadata.json" not in arq:
             print("pasta incompleta, fica pra próxima:", slug)
             continue
         legenda = json.loads(baixar(arq["metadata.json"]))["legenda"]
-        api("sendMediaGroup", {n: (n, baixar(arq[n]), "image/png") for n in slides}, chat_id=chat,
-            media=[{"type": "photo", "media": f"attach://{n}"} for n in slides])
-        m = api("sendMessage", chat_id=chat, text=f"{d['tema']}\n\nLegenda:\n{legenda}"[:4000],
+        fotos = api("sendMediaGroup", {n: (n, baixar(arq[n]), "image/png") for n in slides}, chat_id=chat,
+                    media=[{"type": "photo", "media": f"attach://{n}"} for n in slides])
+        historico = ap.get("historico", [])
+        titulo = f"🔁 Versão {len(historico) + 1}: {d['tema']}" if historico else d["tema"]
+        m = api("sendMessage", chat_id=chat,
+                text=f"{titulo}\n\nLegenda:\n{legenda}"[:3800] + "\n\nPra ajustar, responda esta mensagem ou a foto do slide com o que mudar.",
                 link_preview_options={"is_disabled": True},
                 reply_markup={"inline_keyboard": [[{"text": "✅ Aprovar", "callback_data": f"a:{slug}"},
+                                                   {"text": "✏️ Ajustar", "callback_data": f"j:{slug}"},
                                                    {"text": "❌ Recusar", "callback_data": f"r:{slug}"}]]})
-        d["aprovacao"] = {"mensagem": m["message_id"]}
+        d["aprovacao"] = {"mensagem": m["message_id"], "fotos": [f["message_id"] for f in fotos], **({"historico": historico} if historico else {})}
         gravar(slug, d)
         print("enviado:", slug)
         limite -= 1
@@ -149,7 +197,11 @@ def processar():
         from upload_drive import servico
         svc = servico()
         ids, dentro = pastas(svc)
-        aplicar(svc, ids, dentro, *decisoes(updates, chat, enviados()))
+        toques, notas, soltas = decisoes(updates, chat, enviados())
+        aplicar(svc, ids, dentro, toques, notas)
+        if soltas:
+            api("sendMessage", chat_id=chat, reply_parameters={"message_id": soltas[-1], "allow_sending_without_reply": True},
+                text="Não sei de qual carrossel você fala. Responda, por escrito, a mensagem ou a foto dele com o ajuste. Áudio eu não consigo ler.")
         enviar(svc, dentro)
     else:
         for c in {u["message"]["chat"]["id"] for u in updates if u.get("message", {}).get("text", "").startswith("/start")}:

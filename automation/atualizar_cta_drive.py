@@ -28,6 +28,28 @@ if bool(PASTAS) != bool(SLIDES):
     sys.exit("--pastas e --slides andam juntos")
 
 
+def gravar(svc, pasta, no_drive, local):
+    """Nova revisão do arquivo na pasta do Drive, ou cria se ainda não existe."""
+    media = MediaFileUpload(str(local))  # tipo sai da extensão
+    if local.name in no_drive:
+        svc.files().update(fileId=no_drive[local.name], media_body=media).execute()
+    else:
+        svc.files().create(body={"name": local.name, "parents": [pasta]}, media_body=media).execute()
+
+
+def sincronizar(svc, slug, pasta):
+    """Deixa a pasta do carrossel no Drive igual ao repo: PNGs, guia, metadata e legenda. Slide que sobrou vai para a lixeira."""
+    d = Path("carrosseis") / slug
+    no_drive = filhos(svc, pasta)
+    locais = sorted((d / "png").iterdir()) + [d / "legenda.md"]
+    for f in locais:
+        if f.exists():
+            gravar(svc, pasta, no_drive, f)
+    for nome in set(no_drive) - {f.name for f in locais}:
+        if nome.startswith("slide-") and nome.endswith(".png"):
+            svc.files().update(fileId=no_drive[nome], body={"trashed": True}).execute()
+
+
 def main():
     svc = servico()
     pastas = dict(filhos(svc, achar(svc, "Clientes/otalogia/04-Carrosseis"), True))
@@ -54,13 +76,8 @@ def main():
                 print("pula:", d.name, arq, "(sem arquivo local ou no Drive)")
                 continue
             print("atualiza:" if fid else "cria:", d.name, arq)
-            media = MediaFileUpload(str(local))  # tipo sai da extensão
-            if DRY:
-                pass
-            elif fid:
-                svc.files().update(fileId=fid, media_body=media).execute()
-            else:
-                svc.files().create(body={"name": arq, "parents": [pastas[d.name]]}, media_body=media).execute()
+            if not DRY:
+                gravar(svc, pastas[d.name], no_drive, local)
             feitos += 1
     print("total:", feitos)
 

@@ -7,11 +7,20 @@ import unittest
 from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "automation"))
-import telegram_aprovacao as t
+import ajustes  # noqa: E402
+import telegram_aprovacao as t  # noqa: E402
+
+with mock.patch.dict(sys.modules, {"upload_drive": mock.MagicMock()}):
+    import aprovar_drive  # noqa: E402
 
 
-def toque(chat, dado, de=None):
-    return {"update_id": 1, "callback_query": {"from": {"id": de or chat}, "data": dado, "message": {"chat": {"id": chat}}}}
+def toque(chat, dado, de=None, msg=10):
+    return {"update_id": 1, "callback_query": {"from": {"id": de or chat}, "data": dado, "message": {"message_id": msg, "chat": {"id": chat}}}}
+
+
+def texto(t, para=None, chat=7, de=7):
+    m = {"message_id": 99, "chat": {"id": chat}, "from": {"id": de}, "text": t}
+    return {"update_id": 2, "message": {**m, **({"reply_to_message": {"message_id": para}} if para else {})}}
 
 
 class TelegramTests(unittest.TestCase):
@@ -23,24 +32,25 @@ class TelegramTests(unittest.TestCase):
             self.addCleanup(p.stop)
         for s, n in (("x", 10), ("y", 11)):
             (t.RAIZ / s / "png").mkdir(parents=True)
-            t.gravar(s, {"status": "rascunho", "tema": s, "aprovacao": {"mensagem": n}})
+            t.gravar(s, {"status": "rascunho", "tema": s, "aprovacao": {"mensagem": n, "fotos": [n * 10 + 1, n * 10 + 2]}})
         self.svc = mock.MagicMock()
 
-    def aplicar(self, toques, notas=None, quatro=("x", "y")):
-        with mock.patch.object(t, "api"):
-            t.aplicar(self.svc, {"04": "Q", "06": "S"}, {"04": {s: "id-" + s for s in quatro}, "06": {}}, toques, notas or {})
+    def aplicar(self, toques, notas=None, quatro=("x", "y"), seis=()):
+        with mock.patch.object(t, "api", return_value={"message_id": 50}) as self.api:
+            t.aplicar(self.svc, {"04": "Q", "06": "S"},
+                      {"04": {s: "id-" + s for s in quatro}, "06": {s: "id-" + s for s in seis}}, toques, notas or {})
 
     def test_so_o_chat_cadastrado_decide(self):
-        ups = [toque(9, "a:x"), toque(7, "a:x", de=9), toque(7, "a:nao-existe"), toque(7, "z:y")]
-        self.assertEqual(t.decisoes(ups, "7", t.enviados()), ({}, {}))
+        ups = [toque(9, "a:x"), toque(7, "a:x", de=9), toque(7, "a:nao-existe"), toque(7, "z:y", msg=11),
+               texto("troca", 10, chat=9, de=9), texto("troca", 10, de=9), toque(7, "a:x", msg=3)]  # o último é botão de versão antiga
+        self.assertEqual(t.decisoes(ups, "7", t.enviados()), ({}, {}, []))
 
     def test_ultimo_toque_vale_e_resposta_vira_nota(self):
-        ups = [toque(7, "a:x"), toque(7, "r:x"),
-               {"update_id": 2, "message": {"chat": {"id": 7}, "text": "troca a capa", "reply_to_message": {"message_id": 11}}}]
-        self.assertEqual(t.decisoes(ups, "7", t.enviados()), ({"x": "r"}, {"y": "troca a capa"}))
+        ups = [toque(7, "a:x"), toque(7, "r:x"), texto("troca a capa", 11), texto("menor", 112), texto("/start"), texto("oi")]
+        self.assertEqual(t.decisoes(ups, "7", t.enviados()), ({"x": "r"}, {"y": ["troca a capa", "[slide 2] menor"]}, [99]))
 
     def test_aprovar_move_e_recusar_nao(self):
-        self.aplicar({"x": "a", "y": "r"}, {"y": "fraco"})
+        self.aplicar({"x": "a", "y": "r"}, {"y": ["fraco"]})
         self.svc.files().update.assert_called_once_with(fileId="id-x", addParents="S", removeParents="Q", fields="id")
         self.assertEqual((t.ler("x")["status"], t.ler("y")["status"], t.ler("y")["aprovacao"]["comentario"]), ("aprovado", "rejeitado", "fraco"))
 
@@ -48,6 +58,38 @@ class TelegramTests(unittest.TestCase):
         self.aplicar({"x": "a"}); self.aplicar({"x": "a"}); self.aplicar({"y": "a"}, quatro=())
         self.assertEqual(self.svc.files().update.call_count, 1)
         self.assertEqual(t.ler("y")["status"], "rascunho")
+
+    def test_ajuste_tira_da_fila_e_vale_mais_que_o_toque(self):
+        t.gravar("x", {**t.ler("x"), "status": "aprovado"})
+        self.aplicar({"y": "a"}, {"x": ["cor"], "y": ["texto"]}, quatro=("y",), seis=("x",))
+        self.svc.files().update.assert_called_once_with(fileId="id-x", addParents="Q", removeParents="S", fields="id")
+        self.assertEqual([(t.ler(s)["status"], t.ler(s)["aprovacao"]["ajuste"]) for s in "xy"], [("rascunho", "cor"), ("rascunho", "texto")])
+        self.aplicar({"y": "a"})  # aprovar com ajuste pendente não vale
+        self.assertEqual(t.ler("y")["status"], "rascunho")
+
+    def test_botao_ajustar_pergunta_e_publicado_nao_ajusta(self):
+        self.aplicar({"x": "j"}, {"y": ["tarde"]}, quatro=("x",))
+        self.assertEqual(t.ler("x")["aprovacao"]["pergunta"], 50)
+        self.assertEqual(t.decisoes([texto("muda a cor", 50)], "7", t.enviados())[1], {"x": ["muda a cor"]})
+        self.assertNotIn("ajuste", t.ler("y")["aprovacao"])
+
+    def test_concluir_libera_reenvio_e_guarda_historico(self):
+        t.gravar("x", {**t.ler("x"), "aprovacao": {"mensagem": 10, "ajuste": "cor"}})
+        with mock.patch.object(ajustes, "RAIZ", t.RAIZ):
+            self.assertEqual(list(ajustes.pendentes()), ["x"])
+            ajustes.concluir("x")
+            self.assertEqual(ajustes.pendentes(), {})
+            self.assertRaises(SystemExit, ajustes.concluir, "y")
+        self.assertEqual(t.ler("x")["aprovacao"], {"pronto": True, "historico": ["cor"]})
+
+    def test_devolver_tira_da_fila_e_pede_nova_aprovacao(self):
+        t.gravar("x", {**t.ler("x"), "status": "aprovado"})
+        with mock.patch.object(aprovar_drive, "pastas", return_value=({"04": "Q", "06": "S"}, {"04": {}, "06": {"x": "id-x"}})):
+            self.assertRaises(SystemExit, aprovar_drive.devolver, self.svc, ["x", "y"])  # um inválido trava tudo
+            self.svc.files().update.assert_not_called()
+            aprovar_drive.devolver(self.svc, ["x"])
+        self.svc.files().update.assert_called_once_with(fileId="id-x", addParents="Q", removeParents="S", fields="id")
+        self.assertEqual((t.ler("x")["status"], "aprovacao" in t.ler("x")), ("rascunho", False))
 
     def test_erro_de_rede_nao_mostra_o_token(self):
         with mock.patch.object(t.requests, "post", side_effect=t.requests.ConnectionError("https://api.telegram.org/botsegredo/x")):
@@ -57,7 +99,7 @@ class TelegramTests(unittest.TestCase):
 
     def test_envia_so_rascunho_novo_do_estilo_post(self):
         base = {"tema": "T", "status": "rascunho", "template": "P1-P3", "slides": [1, 2]}
-        for s, extra in (("novo", {}), ("antigo", {"template": "T1-T4"}), ("recusado", {"status": "rejeitado"})):
+        for s, extra in (("novo", {}), ("refeito", {"aprovacao": {"pronto": True, "historico": ["cor"]}}), ("antigo", {"template": "T1-T4"}), ("recusado", {"status": "rejeitado"})):
             (t.RAIZ / s / "png").mkdir(parents=True)
             t.gravar(s, {**base, **extra})
         arq = {"slide-01.png": "1", "slide-02.png": "2", "metadata.json": "m"}
@@ -65,13 +107,17 @@ class TelegramTests(unittest.TestCase):
         class Leitor:
             def __init__(self, b, _): self.b = b
             def next_chunk(self): self.b.write(b'{"legenda": "L"}'); return None, True
-        falso = mock.MagicMock(return_value={"message_id": 5})
+        falso = mock.MagicMock(side_effect=lambda m, *a, **k: [{"message_id": 3}, {"message_id": 4}] if m == "sendMediaGroup" else {"message_id": 5})
+        sincronizar = mock.MagicMock()
         with mock.patch.object(t, "api", falso), mock.patch.dict(sys.modules, {
-                "upload_drive": mock.MagicMock(filhos=lambda *a: arq), "googleapiclient": mock.MagicMock(),
+                "upload_drive": mock.MagicMock(filhos=lambda *a: arq), "atualizar_cta_drive": mock.MagicMock(sincronizar=sincronizar), "googleapiclient": mock.MagicMock(),
                 "googleapiclient.http": mock.MagicMock(MediaIoBaseDownload=Leitor)}):
-            t.enviar(self.svc, {"04": {s: s for s in ("novo", "antigo", "recusado", "x")}, "06": {}})
-        self.assertEqual([c.args[0] for c in falso.call_args_list], ["sendMediaGroup", "sendMessage"])
-        self.assertEqual(t.ler("novo")["aprovacao"], {"mensagem": 5})
+            t.enviar(self.svc, {"04": {s: s for s in ("novo", "refeito", "antigo", "recusado", "x")}, "06": {}})
+        self.assertEqual([c.args[0] for c in falso.call_args_list], ["sendMediaGroup", "sendMessage"] * 2)
+        sincronizar.assert_called_once_with(self.svc, "refeito", "refeito")
+        self.assertIn("Versão 2", falso.call_args.kwargs["text"])
+        self.assertEqual(t.ler("novo")["aprovacao"], {"mensagem": 5, "fotos": [3, 4]})
+        self.assertEqual(t.ler("refeito")["aprovacao"]["historico"], ["cor"])
         self.assertNotIn("aprovacao", t.ler("antigo"))
 
 

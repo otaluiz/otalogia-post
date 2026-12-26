@@ -85,6 +85,8 @@ def gerar(json_path, tema, ordem_fila=None, hashtags=()):
     material = preparar_material(json_path, antigo)
     if material:
         meta["material_pdf"] = material
+    if antigo and "aprovacao" in antigo:
+        meta["aprovacao"] = antigo["aprovacao"]  # pedido de ajuste do Telegram em andamento
     if antigo and "dm" in antigo:
         meta["dm"] = antigo["dm"]  # gerar um arquivo não ativa entrega por DM
     destino.write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
