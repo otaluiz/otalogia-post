@@ -10,7 +10,7 @@
   "serie": "IA sem hype",
   "tema": "Teu site tem cara de IA?",
   "familia_cor": "ink-laranja",
-  "template": "P1-P2-P2-P2-P2-P2-P2-P3",
+  "template": "P1-P2-P2-P2-P2-P2-P2-P2-P2-P3",
   "formato": "1080x1440",
   "slides": [
     {
@@ -23,46 +23,58 @@
       "ordem": 2,
       "arquivo": "slide-02.png",
       "papel": "tensao",
-      "texto": "sem direção, a IA FAZ O SITE que já fez pra TODO MUNDO."
+      "texto": "sem direção, a IA REPETE o que mais viu no TREINO."
     },
     {
       "ordem": 3,
       "arquivo": "slide-03.png",
       "papel": "desenvolvimento",
-      "texto": "Roxo em degradê no fundo."
+      "texto": "Esta página levou 12 alertas."
     },
     {
       "ordem": 4,
       "arquivo": "slide-04.png",
       "papel": "desenvolvimento",
-      "texto": "A mesma letra de sempre."
+      "texto": "Dê uma skill pra IA."
     },
     {
       "ordem": 5,
       "arquivo": "slide-05.png",
       "papel": "desenvolvimento",
-      "texto": "Três cards iguais em fila."
+      "texto": "Refero: veja site real antes de criar."
     },
     {
       "ordem": 6,
       "arquivo": "slide-06.png",
       "papel": "desenvolvimento",
-      "texto": "Frase que serve pra qualquer site."
+      "texto": "DESIGN.md guarda a tua identidade."
     },
     {
       "ordem": 7,
       "arquivo": "slide-07.png",
       "papel": "desenvolvimento",
-      "texto": "\"Faz um site bonito\"."
+      "texto": "frontend-design planeja antes do código."
     },
     {
       "ordem": 8,
       "arquivo": "slide-08.png",
+      "papel": "desenvolvimento",
+      "texto": "Impeccable acha o que ficou genérico."
+    },
+    {
+      "ordem": 9,
+      "arquivo": "slide-09.png",
+      "papel": "desenvolvimento",
+      "texto": "O pedido que junta tudo."
+    },
+    {
+      "ordem": 10,
+      "arquivo": "slide-10.png",
       "papel": "cta",
-      "texto": "Quantos sinais o teu site tem?"
+      "texto": "Qual você testa primeiro?"
     }
   ],
-  "legenda": "Teu site tem cara de IA? Dá pra saber em poucos segundos.\n\n1. Roxo em degradê no fundo\n2. A mesma letra de sempre\n3. Três cards iguais em fila\n4. Frase que serve pra qualquer site\n5. Pedido vago, tipo \"faz um site bonito\"\n\nA IA monta rápido. A direção é sua: cor, fonte, referência e o que não pode aparecer.\n\nQuantos sinais o teu tem? Comenta de 0 a 5.\n\n#criacaodesites #webdesign #iaparadesign #vibecoding",
+  "legenda": "Teu site tem cara de IA? Sem direção, ela repete o que mais viu no treino. Estas 4 ferramentas ajudam a dar direção.\n\n1. Refero: referência de sites reais\nnpx skills add https://github.com/referodesign/refero_skill --skill refero-design\nOs guias da skill são abertos. A busca ao vivo pela IA pede plano pago.\n\n2. DESIGN.md: cor, fonte e regra da marca em um arquivo\nnpx @google/design.md lint DESIGN.md\nEsse comando confere o arquivo e avisa se faltar contraste.\n\n3. frontend-design: a skill da Anthropic pra criar\n/plugin install frontend-design@claude-plugins-official\n\n4. Impeccable: revisa e corrige o que ficou genérico\nnpx impeccable install\nDepois: /impeccable init e /impeccable critique\n\nOs comandos com / são do Claude Code. Os com npx pedem Node.js. Skill muda o que a IA faz no seu projeto, então confira a origem antes de instalar.\n\nQual você testa primeiro? Comenta 1, 2, 3 ou 4.\n\n#criacaodesites #webdesign #iaparadesign #vibecoding",
   "hashtags": [
     "#criacaodesites",
     "#webdesign",
@@ -72,12 +84,12 @@
   "handle": "@otalogia",
   "material_pdf": {
     "arquivo": "guia.pdf",
-    "titulo": "Site com IA, com a sua cara",
+    "titulo": "Site com IA, sem cara de IA",
     "categoria": "SITES",
     "marca": "otalogia",
     "template": "aidealab-azul-laranja-v1",
     "paginas": 8,
-    "fonte_sha256": "1b1a3b667218fdec1e431155e594697da7298f56ece809c16e6a3fee2fbc4f6a",
+    "fonte_sha256": "2cfa95e8681a2622b70ee40f602fe60db7e8de71c2e3ca2ff6cfeb8e1be4565c",
     "status": "rascunho",
     "revisao_visual": "pendente"
   }

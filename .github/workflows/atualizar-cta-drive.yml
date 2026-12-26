@@ -11,7 +11,7 @@ on:
         description: "só estas pastas, separadas por vírgula (junto com slides)"
         default: ""
       slides:
-        description: "números dos slides a trocar nelas, ex.: 1,8"
+        description: "números dos slides a trocar nelas, ex.: 1,8 (ou tudo, para a pasta inteira)"
         default: ""
 permissions:
   contents: read

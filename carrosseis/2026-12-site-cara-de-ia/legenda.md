@@ -1,13 +1,22 @@
-Teu site tem cara de IA? Dá pra saber em poucos segundos.
+Teu site tem cara de IA? Sem direção, ela repete o que mais viu no treino. Estas 4 ferramentas ajudam a dar direção.
 
-1. Roxo em degradê no fundo
-2. A mesma letra de sempre
-3. Três cards iguais em fila
-4. Frase que serve pra qualquer site
-5. Pedido vago, tipo "faz um site bonito"
+1. Refero: referência de sites reais
+npx skills add https://github.com/referodesign/refero_skill --skill refero-design
+Os guias da skill são abertos. A busca ao vivo pela IA pede plano pago.
 
-A IA monta rápido. A direção é sua: cor, fonte, referência e o que não pode aparecer.
+2. DESIGN.md: cor, fonte e regra da marca em um arquivo
+npx @google/design.md lint DESIGN.md
+Esse comando confere o arquivo e avisa se faltar contraste.
 
-Quantos sinais o teu tem? Comenta de 0 a 5.
+3. frontend-design: a skill da Anthropic pra criar
+/plugin install frontend-design@claude-plugins-official
+
+4. Impeccable: revisa e corrige o que ficou genérico
+npx impeccable install
+Depois: /impeccable init e /impeccable critique
+
+Os comandos com / são do Claude Code. Os com npx pedem Node.js. Skill muda o que a IA faz no seu projeto, então confira a origem antes de instalar.
+
+Qual você testa primeiro? Comenta 1, 2, 3 ou 4.
 
 #criacaodesites #webdesign #iaparadesign #vibecoding

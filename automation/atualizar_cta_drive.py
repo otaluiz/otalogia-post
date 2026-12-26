@@ -3,7 +3,8 @@ otalogia já enviados, com o render atual do repo. Procura a pasta pelo nome do 
 06-Aprovados-para-Postar (e nas subpastas dela) e sobe o PNG como nova revisão do mesmo arquivo (o histórico do
 Drive guarda a versão anterior). Roda no GitHub Actions (workflow atualizar-cta-drive.yml, secrets GOOGLE_DRIVE_*).
 
-Uso: python automation/atualizar_cta_drive.py [--dry-run] [--pastas a,b --slides 1,8]  (com --pastas, troca só esses slides nelas)
+Uso: python automation/atualizar_cta_drive.py [--dry-run] [--pastas a,b --slides 1,8]  (com --pastas, troca só esses slides nelas;
+     --slides tudo sincroniza a pasta inteira: PNGs, guia, metadata e legenda, criando o que faltar)
 """
 import json
 import sys
@@ -45,16 +46,21 @@ def main():
         if len(slides) > 3 and slides[2].get("template") == "T3" and not slides[2].get("imagem"):
             alvos.append("slide-03.png")
         if PASTAS:
-            alvos = [f"slide-{int(n):02d}.png" for n in SLIDES]
+            alvos = sorted(f.name for f in (d / "png").iterdir()) + ["legenda.md"] if SLIDES == ["tudo"] else [f"slide-{int(n):02d}.png" for n in SLIDES]
         no_drive = filhos(svc, pastas[d.name])
         for arq in alvos:
-            local, fid = d / "png" / arq, no_drive.get(arq)
-            if not local.exists() or not fid:
+            local, fid = d / arq if arq == "legenda.md" else d / "png" / arq, no_drive.get(arq)
+            if not local.exists() or not (fid or SLIDES == ["tudo"]):
                 print("pula:", d.name, arq, "(sem arquivo local ou no Drive)")
                 continue
-            print("atualiza:", d.name, arq)
-            if not DRY:
-                svc.files().update(fileId=fid, media_body=MediaFileUpload(str(local), mimetype="image/png")).execute()
+            print("atualiza:" if fid else "cria:", d.name, arq)
+            media = MediaFileUpload(str(local))  # tipo sai da extensão
+            if DRY:
+                pass
+            elif fid:
+                svc.files().update(fileId=fid, media_body=media).execute()
+            else:
+                svc.files().create(body={"name": arq, "parents": [pastas[d.name]]}, media_body=media).execute()
             feitos += 1
     print("total:", feitos)
 

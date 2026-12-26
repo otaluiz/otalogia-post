@@ -1,70 +1,77 @@
 {
  "marca": "otalogia",
  "categoria": "SITES",
- "titulo": "Site com IA, com a sua cara",
- "subtitulo": "Um roteiro pra dirigir a IA do primeiro pedido até a revisão final.",
+ "titulo": "Site com IA, sem cara de IA",
+ "subtitulo": "O passo a passo com Refero, DESIGN.md, frontend-design e Impeccable.",
  "fontes": [
   {
    "titulo": "Anthropic: prompting for frontend aesthetics",
    "url": "https://platform.claude.com/cookbook/coding-prompting-for-frontend-aesthetics"
   },
   {
-   "titulo": "Anthropic: improving frontend design through Skills",
-   "url": "https://claude.com/blog/improving-frontend-design-through-skills"
+   "titulo": "Refero: skill oficial",
+   "url": "https://github.com/referodesign/refero_skill"
   },
   {
-   "titulo": "W3C: requisitos de contraste (WCAG)",
-   "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html"
+   "titulo": "DESIGN.md: especificação",
+   "url": "https://github.com/google-labs-code/design.md"
+  },
+  {
+   "titulo": "Anthropic: frontend-design",
+   "url": "https://github.com/anthropics/skills/tree/main/skills/frontend-design"
+  },
+  {
+   "titulo": "Impeccable",
+   "url": "https://github.com/pbakaus/impeccable"
   }
  ],
  "paginas": [
   {
-   "titulo": "Antes de abrir a IA",
-   "texto": "Responda em uma folha. Sem isso, a ferramenta preenche o vazio sozinha.",
+   "titulo": "Referência com Refero",
+   "texto": "Escolha uma base e pegue um ou dois detalhes de outras.",
+   "codigo": "npx skills add \\\n  https://github.com/referodesign/refero_skill \\\n  --skill refero-design",
    "itens": [
-    "Quem vai abrir o site e de onde vem",
-    "A única ação que a página precisa gerar",
-    "Três palavras que descrevem a marca",
-    "Fotos, textos e provas que já existem"
-   ]
-  },
-  {
-   "titulo": "Monte a pasta de referência",
-   "texto": "Separe três sites e anote o que serve em cada um.",
-   "itens": [
-    "Um pela tipografia",
-    "Um pela organização da página",
-    "Um pelo jeito de mostrar imagem"
+    "Peça de 3 a 4 estilos ligados ao seu assunto",
+    "Anote o que cada um resolve: fonte, cor ou espaço",
+    "Sem plano pago, abra o site e leve prints ou links"
    ],
-   "dica": "Referência é ponto de partida. Não peça cópia de layout, texto ou marca de outra pessoa."
+   "dica": "Referência é ponto de partida. Não copie layout, texto ou marca de outra pessoa."
   },
   {
-   "titulo": "O pedido completo",
-   "texto": "Troque o que está entre colchetes e cole na ferramenta que você usa.",
-   "codigo": "Crie a página inicial de [marca], para [público].\nAção principal: [ação].\nCores: [hex 1] no fundo, [hex 2] só na ação.\nTítulo em [fonte], texto em [fonte].\nUse apenas os textos que enviei.\nEvite: degradê decorativo, ícones genéricos\ne blocos do mesmo tamanho.\nAntes do código, descreva o plano visual."
+   "titulo": "O seu DESIGN.md",
+   "texto": "Salve na raiz do projeto e troque os valores pelos da marca.",
+   "codigo": "---\nname: Sua Marca\ncolors:\n  primary: \"#14213D\"\n  accent: \"#B93A16\"\n  on-accent: \"#FFFFFF\"\ntypography:\n  h1:\n    fontFamily: Bricolage Grotesque\n    fontSize: 4rem\n  body-md:\n    fontFamily: Public Sans\n    fontSize: 1rem\ncomponents:\n  button-primary:\n    backgroundColor: \"{colors.accent}\"\n    textColor: \"{colors.on-accent}\"\n---\n\n## Overview\nFoto grande, texto curto.\n\n## Do's and Don'ts\n- Accent só no botão principal.\n- Sem degradê e sem cards iguais em fila.\n",
+   "dica": "Confira com: npx @google/design.md lint DESIGN.md"
   },
   {
-   "titulo": "Corrija uma coisa por vez",
-   "texto": "Pedido de ajuste curto evita que a página inteira mude.",
+   "titulo": "Criar com frontend-design",
+   "texto": "Instale no Claude Code e peça o plano antes da página.",
+   "codigo": "/plugin install frontend-design@claude-plugins-official\n\nLeia o DESIGN.md antes de tudo.\nCrie a página inicial de [marca].\nPúblico: [quem vai abrir].\nAção principal: [uma só].\nUse a skill frontend-design.\nMostre o plano e espere meu ok.",
+   "dica": "Se o plano servir pra qualquer empresa, peça outro antes de aprovar."
+  },
+  {
+   "titulo": "Revisar com Impeccable",
+   "texto": "Rode em uma seção por vez. O alvo menor rende um retorno melhor.",
+   "codigo": "npx impeccable install\n/impeccable init\n/impeccable critique the hero\n/impeccable audit the hero\n/impeccable polish the hero",
    "itens": [
-    "Aponte a seção pelo nome",
-    "Diga o problema: título disputa com a foto",
-    "Diga o resultado: título maior, foto menor",
-    "Guarde a versão boa antes do próximo ajuste"
+    "critique: avalia o design e diz o que corrigir primeiro",
+    "audit: acessibilidade, desempenho e telas menores",
+    "polish: acabamento antes de publicar"
    ]
   },
   {
-   "titulo": "Revisão antes de publicar",
-   "texto": "Faça no celular, com alguém que não participou.",
+   "titulo": "O teste desta edição",
+   "texto": "Uma página genérica, montada pra teste, recebeu 12 alertas do detector 4.13.21.",
+   "codigo": "npx impeccable detect index.html",
    "itens": [
-    "A pessoa entende o que é em uma olhada?",
-    "O texto tem contraste de pelo menos 4,5 para 1?",
-    "Botões, formulário e links funcionam?",
-    "Tudo que a página afirma é verdade?",
-    "A navegação funciona só com o teclado?"
-   ]
+    "Fonte Inter e paleta roxa em degradê",
+    "Texto com contraste de 2,1 e 2,5 para 1 (mínimo 4,5)",
+    "Título que pula do h1 para o h3",
+    "Brilho colorido e faixa lateral nos cards"
+   ],
+   "dica": "O detector aponta padrões. Se o alerta for uma escolha da marca, pode manter."
   }
  ],
- "como_usar": "Leia uma página por vez e aplique no seu projeto antes de passar pra próxima.",
- "nota_fontes": "Material editorial otalogia, dezembro de 2026. Exemplos ilustrativos. Confira as condições atuais de cada fonte antes de aplicar."
+ "como_usar": "Siga a ordem: referência, arquivo da marca, criação e revisão.",
+ "nota_fontes": "Material editorial otalogia, dezembro de 2026. Comandos e planos mudam. Confira cada fonte antes de instalar."
 }
