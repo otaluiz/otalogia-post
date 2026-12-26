@@ -65,7 +65,7 @@
   // visual do P2: foto em card (imagem) ou, sem card, pixel art, ASCII ou só tipografia (estilos)
   var VISUAIS = ['imagem', 'pixel', 'ascii', 'estilos'];
   var ESTILOS = ['gigante', 'contorno', 'quente', 'serifa'];
-  var CORES_PIXEL = { k: 'var(--ink)', q: 'var(--quente)', p: 'var(--papel)', b: 'var(--branco)', s: 'var(--papel-sombra)' };
+  var CORES_PIXEL = { k: 'var(--ink)', q: 'var(--quente)', p: 'var(--papel)', b: 'var(--branco)', s: 'var(--papel-sombra)', v: '#6d28d9', l: '#a78bfa' };
   function validarVisual(s, p, errors) {
     var tem = VISUAIS.filter(function (k) { return s[k] !== undefined; });
     if (s.template === 'P3') { if (tem.length > 1 || s.pixel || s.estilos) errors.push(p + 'P3 aceita imagem, ascii ou só texto'); }
@@ -75,7 +75,7 @@
       if (!Array.isArray(s.pixel) || !s.pixel.length) errors.push(p + 'pixel: lista de cenas');
       else s.pixel.forEach(function (c, k) {
         var g = c && c.grade;
-        if (!Array.isArray(g) || !g.length || g.some(function (l) { return typeof l !== 'string' || l.length !== g[0].length || /[^.kqpbs]/.test(l); })) errors.push(p + 'pixel ' + (k + 1) + ': grade com linhas do mesmo tamanho, usando só . k q p b s');
+        if (!Array.isArray(g) || !g.length || g.some(function (l) { return typeof l !== 'string' || l.length !== g[0].length || /[^.kqpbsvl]/.test(l); })) errors.push(p + 'pixel ' + (k + 1) + ': grade com linhas do mesmo tamanho, usando só . k q p b s v l');
       });
     }
     if (s.ascii !== undefined && (!Array.isArray(s.ascii) || !s.ascii.length || s.ascii.some(function (l) { return typeof l !== 'string' || /[^\x20-\x7e]/.test(l.replace(/[À-ÿ]/g, '')); }))) errors.push(p + 'ascii: lista de linhas, só caracteres de teclado');

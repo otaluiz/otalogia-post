@@ -201,6 +201,7 @@
     },
     "NEGOCIOS": {
       "palavra": "NEGOCIOS",
+      "fora_do_foco": "Só para posts antigos. Não criar conteúdo novo aqui: ver TEMAS.md",
       "assuntos": [
         "vendas",
         "clientes",

@@ -2,9 +2,10 @@
 """Pré-checagem editorial de temas e PDFs por categoria, antes da criação.
 
 Uso:
-  python automation/avaliar_categorias.py --titulo "Lead que esfriou" --categoria ATENDIMENTO
+  python automation/avaliar_categorias.py --titulo "Agente de IA no WhatsApp" --categoria ATENDIMENTO
   python automation/avaliar_categorias.py --titulo "Uma ideia para post" --categoria CONTEUDO --json
 
+Sai com código 2 e acao FORA_DO_FOCO quando o assunto é barrado pelo TEMAS.md.
 Não gera PDF e não modifica a fila. A decisão final sobre semântica é humana.
 """
 from __future__ import annotations
@@ -16,6 +17,10 @@ ROOT = next(p for p in HERE.parents if (p / "iscas" / "categorias.json").exists(
 CONFIG = ROOT / "iscas" / "categorias.json"
 STOP = {"de","da","do","dos","das","um","uma","que","para","por","sem","com","na","no",
         "em","os","as","seu","sua","como","mais","isso","voce","ate","aos","pela"}
+
+# Assuntos barrados pelo TEMAS.md. Radical do título sem acento.
+FORA=re.compile(r"\b(margem|margens|markup|precific\w*|lucr\w*|descont\w*|impost\w*|estoque\w*|fluxo de caixa|faturament\w*|"
+                r"fornecedor\w*|empreend\w*|renda extra|investiment\w*|black friday|contratar funcionari\w*|capital de giro)\b")
 
 def norm(x: str) -> str:
     return "".join(c for c in unicodedata.normalize("NFKD", x.lower())
@@ -86,6 +91,7 @@ def decide(title,category,post_id="",minimum=.57):
     cat=category.upper()
     if cat not in cats: raise ValueError("Categoria não cadastrada: "+cat)
     selected=cats[cat]
+    barrado=FORA.search(norm(title))
     near=sorted([
       dict(**post,similaridade=score(title,post["tema"]))
       for post in all_posts() if not post_id or post["id"]!=post_id
@@ -95,7 +101,9 @@ def decide(title,category,post_id="",minimum=.57):
     duplicates=[x for x in near if x["similaridade"]>=minimum]
     guides=selected.get("guias",[])
     approved=[x for x in guides if x.get("status") in {"aprovado","publicado"}]
-    if duplicates:
+    if barrado or selected.get("fora_do_foco"):
+        action="FORA_DO_FOCO"
+    elif duplicates:
         action="REVISAR_POST_REPETIDO"
     elif approved:
         action="REUTILIZAR_GUIAS_DA_CATEGORIA"
@@ -104,6 +112,7 @@ def decide(title,category,post_id="",minimum=.57):
     else:
         action="PESQUISAR_NOVO_GUIA_APENAS_SE_NECESSARIO"
     return {"categoria":cat,"palavra":selected["palavra"],"acao":action,
+            **({"motivo":f"Não crie este post. Troque o tema (TEMAS.md): {barrado.group() if barrado else 'categoria '+cat}"} if action=="FORA_DO_FOCO" else {}),
             "posts_semelhantes":near[:7],"posts_possivelmente_duplicados":duplicates[:5],
             "guias_existentes":guides,
             "regra":"Não criar automaticamente; comparação semântica e pesquisa editorial obrigatórias."}
@@ -117,3 +126,4 @@ if __name__=="__main__":
     args=ap.parse_args()
     report=decide(args.titulo,args.categoria,args.post_id)
     print(json.dumps(report,ensure_ascii=False,indent=2))
+    if report["acao"]=="FORA_DO_FOCO": raise SystemExit(2)

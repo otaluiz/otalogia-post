@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Desenha um objeto 3D em caracteres, para o campo `ascii` do estilo post (P2/P3).
 
-Uso: python ascii3d.py balao|aviao|moeda|etiqueta|barras|lupa [colunas]   -> imprime a lista JSON de linhas ([trecho] sai em laranja)
+Uso: python ascii3d.py balao|aviao|moeda|etiqueta|barras|lupa|site [colunas]   -> imprime a lista JSON de linhas ([trecho] sai em laranja)
 """
 import json
 import sys
@@ -90,7 +90,14 @@ def lupa(p):
     return np.minimum(aro, segmento(p, V(0, -.6, 0), V(0, -1.5, 0), .2)), np.maximum(r - .72, np.abs(q[..., 2]) - .04)
 
 
-OBJETOS = {"balao": balao, "aviao": aviao, "moeda": moeda, "etiqueta": etiqueta, "barras": barras, "lupa": lupa}
+def site(p):
+    p = gira(p, .2, -.5, .04)
+    faixas = ((-.3, .78, .78, .07), (-.62, .28, .44, .14), (.42, .28, .5, .3), (-.62, -.12, .44, .1), (0, -.62, 1.06, .16))
+    blocos = [caixa(p - V(x, y, .14), V(c, h, .08), .03) for x, y, c, h in faixas]
+    return caixa(p, V(1.25, 1., .12), .08), np.min(blocos, 0)
+
+
+OBJETOS = {"site": site, "balao": balao, "aviao": aviao, "moeda": moeda, "etiqueta": etiqueta, "barras": barras, "lupa": lupa}
 
 
 def desenhar(nome, colunas=56, aspecto=1 / .6, ss=3):

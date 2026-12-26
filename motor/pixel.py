@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Tela de pixel art para o campo `pixel` do estilo post. Desenhe com retângulos e formas prontas e use out() como `grade`.
 
-Cores: k ink, q laranja, p papel, b branco, s marrom. No fundo ink o k some; no fundo quente o q some.
+Cores: k ink, q laranja, p papel, b branco, s marrom, v roxo, l lilás. No fundo ink o k some; no fundo quente o q some.
 Tamanhos que ocupam bem o slide: duas cenas de 44x46 lado a lado, ou uma cena de 92x46.
 """
 

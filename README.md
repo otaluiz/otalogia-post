@@ -2,6 +2,8 @@
 
 Marca otalogia: design system (`design-system/`), carrosséis (`carrosseis/`) e roteiro (`roteiro-carrosseis.md`).
 
+**Temas: `TEMAS.md`.** Só tecnologia, com IA e marketing com IA no centro. Nada de negócios.
+
 ## Motor de carrossel
 
 O motor genérico (`carrossel-engine`) vem copiado em `motor/` (sem submódulo, para a rotina na nuvem clonar um repositório só); a marca entra como tema em `design-system/tema/`.

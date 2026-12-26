@@ -3,6 +3,9 @@ Rotina diária automática (sem supervisão humana). Cliente: otalogia (Instagra
 Gere 1 carrossel novo do otalogia por rodada, do início ao fim, no template do
 design system (motor `motor/` + tema `design-system/tema/`).
 
+Foco obrigatório: leia `TEMAS.md`. Só tecnologia (IA, marketing com IA, design, web design, site, edição de vídeo, sistemas).
+Nada de negócios, preço, vendas ou gestão, mesmo que o roteiro ou o backlog peça: troque o tema.
+
 Backlog (decida sozinho, não pergunte):
 - Conte as pastas em `C:\Users\luizr\Meu Drive (aidealabbr@gmail.com)\Clientes\otalogia\04-Carrosseis`
   cujo `metadata.json` tem `"status": "rascunho"`. Se forem 6 ou mais, NÃO gere nada:

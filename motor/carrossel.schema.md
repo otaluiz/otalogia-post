@@ -159,6 +159,6 @@ Cada `P2` leva **exatamente um** visual. Alterne entre eles para o carrossel nã
 | Visual | O que é |
 |---|---|
 | `imagem` | foto em card com fita |
-| `pixel` | lista de cenas `{ "grade": [...], "rotulo": "SEM", "legenda": "..." }`, lado a lado. A `grade` é uma lista de linhas do mesmo tamanho: `.` vazio, `k` ink, `q` laranja, `p` papel, `b` branco, `s` marrom. `legenda` em lista distribui os textos em colunas |
-| `ascii` | lista de linhas em fonte mono, só caracteres de teclado e acentos; `[trecho]` sai em laranja. Encolhe até caber. Desenho 3D pronto: `python ascii3d.py balao\|aviao\|moeda\|etiqueta\|barras\|lupa`. Vale também no P3, com `fundo` |
+| `pixel` | lista de cenas `{ "grade": [...], "rotulo": "SEM", "legenda": "..." }`, lado a lado. A `grade` é uma lista de linhas do mesmo tamanho: `.` vazio, `k` ink, `q` laranja, `p` papel, `b` branco, `s` marrom, `v` roxo e `l` lilás (só quando o assunto é a própria cor). `legenda` em lista distribui os textos em colunas |
+| `ascii` | lista de linhas em fonte mono, só caracteres de teclado e acentos; `[trecho]` sai em laranja. Encolhe até caber. Desenho 3D pronto: `python ascii3d.py balao\|aviao\|moeda\|etiqueta\|barras\|lupa\|site`. Vale também no P3, com `fundo` |
 | `estilos` | slide só de texto: um estilo por linha do `display` (`gigante`, `contorno`, `quente`, `serifa`) |

@@ -16,6 +16,8 @@ Custo por seguidor no anúncio: medir na semana 3 com R$ 20 por dia, sem chutar 
 
 ## Posicionamento (o que faz alguém seguir)
 
+> Atualizado em 26/12/2026: os temas agora são só de tecnologia, com IA e marketing com IA no centro. Vale o `TEMAS.md`; o texto abaixo é histórico.
+
 **Engenheiro que mostra, sem guru, como o pequeno negócio para de perder cliente: site, automação e IA com critério.**
 
 Público: dono de pequeno negócio local (serviço, comércio, clínica, restaurante) que vive no WhatsApp e no caderno. O público secundário são os profissionais criativos e de tecnologia, que compartilham e dão alcance, mas não compram.

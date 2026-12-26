@@ -2,6 +2,8 @@
 
 Roda toda segunda às 8h (BRT) numa sessão nova na nuvem. No domingo, o workflow `instagram-pesquisa` já coletou dados novos no Apify e gravou em `pesquisa/instagram/dados/` na main.
 
+**Foco obrigatório: `TEMAS.md`.** Só tecnologia: IA, marketing com IA, design, web design, criação de site, edição de vídeo e sistemas. Nada de negócios, preço, vendas ou gestão. Ele vale mais que o posicionamento e as séries da `campanha-10k.md`. Rode `python automation/avaliar_categorias.py` em cada tema de carrossel e Reel; `FORA_DO_FOCO` significa trocar o tema.
+
 ## Passos
 
 0. **Já existe?** Se `roteiros/AAAA-MM-DD-semana.md` desta segunda já estiver na main (feito à mão antes), não refaça: termine dizendo que o roteiro já existe.
@@ -10,7 +12,7 @@ Roda toda segunda às 8h (BRT) numa sessão nova na nuvem. No domingo, o workflo
    - `pesquisa/instagram/campanha-10k.md`: meta, fase do mês, cadência, alavancas, KPIs.
    - `roteiro-carrosseis.md`: regras de produção, carrosséis já produzidos e backlog (não repetir tema).
    - O roteiro mais recente em `roteiros/`, para dar continuidade e não repetir gancho.
-3. **Varredura do nicho** com as skills de https://github.com/sergebulaev/instagram-skills (clone no scratchpad): `ig-audience-insights` sobre os JSON (perfil @otalogia: seguidores e posts da semana com curtidas, comentários e views; hashtags: ranking de engajamento, formato e formato do gancho) e `ig-hook-extractor` nos 3 posts do nicho que mais engajaram. Complete com WebSearch (2 a 3 buscas): tendências e assuntos da semana em sites, automação, IA e Instagram para pequenos negócios no Brasil, mais datas sazonais dos próximos 14 dias. Não invente números: se a amostra for fraca, diga que é fraca.
+3. **Varredura do nicho** com as skills de https://github.com/sergebulaev/instagram-skills (clone no scratchpad): `ig-audience-insights` sobre os JSON (perfil @otalogia: seguidores e posts da semana com curtidas, comentários e views; hashtags: ranking de engajamento, formato e formato do gancho) e `ig-hook-extractor` nos 3 posts do nicho que mais engajaram. Complete com WebSearch (2 a 3 buscas): tendências e assuntos da semana em IA, marketing com IA, web design, criação de site e edição de vídeo no Brasil, mais datas sazonais dos próximos 14 dias. Não invente números: se a amostra for fraca, diga que é fraca.
 4. **Escreva o roteiro da semana** com `ig-content-planner`, `ig-carousel-planner` e `ig-caption-writer`, seguindo a cadência da fase atual da campanha:
    - **Carrosséis (qua, sex, sáb):** priorize a fila pronta do `roteiro-carrosseis.md` (status aprovado ou rascunho, ainda não publicados) e encaixe tema novo quando a tendência da semana pedir. Para tema novo: série, hook de até 10 palavras, texto slide a slide, pilar, palavra do CTA e legenda (primeiros 125 caracteres com o gancho), além de 3 a 5 hashtags. Coloque os carrosséis da semana no topo de "Próximos" no `roteiro-carrosseis.md`, na ordem de publicação. A rotina diária de carrossel produz primeiro o que estiver no roteiro da semana, usando a copy escrita aqui.
    - **Reels (quantidade da fase):** gancho em texto na tela (0 a 2 s), roteiro marcado por segundo (fala + o que aparece), duração alvo, texto na tela, legenda, hashtags e se vai como Trial Reel.

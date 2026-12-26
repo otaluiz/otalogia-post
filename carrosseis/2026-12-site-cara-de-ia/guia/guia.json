@@ -1,0 +1,70 @@
+{
+ "marca": "otalogia",
+ "categoria": "SITES",
+ "titulo": "Site com IA, com a sua cara",
+ "subtitulo": "Um roteiro pra dirigir a IA do primeiro pedido até a revisão final.",
+ "fontes": [
+  {
+   "titulo": "Anthropic: prompting for frontend aesthetics",
+   "url": "https://platform.claude.com/cookbook/coding-prompting-for-frontend-aesthetics"
+  },
+  {
+   "titulo": "Anthropic: improving frontend design through Skills",
+   "url": "https://claude.com/blog/improving-frontend-design-through-skills"
+  },
+  {
+   "titulo": "W3C: requisitos de contraste (WCAG)",
+   "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html"
+  }
+ ],
+ "paginas": [
+  {
+   "titulo": "Antes de abrir a IA",
+   "texto": "Responda em uma folha. Sem isso, a ferramenta preenche o vazio sozinha.",
+   "itens": [
+    "Quem vai abrir o site e de onde vem",
+    "A única ação que a página precisa gerar",
+    "Três palavras que descrevem a marca",
+    "Fotos, textos e provas que já existem"
+   ]
+  },
+  {
+   "titulo": "Monte a pasta de referência",
+   "texto": "Separe três sites e anote o que serve em cada um.",
+   "itens": [
+    "Um pela tipografia",
+    "Um pela organização da página",
+    "Um pelo jeito de mostrar imagem"
+   ],
+   "dica": "Referência é ponto de partida. Não peça cópia de layout, texto ou marca de outra pessoa."
+  },
+  {
+   "titulo": "O pedido completo",
+   "texto": "Troque o que está entre colchetes e cole na ferramenta que você usa.",
+   "codigo": "Crie a página inicial de [marca], para [público].\nAção principal: [ação].\nCores: [hex 1] no fundo, [hex 2] só na ação.\nTítulo em [fonte], texto em [fonte].\nUse apenas os textos que enviei.\nEvite: degradê decorativo, ícones genéricos\ne blocos do mesmo tamanho.\nAntes do código, descreva o plano visual."
+  },
+  {
+   "titulo": "Corrija uma coisa por vez",
+   "texto": "Pedido de ajuste curto evita que a página inteira mude.",
+   "itens": [
+    "Aponte a seção pelo nome",
+    "Diga o problema: título disputa com a foto",
+    "Diga o resultado: título maior, foto menor",
+    "Guarde a versão boa antes do próximo ajuste"
+   ]
+  },
+  {
+   "titulo": "Revisão antes de publicar",
+   "texto": "Faça no celular, com alguém que não participou.",
+   "itens": [
+    "A pessoa entende o que é em uma olhada?",
+    "O texto tem contraste de pelo menos 4,5 para 1?",
+    "Botões, formulário e links funcionam?",
+    "Tudo que a página afirma é verdade?",
+    "A navegação funciona só com o teclado?"
+   ]
+  }
+ ],
+ "como_usar": "Leia uma página por vez e aplique no seu projeto antes de passar pra próxima.",
+ "nota_fontes": "Material editorial otalogia, dezembro de 2026. Exemplos ilustrativos. Confira as condições atuais de cada fonte antes de aplicar."
+}

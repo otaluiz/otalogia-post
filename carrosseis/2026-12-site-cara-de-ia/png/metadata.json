@@ -1,0 +1,84 @@
+{
+  "carousel_id": "2026-12-site-cara-de-ia",
+  "cliente": "otalogia",
+  "data_criacao": "2026-12-26",
+  "status": "rascunho",
+  "postado": false,
+  "postado_em": null,
+  "post_id": null,
+  "ordem_fila": 5,
+  "serie": "IA sem hype",
+  "tema": "Teu site tem cara de IA?",
+  "familia_cor": "ink-laranja",
+  "template": "P1-P2-P2-P2-P2-P2-P2-P3",
+  "formato": "1080x1440",
+  "slides": [
+    {
+      "ordem": 1,
+      "arquivo": "slide-01.png",
+      "papel": "hook",
+      "texto": "Teu site tem cara de IA?"
+    },
+    {
+      "ordem": 2,
+      "arquivo": "slide-02.png",
+      "papel": "tensao",
+      "texto": "sem direção, a IA FAZ O SITE que já fez pra TODO MUNDO."
+    },
+    {
+      "ordem": 3,
+      "arquivo": "slide-03.png",
+      "papel": "desenvolvimento",
+      "texto": "Roxo em degradê no fundo."
+    },
+    {
+      "ordem": 4,
+      "arquivo": "slide-04.png",
+      "papel": "desenvolvimento",
+      "texto": "A mesma letra de sempre."
+    },
+    {
+      "ordem": 5,
+      "arquivo": "slide-05.png",
+      "papel": "desenvolvimento",
+      "texto": "Três cards iguais em fila."
+    },
+    {
+      "ordem": 6,
+      "arquivo": "slide-06.png",
+      "papel": "desenvolvimento",
+      "texto": "Frase que serve pra qualquer site."
+    },
+    {
+      "ordem": 7,
+      "arquivo": "slide-07.png",
+      "papel": "desenvolvimento",
+      "texto": "\"Faz um site bonito\"."
+    },
+    {
+      "ordem": 8,
+      "arquivo": "slide-08.png",
+      "papel": "cta",
+      "texto": "Quantos sinais o teu site tem?"
+    }
+  ],
+  "legenda": "Teu site tem cara de IA? Dá pra saber em poucos segundos.\n\n1. Roxo em degradê no fundo\n2. A mesma letra de sempre\n3. Três cards iguais em fila\n4. Frase que serve pra qualquer site\n5. Pedido vago, tipo \"faz um site bonito\"\n\nA IA monta rápido. A direção é sua: cor, fonte, referência e o que não pode aparecer.\n\nQuantos sinais o teu tem? Comenta de 0 a 5.\n\n#criacaodesites #webdesign #iaparadesign #vibecoding",
+  "hashtags": [
+    "#criacaodesites",
+    "#webdesign",
+    "#iaparadesign",
+    "#vibecoding"
+  ],
+  "handle": "@otalogia",
+  "material_pdf": {
+    "arquivo": "guia.pdf",
+    "titulo": "Site com IA, com a sua cara",
+    "categoria": "SITES",
+    "marca": "otalogia",
+    "template": "aidealab-azul-laranja-v1",
+    "paginas": 8,
+    "fonte_sha256": "1b1a3b667218fdec1e431155e594697da7298f56ece809c16e6a3fee2fbc4f6a",
+    "status": "rascunho",
+    "revisao_visual": "pendente"
+  }
+}
