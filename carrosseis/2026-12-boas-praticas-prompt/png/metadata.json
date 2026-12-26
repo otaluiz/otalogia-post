@@ -80,5 +80,18 @@
     "fonte_sha256": "85fea819ed1c67cc556e937a6f59c6aa9b0ee6aae0cfffc6ccd82313adf17dba",
     "status": "rascunho",
     "revisao_visual": "pendente"
+  },
+  "aprovacao": {
+    "mensagem": 22,
+    "fotos": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ]
   }
 }
