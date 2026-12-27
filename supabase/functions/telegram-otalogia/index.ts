@@ -54,6 +54,23 @@ async function sha256(t: string): Promise<string> {
 const banco = (caminho: string, init: RequestInit = {}) =>
   fetch(`${REST}/otalogia_telegram_${caminho}`, { ...init, headers: { ...CAB, ...(init.headers ?? {}) } });
 
+/** Aciona o telegram-aprovacao.yml na hora. Sem OTALOGIA_GITHUB_TOKEN, fica para o agendamento do GitHub, que atrasa. */
+async function acionar(): Promise<void> {
+  const token = Deno.env.get("OTALOGIA_GITHUB_TOKEN");
+  if (!token) return;
+  try {
+    const r = await fetch("https://api.github.com/repos/otaluiz/otalogia-post/actions/workflows/telegram-aprovacao.yml/dispatches", {
+      method: "POST",
+      headers: { Authorization: `Bearer ${token.trim()}`, Accept: "application/vnd.github+json", "User-Agent": "otalogia-bot" },
+      body: JSON.stringify({ ref: "main" }),
+      signal: AbortSignal.timeout(8000),
+    });
+    if (!r.ok) console.error("github", r.status);
+  } catch (e) {
+    console.error("github", (e as Error).name); // o pedido já está salvo; o agendamento processa depois
+  }
+}
+
 /** Pedidos do GitHub Actions: configurar o chat, listar e apagar o que já foi processado. */
 // deno-lint-ignore no-explicit-any
 async function robo(p: any): Promise<Response> {
@@ -90,6 +107,7 @@ export async function tratar(req: Request): Promise<Response> {
     body: JSON.stringify({ update_id: u.update_id, dados: u }),
   });
   if (!g.ok) return new Response("grava", { status: 500 }); // o Telegram tenta de novo
+  if (!String(u.callback_query?.data ?? "").startsWith("j:")) await acionar(); // Ajustar só explica, não há o que processar
   const resp = responder(u);
   return resp ? Response.json(resp) : new Response("ok");
 }
