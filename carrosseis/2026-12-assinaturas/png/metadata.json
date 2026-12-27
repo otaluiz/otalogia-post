@@ -82,7 +82,17 @@
     "revisao_visual": "pendente"
   },
   "aprovacao": {
-    "pronto": true,
+    "mensagem": 127,
+    "fotos": [
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126
+    ],
     "historico": [
       "Tirar a arte do Higgsfield, deixar só as ilustrações, e tratar a foto da capa.",
       "Teocar tema"
