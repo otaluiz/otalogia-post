@@ -1,71 +1,73 @@
 {
  "marca": "otalogia",
- "categoria": "NEGOCIOS",
- "titulo": "Faxina de assinaturas",
- "subtitulo": "Um controle simples pra saber o que renova, quem usa e quando cortar.",
+ "categoria": "EDICAO",
+ "titulo": "Legenda sem erro",
+ "subtitulo": "Do microfone à última conferência: um jeito de revisar a legenda que a IA escreveu.",
  "fontes": [
   {
-   "titulo": "Google Play: cancelar, pausar ou mudar assinatura",
-   "url": "https://support.google.com/googleplay/answer/7018481?hl=pt-BR&co=GENIE.Platform%3DAndroid"
+   "titulo": "YouTube: usar legendas automáticas",
+   "url": "https://support.google.com/youtube/answer/6373554?hl=pt-BR"
   },
   {
-   "titulo": "Apple: cancelar uma assinatura",
-   "url": "https://support.apple.com/en-us/118428"
+   "titulo": "CapCut: corrigir legendas automáticas",
+   "url": "https://www.capcut.com/help/auto-captions-in-capcut"
   },
   {
-   "titulo": "Ministério da Justiça: arrependimento em compras on-line",
-   "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/consumidor-tem-direito-ao-arrependimento-em-compras-on-line"
+   "titulo": "Netflix: guia de legendas em português do Brasil",
+   "url": "https://backlothelp.netflix.com/hc/en-us/articles/215600497-Portuguese-Brazil-Timed-Text-Style-Guide"
   }
  ],
  "paginas": [
   {
-   "titulo": "Onde elas se escondem",
-   "texto": "A fatura do cartão mostra parte da história. Procure também nestes lugares.",
+   "titulo": "Grave pra ser entendido",
+   "texto": "Boa parte da correção se evita na gravação. O YouTube cita sotaque, ruído de fundo e falas sobrepostas entre as causas de erro.",
    "itens": [
-    "E-mail: busque por recibo, renovação e invoice",
-    "Assinaturas da Google Play e da App Store",
-    "Cartão pessoal de sócio e funcionário",
-    "Pix automático e débito em conta",
-    "Plano anual, que só aparece uma vez por ano"
+    "Desligue ventilador e música antes de gravar",
+    "Deixe o microfone perto da boca",
+    "Espere a outra pessoa terminar de falar",
+    "Diga nomes difíceis devagar",
+    "Coloque a trilha só depois de gerar a legenda"
    ]
   },
   {
-   "titulo": "A planilha de uma linha",
-   "texto": "Uma linha por ferramenta. Plano anual entra dividido por 12.",
+   "titulo": "Sua lista de palavras",
+   "texto": "Os mesmos termos costumam dar problema em todo vídeo. Guarde a grafia certa numa nota e compare com a legenda.",
    "itens": [
-    "Ferramenta: agenda, arte, backup",
-    "Dono: quem usa e responde por ela",
-    "Valor por mês: 59,00, 39,00, 24,90",
-    "Renovação: dia do mês ou data anual"
+    "Nome da marca e o seu",
+    "Nomes de clientes e produtos",
+    "Ferramentas: CapCut, ChatGPT, Edits",
+    "Palavras em inglês que você usa",
+    "Siglas e termos da sua área"
    ],
-   "dica": "Linha sem dono é a primeira candidata ao corte."
+   "dica": "Achou um erro novo? Coloque na lista na hora."
   },
   {
-   "titulo": "Cancele no lugar certo",
-   "texto": "Google e Apple avisam: desinstalar o aplicativo não cancela a assinatura. O cancelamento é feito onde ela foi comprada.",
+   "titulo": "Pedido pronto pra revisar",
+   "texto": "Cole a transcrição junto com a sua lista. A IA não ouviu o vídeo, então ela só levanta suspeitas. Quem confirma é você, com o áudio.",
+   "codigo": "Revise esta transcrição de vídeo.\nPalavras certas: [sua lista].\nNão reescreva e não corrija nada.\nFaça uma tabela com: trecho,\npor que parece errado, sugestão.\nMarque todo nome, número e data.\n\nTranscrição: [cole aqui]"
+  },
+  {
+   "titulo": "Onde corrigir",
+   "texto": "Os nomes dos menus podem mudar com a versão do aplicativo.",
    "itens": [
-    "Google Play: Pagamentos e assinaturas",
-    "iPhone: Ajustes, seu nome, Assinaturas",
-    "Direto no site: área de cobrança da conta",
-    "Guarde o comprovante do cancelamento"
+    "YouTube Studio: abra Legendas, escolha o vídeo e edite a faixa automática",
+    "CapCut no computador: clique duas vezes no bloco de legenda da linha do tempo",
+    "CapCut no celular: toque na legenda e abra a edição de legendas",
+    "Corrija antes de exportar: depois, o texto já faz parte da imagem"
    ]
   },
   {
-   "titulo": "Renovou sem querer?",
-   "texto": "Escreva pro suporte no mesmo dia e peça o estorno por escrito.\n\nO Código de Defesa do Consumidor prevê sete dias de arrependimento em contratação on-line. Pra compra feita pela empresa, a regra pode mudar: confira o contrato e, se precisar, o Procon.",
-   "codigo": "Olá. A assinatura renovou em [data].\nNão uso o serviço e peço o cancelamento\ne o estorno do valor.\nPodem confirmar por aqui, com protocolo?"
-  },
-  {
-   "titulo": "Regra pra próxima compra",
-   "texto": "Cortar uma vez ajuda pouco se a lista cresce de novo.",
+   "titulo": "A conferência final",
+   "texto": "Assista ao vídeo exportado, no celular, em duas passadas.",
    "itens": [
-    "Toda ferramenta nova tem um dono",
-    "Teste grátis só com lembrete criado",
-    "Comece no mensal e mude pro anual depois de três meses de uso",
-    "Revise a planilha a cada três meses"
+    "Sem som: dá pra entender tudo?",
+    "Com som: o texto entra junto com a voz?",
+    "Nome, preço e data estão certos?",
+    "Alguma frase foi cortada no meio da ideia?",
+    "O texto está longe dos botões e do nome do perfil?"
    ]
   }
  ],
- "como_usar": "Leia uma página por vez e aplique no seu negócio antes de passar pra próxima.",
+ "como_usar": "Monte sua lista de palavras hoje e use as outras páginas no próximo vídeo.",
  "nota_fontes": "Material editorial otalogia, dezembro de 2026. Exemplos ilustrativos. Confira as condições atuais de cada fonte antes de aplicar."
 }

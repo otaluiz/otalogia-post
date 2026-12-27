@@ -1,14 +1,15 @@
-R$ 39 por mês são R$ 468 por ano. E quase nunca é uma assinatura só.
+A IA legendou teu vídeo. Você leu?
 
-Abre as três últimas faturas e faz assim:
-1. Marca tudo que se repete
-2. Vê se usou nos últimos 30 dias
-3. Junta as que fazem a mesma coisa
-4. Baixa seus dados e cancela
-5. Põe lembrete em todo teste grátis
+Ela escreve o que ouviu, e "sessão" e "seção" têm o mesmo som. Antes de publicar, confere:
+1. Áudio com ruído ou duas vozes juntas: revise com mais calma
+2. Nome, preço e data primeiro
+3. Peça pra IA marcar o que está estranho, sem reescrever
+4. Uma ideia por tela
+5. Assista sem som, no celular
 
-Os valores do carrossel são exemplo. Os seus estão na fatura.
+O pedido pronto:
+"Liste nomes, números e palavras que não combinam com a frase. Não mude o texto."
 
-Achou quantas sobrando? Comenta só o número.
+Qual foi a pior troca que a IA já fez na tua legenda? Comenta aqui.
 
-#ferramentasdeia #inteligenciaartificial #tecnologia #produtividade
+#inteligenciaartificial #edicaodevideo #reels #criacaodeconteudo
