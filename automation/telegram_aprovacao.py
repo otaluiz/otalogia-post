@@ -22,6 +22,7 @@ from pathlib import Path
 import requests
 
 RAIZ = Path("carrosseis")
+FUNCAO = "https://jrfjjpxjkpvuvvycyryj.supabase.co/functions/v1/telegram-otalogia"
 OFFSET = Path(os.environ.get("RUNNER_TEMP", "/tmp")) / "telegram_offset"
 QUATRO, SEIS = "Clientes/otalogia/04-Carrosseis", "Clientes/otalogia/06-Aprovados-para-Postar"
 
@@ -43,23 +44,26 @@ def api(metodo, arquivos=None, **dados):
     return r["result"]
 
 
-def banco(verbo, tabela, corpo=None, **filtros):
-    chave = os.environ["SUPABASE_SERVICE_ROLE_KEY"]
+def segredo():
+    return hashlib.sha256(("otalogia-webhook:" + os.environ["TELEGRAM_BOT_TOKEN"]).encode()).hexdigest()
+
+
+def funcao(acao, **dados):
     try:
-        r = requests.request(verbo, f"{os.environ['NEXT_PUBLIC_SUPABASE_URL'].rstrip('/')}/rest/v1/otalogia_telegram_{tabela}", params=filtros, json=corpo,
-                             headers={"apikey": chave, "Authorization": f"Bearer {chave}", "Prefer": "resolution=merge-duplicates"}, timeout=30)
+        r = requests.post(FUNCAO, json={"acao": acao, **dados}, headers={"x-otalogia-segredo": segredo()}, timeout=30)
+        if r.status_code == 401:
+            # trocou o token do bot: grave este hash em otalogia_telegram_config.segredo_hash (não é o segredo, pode aparecer no log)
+            raise RuntimeError("função recusou; hash esperado: " + hashlib.sha256(segredo().encode()).hexdigest())
         r.raise_for_status()
-        return r.json() if verbo == "GET" else None
+        return r.json() if acao == "listar" else None
     except (requests.RequestException, ValueError) as e:
-        raise RuntimeError(f"Supabase {verbo} {tabela}: {type(e).__name__}") from None
+        raise RuntimeError(f"função {acao}: {type(e).__name__}") from None
 
 
 def ligar(chat):
-    """Aponta o bot para a função do Supabase. O segredo sai do token, então trocar o token já troca o segredo."""
-    segredo = hashlib.sha256(("otalogia-webhook:" + os.environ["TELEGRAM_BOT_TOKEN"]).encode()).hexdigest()
-    banco("POST", "config", {"id": 1, "segredo": segredo, "chat_id": chat})
-    api("setWebhook", url=f"{os.environ['NEXT_PUBLIC_SUPABASE_URL'].rstrip('/')}/functions/v1/telegram-otalogia",
-        secret_token=segredo, allowed_updates=["message", "callback_query"])
+    """Aponta o bot para a função do Supabase, que responde ao toque na hora."""
+    funcao("config", chat_id=chat)
+    api("setWebhook", url=FUNCAO, secret_token=segredo(), allowed_updates=["message", "callback_query"])
 
 
 def ler(slug):
@@ -211,7 +215,7 @@ def processar():
     chat = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
     if chat:
         ligar(chat)
-        updates = [x["dados"] for x in banco("GET", "updates", select="dados", order="update_id")]
+        updates = [x["dados"] for x in funcao("listar")]
         from upload_drive import servico
         svc = servico()
         ids, dentro = pastas(svc)
@@ -239,7 +243,7 @@ def confirmar():
     if OFFSET.exists():
         ultimo = int(OFFSET.read_text())
         if os.environ.get("TELEGRAM_CHAT_ID", "").strip():
-            banco("DELETE", "updates", update_id=f"lte.{ultimo}")
+            funcao("apagar", ate=ultimo)
         else:
             api("getUpdates", offset=ultimo + 1, limit=1)
 

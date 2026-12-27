@@ -1,5 +1,6 @@
 // Webhook do bot de aprovação da otalogia: responde ao toque na hora e guarda o pedido.
 // Quem aplica (Drive, status, reenvio) é o telegram-aprovacao.yml, que lê e apaga otalogia_telegram_updates.
+// O banco guarda só o hash do segredo (derivado do token do bot, ver segredo() em telegram_aprovacao.py).
 // Não usa o token do bot: a resposta vai no próprio corpo do webhook. Não registrar mensagem, chat nem segredo em log.
 
 const REST = `${Deno.env.get("SUPABASE_URL")}/rest/v1`;
@@ -45,19 +46,47 @@ export function doDono(u: any, chat: string): boolean {
   return !!chat && String(de) === chat && String(onde) === chat;
 }
 
+async function sha256(t: string): Promise<string> {
+  const h = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(t));
+  return [...new Uint8Array(h)].map((b) => b.toString(16).padStart(2, "0")).join("");
+}
+
+const banco = (caminho: string, init: RequestInit = {}) =>
+  fetch(`${REST}/otalogia_telegram_${caminho}`, { ...init, headers: { ...CAB, ...(init.headers ?? {}) } });
+
+/** Pedidos do GitHub Actions: configurar o chat, listar e apagar o que já foi processado. */
+// deno-lint-ignore no-explicit-any
+async function robo(p: any): Promise<Response> {
+  if (p?.acao === "config" && /^-?\d+$/.test(String(p.chat_id))) {
+    const r = await banco("config?id=eq.1", { method: "PATCH", body: JSON.stringify({ chat_id: String(p.chat_id) }) });
+    return new Response(null, { status: r.ok ? 204 : 500 });
+  }
+  if (p?.acao === "listar") {
+    const r = await banco("updates?select=dados&order=update_id");
+    return r.ok ? Response.json(await r.json()) : new Response("lista", { status: 500 });
+  }
+  if (p?.acao === "apagar" && Number.isInteger(p.ate)) {
+    const r = await banco(`updates?update_id=lte.${p.ate}`, { method: "DELETE" });
+    return new Response(null, { status: r.ok ? 204 : 500 });
+  }
+  return new Response("pedido", { status: 400 });
+}
+
 export async function tratar(req: Request): Promise<Response> {
   if (req.method !== "POST") return new Response("ok");
-  const r = await fetch(`${REST}/otalogia_telegram_config?select=segredo,chat_id&id=eq.1`, { headers: CAB });
+  const doRobo = req.headers.get("x-otalogia-segredo");
+  const segredo = doRobo ?? req.headers.get("x-telegram-bot-api-secret-token") ?? "";
+  if (!segredo) return new Response("negado", { status: 401 });
+  const r = await banco("config?select=segredo_hash,chat_id&id=eq.1");
   if (!r.ok) return new Response("config", { status: 500 });
   const [cfg] = await r.json();
-  if (!cfg || !igual(req.headers.get("x-telegram-bot-api-secret-token") ?? "", cfg.segredo)) {
-    return new Response("negado", { status: 401 });
-  }
+  if (!cfg || !igual(await sha256(segredo), cfg.segredo_hash)) return new Response("negado", { status: 401 });
   const u = await req.json().catch(() => null);
-  if (!u || !Number.isInteger(u.update_id) || !doDono(u, cfg.chat_id)) return new Response("ok"); // 200: não é do dono, não repetir
-  const g = await fetch(`${REST}/otalogia_telegram_updates?on_conflict=update_id`, {
+  if (doRobo) return await robo(u);
+  if (!u || !Number.isInteger(u.update_id) || !doDono(u, cfg.chat_id ?? "")) return new Response("ok"); // 200: não é do dono, não repetir
+  const g = await banco("updates?on_conflict=update_id", {
     method: "POST",
-    headers: { ...CAB, Prefer: "resolution=ignore-duplicates,return=minimal" },
+    headers: { Prefer: "resolution=ignore-duplicates,return=minimal" },
     body: JSON.stringify({ update_id: u.update_id, dados: u }),
   });
   if (!g.ok) return new Response("grava", { status: 500 }); // o Telegram tenta de novo

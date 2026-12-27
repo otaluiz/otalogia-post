@@ -93,17 +93,17 @@ class TelegramTests(unittest.TestCase):
     def test_processar_le_do_banco_e_so_apaga_no_confirmar(self):
         chamadas = []
 
-        def banco(verbo, tabela, corpo=None, **f):
-            chamadas.append((verbo, tabela, f.get("update_id")))
-            return [{"dados": {**toque(7, "a:x"), "update_id": 5}}] if verbo == "GET" else None
-        with mock.patch.object(t, "banco", banco), mock.patch.object(t, "api", return_value={}) as api, \
+        def funcao(acao, **d):
+            chamadas.append((acao, d))
+            return [{"dados": {**toque(7, "a:x"), "update_id": 5}}] if acao == "listar" else None
+        with mock.patch.object(t, "funcao", funcao), mock.patch.object(t, "api", return_value={}) as api, \
                 mock.patch.object(t, "pastas", return_value=({"04": "Q", "06": "S"}, {"04": {"x": "id-x"}, "06": {}})), \
                 mock.patch.object(t, "OFFSET", t.RAIZ / "offset"), mock.patch.object(t, "enviar"), \
-                mock.patch.dict(os.environ, NEXT_PUBLIC_SUPABASE_URL="https://s"), mock.patch.dict(sys.modules, {"upload_drive": mock.MagicMock()}):
+                mock.patch.dict(sys.modules, {"upload_drive": mock.MagicMock()}):
             t.processar()
-            self.assertEqual([c[:2] for c in chamadas], [("POST", "config"), ("GET", "updates")])
+            self.assertEqual(chamadas, [("config", {"chat_id": "7"}), ("listar", {})])
             t.confirmar()
-        self.assertEqual(chamadas[-1], ("DELETE", "updates", "lte.5"))
+        self.assertEqual(chamadas[-1], ("apagar", {"ate": 5}))
         self.assertEqual(api.call_args_list[0].args[0], "setWebhook")
         self.assertNotIn("segredo", api.call_args_list[0].kwargs["secret_token"])
         self.assertEqual(t.ler("x")["status"], "aprovado")
