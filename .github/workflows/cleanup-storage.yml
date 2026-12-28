@@ -1,0 +1,47 @@
+name: cleanup-storage
+
+# Limpa arquivos temporários antigos do bucket instagram-carousels via Supabase Storage API
+# (mantém a cota do projeto CRM aidealab bem abaixo de 1 GB).
+on:
+  schedule:
+    - cron: '0 9 * * 0'  # todo domingo às 09:00 UTC (05:00 Cuiabá)
+  workflow_dispatch:
+    inputs:
+      max_age_days:
+        description: 'Apagar arquivos mais antigos que N dias'
+        required: false
+        default: '7'
+      prefix:
+        description: 'Prefixo dentro do bucket instagram-carousels'
+        required: false
+        default: 'otalogia'
+      dry_run:
+        description: 'Apenas simular sem apagar'
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install requests
+      - name: Limpar mídia temporária do Supabase Storage
+        env:
+          NEXT_PUBLIC_SUPABASE_URL: ${{ secrets.NEXT_PUBLIC_SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          INSTAGRAM_MEDIA_BUCKET: instagram-carousels
+          MAX_AGE_DAYS: ${{ github.event.inputs.max_age_days || '7' }}
+          PREFIX: ${{ github.event.inputs.prefix || 'otalogia' }}
+          DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
+        run: |
+          EXTRA=""
+          [ "$DRY_RUN" = "true" ] && EXTRA="--dry-run"
+          python publicador/cleanup_storage.py --bucket "$INSTAGRAM_MEDIA_BUCKET" --prefix "$PREFIX" --max-age-days "$MAX_AGE_DAYS" $EXTRA
