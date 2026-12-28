@@ -398,7 +398,11 @@ SUPABASE_KEY = os.getenv("SUPABASE_SERVICE_ROLE_KEY", "").strip()
 STORAGE_BUCKET = os.getenv("INSTAGRAM_MEDIA_BUCKET", "instagram-carousels")
 
 
-def upload_image_to_public_storage(file_path: Path, remote_folder: str = "queue") -> str:
+def upload_image_to_public_storage(
+    file_path: Path,
+    remote_folder: str = "queue",
+    uploaded_paths: Optional[List[str]] = None,
+) -> str:
     """Faz upload de imagem ou vídeo local para o Supabase Storage e retorna a URL pública HTTPS."""
     if not SUPABASE_URL or not SUPABASE_KEY:
         raise RuntimeError("Defina NEXT_PUBLIC_SUPABASE_URL e SUPABASE_SERVICE_ROLE_KEY")
@@ -433,8 +437,37 @@ def upload_image_to_public_storage(file_path: Path, remote_folder: str = "queue"
     if res.status_code not in (200, 201):
         raise RuntimeError(f"Falha no upload para o storage ({res.status_code}): {res.text}")
 
+    if uploaded_paths is not None:
+        uploaded_paths.append(remote_path)
     public_url = f"{SUPABASE_URL}/storage/v1/object/public/{STORAGE_BUCKET}/{remote_path}"
     return public_url
+
+
+def delete_storage_objects(remote_paths: List[str], batch_size: int = 50) -> int:
+    """Remove mídias temporárias do Supabase Storage via API (nunca falha o fluxo principal)."""
+    paths = [p for p in dict.fromkeys(remote_paths) if p]
+    if not paths or not SUPABASE_URL or not SUPABASE_KEY:
+        return 0
+    url = f"{SUPABASE_URL}/storage/v1/object/{STORAGE_BUCKET}"
+    headers = {
+        "Authorization": f"Bearer {SUPABASE_KEY}",
+        "apikey": SUPABASE_KEY,
+        "Content-Type": "application/json",
+    }
+    deleted = 0
+    for i in range(0, len(paths), batch_size):
+        batch = paths[i : i + batch_size]
+        try:
+            res = requests.delete(url, json={"prefixes": batch}, headers=headers, timeout=60)
+            if res.status_code in (200, 204):
+                deleted += len(batch)
+            else:
+                print(f"  ⚠️ Limpeza do storage retornou {res.status_code}: {res.text[:160]}")
+        except Exception as exc:
+            print(f"  ⚠️ Falha ao limpar mídia temporária do storage: {exc}")
+    if deleted:
+        print(f"  🧹 Removido(s) {deleted} arquivo(s) temporário(s) do Supabase Storage.")
+    return deleted
 
 
 def load_carousel_metadata(carousel_dir: Path) -> Optional[Dict[str, Any]]:
@@ -573,21 +606,29 @@ def publish_reel_from_dir(target_dir: Path, meta: Dict[str, Any], caption: str) 
         sys.exit(1)
     slug = meta.get("carousel_id", target_dir.name)
     print(f"\n🎬 Reel: {slug} ({video.stat().st_size // 1_000_000} MB)")
-    capa = target_dir / meta["capa"] if meta.get("capa") else None
-    cover_url = upload_image_to_public_storage(capa, remote_folder=f"otalogia/{slug}") if capa and capa.exists() else None
+    uploaded_paths: List[str] = []
     try:
-        video = shrink_video(video)
-    except Exception as e:
-        print(f"  ⚠️ Não foi possível comprimir o vídeo ({e}); seguindo com o original")
-    # 1ª opção: URL pública (Supabase), caminho já validado com a Meta. Se o storage recusar (ex.: limite de tamanho),
-    # cai no upload resumível direto ao Instagram.
-    try:
-        print("  ☁️ Gerando link público do vídeo...")
-        video_url = upload_image_to_public_storage(video, remote_folder=f"otalogia/{slug}")
-    except Exception as e:
-        print(f"  ⚠️ Storage público recusou o vídeo ({str(e)[:160]}); usando upload resumível direto ao Instagram")
-        return InstagramClient().publish_reel_resumable(video, caption, cover_url)
-    return InstagramClient().publish_reel(video_url, caption, cover_url)
+        capa = target_dir / meta["capa"] if meta.get("capa") else None
+        cover_url = (
+            upload_image_to_public_storage(capa, remote_folder=f"otalogia/{slug}", uploaded_paths=uploaded_paths)
+            if capa and capa.exists()
+            else None
+        )
+        # 1ª opção: upload resumível direto ao Instagram (não consome cota do Supabase Storage).
+        # Se falhar, comprime (se necessário) e cai para o link público temporário.
+        try:
+            return InstagramClient().publish_reel_resumable(video, caption, cover_url)
+        except Exception as resumable_err:
+            print(f"  ⚠️ Upload resumível direto falhou ({str(resumable_err)[:160]}); tentando fallback via storage público")
+        try:
+            video = shrink_video(video)
+        except Exception as e:
+            print(f"  ⚠️ Não foi possível comprimir o vídeo ({e}); seguindo com o original")
+        print("  ☁️ Gerando link público temporário do vídeo...")
+        video_url = upload_image_to_public_storage(video, remote_folder=f"otalogia/{slug}", uploaded_paths=uploaded_paths)
+        return InstagramClient().publish_reel(video_url, caption, cover_url)
+    finally:
+        delete_storage_objects(uploaded_paths)
 
 
 def test_meta_connection():
@@ -692,15 +733,23 @@ def publish_carousel_from_dir(target_dir: Path, meta: Dict[str, Any], caption: s
     else:
         print(f"🖼️ Carrossel Estático detectado! Slides em imagem serão publicados.")
 
-    # Faz upload das mídias para o Storage público
-    for item in media_items:
-        tipo_str = "vídeo" if item["is_video"] else "imagem"
-        print(f"  ☁️ Gerando link público para slide {item['ordem']} [{tipo_str}]: {item['filename']}...")
-        public_url = upload_image_to_public_storage(item["path"], remote_folder=f"otalogia/{carousel_slug}")
-        item["url"] = public_url
+    # Faz upload das mídias para o Storage público e remove após publicação (mesmo em caso de erro)
+    uploaded_paths: List[str] = []
+    try:
+        for item in media_items:
+            tipo_str = "vídeo" if item["is_video"] else "imagem"
+            print(f"  ☁️ Gerando link público para slide {item['ordem']} [{tipo_str}]: {item['filename']}...")
+            public_url = upload_image_to_public_storage(
+                item["path"],
+                remote_folder=f"otalogia/{carousel_slug}",
+                uploaded_paths=uploaded_paths,
+            )
+            item["url"] = public_url
 
-    # Publica na Meta Graph API
-    return InstagramClient().publish_carousel(media_items, caption)
+        # Publica na Meta Graph API
+        return InstagramClient().publish_carousel(media_items, caption)
+    finally:
+        delete_storage_objects(uploaded_paths)
 
 
 if __name__ == "__main__":
