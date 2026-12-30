@@ -1,0 +1,91 @@
+{
+  "carousel_id": "2026-12-assinaturas",
+  "cliente": "otalogia",
+  "data_criacao": "2026-12-24",
+  "status": "rascunho",
+  "postado": true,
+  "postado_em": "2026-12-30 11:49:25",
+  "post_id": "18105556289090236",
+  "ordem_fila": 3,
+  "serie": "IA sem hype",
+  "tema": "A IA legendou teu vídeo. Você leu?",
+  "familia_cor": "ink-laranja",
+  "template": "P1-P2-P2-P2-P2-P2-P2-P3",
+  "formato": "1080x1440",
+  "slides": [
+    {
+      "ordem": 1,
+      "arquivo": "slide-01.png",
+      "papel": "hook",
+      "texto": "A IA legendou teu vídeo. Você leu?"
+    },
+    {
+      "ordem": 2,
+      "arquivo": "slide-02.png",
+      "papel": "tensao",
+      "texto": "Você falou sessão na legenda saiu seção"
+    },
+    {
+      "ordem": 3,
+      "arquivo": "slide-03.png",
+      "papel": "desenvolvimento",
+      "texto": "A IA escreve o que ouviu."
+    },
+    {
+      "ordem": 4,
+      "arquivo": "slide-04.png",
+      "papel": "desenvolvimento",
+      "texto": "Confira nome e número primeiro."
+    },
+    {
+      "ordem": 5,
+      "arquivo": "slide-05.png",
+      "papel": "desenvolvimento",
+      "texto": "Peça pra IA marcar, sem reescrever."
+    },
+    {
+      "ordem": 6,
+      "arquivo": "slide-06.png",
+      "papel": "desenvolvimento",
+      "texto": "Uma ideia por tela."
+    },
+    {
+      "ordem": 7,
+      "arquivo": "slide-07.png",
+      "papel": "desenvolvimento",
+      "texto": "Assista sem som antes de postar."
+    },
+    {
+      "ordem": 8,
+      "arquivo": "slide-08.png",
+      "papel": "cta",
+      "texto": "Qual palavra a IA trocou no teu vídeo?"
+    }
+  ],
+  "legenda": "A IA legendou teu vídeo. Você leu?\n\nEla escreve o que ouviu, e \"sessão\" e \"seção\" têm o mesmo som. Antes de publicar, confere:\n1. Áudio com ruído ou duas vozes juntas: revise com mais calma\n2. Nome, preço e data primeiro\n3. Peça pra IA marcar o que está estranho, sem reescrever\n4. Uma ideia por tela\n5. Assista sem som, no celular\n\nO pedido pronto:\n\"Liste nomes, números e palavras que não combinam com a frase. Não mude o texto.\"\n\nQual foi a pior troca que a IA já fez na tua legenda? Comenta aqui.\n\n#inteligenciaartificial #edicaodevideo #reels #criacaodeconteudo",
+  "hashtags": [
+    "#inteligenciaartificial",
+    "#edicaodevideo",
+    "#reels",
+    "#criacaodeconteudo"
+  ],
+  "handle": "@otalogia",
+  "material_pdf": {
+    "arquivo": "guia.pdf",
+    "titulo": "Legenda sem erro",
+    "categoria": "EDICAO",
+    "marca": "otalogia",
+    "template": "aidealab-azul-laranja-v1",
+    "paginas": 8,
+    "fonte_sha256": "9ab1af5062c8f6235e55ae2f7bd95c346282842795ae21aabf4eb331fa42f454",
+    "status": "rascunho",
+    "revisao_visual": "pendente"
+  },
+  "aprovacao": {
+    "pronto": true,
+    "historico": [
+      "Tirar a arte do Higgsfield, deixar só as ilustrações, e tratar a foto da capa.",
+      "Teocar tema"
+    ]
+  }
+}
