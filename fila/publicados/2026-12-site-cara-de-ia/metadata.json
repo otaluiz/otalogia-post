@@ -1,0 +1,102 @@
+{
+  "carousel_id": "2026-12-site-cara-de-ia",
+  "cliente": "otalogia",
+  "data_criacao": "2026-12-26",
+  "status": "rascunho",
+  "postado": true,
+  "postado_em": "2026-12-31 12:22:47",
+  "post_id": "18126488489059380",
+  "ordem_fila": 5,
+  "serie": "IA sem hype",
+  "tema": "Teu site tem cara de IA?",
+  "familia_cor": "ink-laranja",
+  "template": "P1-P2-P2-P2-P2-P2-P2-P2-P2-P3",
+  "formato": "1080x1440",
+  "slides": [
+    {
+      "ordem": 1,
+      "arquivo": "slide-01.png",
+      "papel": "hook",
+      "texto": "Teu site tem cara de IA?"
+    },
+    {
+      "ordem": 2,
+      "arquivo": "slide-02.png",
+      "papel": "tensao",
+      "texto": "sem direção, a IA REPETE o que mais viu no TREINO."
+    },
+    {
+      "ordem": 3,
+      "arquivo": "slide-03.png",
+      "papel": "desenvolvimento",
+      "texto": "Esta página levou 12 alertas."
+    },
+    {
+      "ordem": 4,
+      "arquivo": "slide-04.png",
+      "papel": "desenvolvimento",
+      "texto": "Dê uma skill pra IA."
+    },
+    {
+      "ordem": 5,
+      "arquivo": "slide-05.png",
+      "papel": "desenvolvimento",
+      "texto": "Refero: veja site real antes de criar."
+    },
+    {
+      "ordem": 6,
+      "arquivo": "slide-06.png",
+      "papel": "desenvolvimento",
+      "texto": "DESIGN.md guarda a tua identidade."
+    },
+    {
+      "ordem": 7,
+      "arquivo": "slide-07.png",
+      "papel": "desenvolvimento",
+      "texto": "frontend-design planeja antes do código."
+    },
+    {
+      "ordem": 8,
+      "arquivo": "slide-08.png",
+      "papel": "desenvolvimento",
+      "texto": "Impeccable acha o que ficou genérico."
+    },
+    {
+      "ordem": 9,
+      "arquivo": "slide-09.png",
+      "papel": "desenvolvimento",
+      "texto": "O pedido que junta tudo."
+    },
+    {
+      "ordem": 10,
+      "arquivo": "slide-10.png",
+      "papel": "cta",
+      "texto": "Qual você testa primeiro?"
+    }
+  ],
+  "legenda": "Teu site tem cara de IA? Sem direção, ela repete o que mais viu no treino. Estas 4 ferramentas ajudam a dar direção.\n\n1. Refero: referência de sites reais\nnpx skills add https://github.com/referodesign/refero_skill --skill refero-design\nOs guias da skill são abertos. A busca ao vivo pela IA pede plano pago.\n\n2. DESIGN.md: cor, fonte e regra da marca em um arquivo\nCrie o arquivo na raiz do projeto e mande a IA ler antes de tudo.\n\n3. frontend-design: a skill da Anthropic pra criar\nNo Claude Code, digite /plugin e procure por frontend-design\n\n4. Impeccable: revisa e corrige o que ficou genérico\nnpx impeccable install\nDepois: /impeccable init e /impeccable critique\n\nOs comandos com / são do Claude Code. Os com npx pedem Node.js. Skill muda o que a IA faz no seu projeto, então confira a origem antes de instalar.\n\nQual você testa primeiro? Comenta 1, 2, 3 ou 4.\n\n#criacaodesites #webdesign #iaparadesign #vibecoding",
+  "hashtags": [
+    "#criacaodesites",
+    "#webdesign",
+    "#iaparadesign",
+    "#vibecoding"
+  ],
+  "handle": "@otalogia",
+  "material_pdf": {
+    "arquivo": "guia.pdf",
+    "titulo": "Site com IA, sem cara de IA",
+    "categoria": "SITES",
+    "marca": "otalogia",
+    "template": "aidealab-azul-laranja-v1",
+    "paginas": 8,
+    "fonte_sha256": "2cfa95e8681a2622b70ee40f602fe60db7e8de71c2e3ca2ff6cfeb8e1be4565c",
+    "status": "rascunho",
+    "revisao_visual": "pendente"
+  },
+  "aprovacao": {
+    "pronto": true,
+    "historico": [
+      "Tirar a arte do Higgsfield, deixar só as ilustrações, e tratar a foto da capa."
+    ]
+  }
+}
